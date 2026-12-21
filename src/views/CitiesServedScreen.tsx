@@ -289,7 +289,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
               <ArrowLeft size={16} />
             </button>
             <img
-              src="/logo-horizontal-white.png"
+              src="/urbre-logo-white.png"
               alt="Urbre"
               onClick={() => navigate('/')}
               style={{ height: 24, width: 'auto', objectFit: 'contain', cursor: 'pointer', flexShrink: 0 }}

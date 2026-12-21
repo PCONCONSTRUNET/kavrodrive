@@ -274,7 +274,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
         boxSizing: 'border-box'
       }}>
         <img
-          src="/logo-horizontal.png"
+          src="/urbre-logo.png"
           alt="URBRE"
           style={{ height: 32, maxWidth: 136, objectFit: 'contain', flexShrink: 0 }}
         />

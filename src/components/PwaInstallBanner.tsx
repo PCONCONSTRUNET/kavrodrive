@@ -130,7 +130,7 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0, flex: 1 }}>
           <div style={{ position: 'relative', flexShrink: 0 }}>
             <img
-              src="/logo-icon.png"
+              src="/urbre-icon.png"
               alt="Urbre"
               style={{
                 width: 40,
@@ -286,7 +286,7 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
             {/* Topo do Modal */}
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
               <img
-                src="/logo-icon.png"
+                src="/urbre-icon.png"
                 alt="Urbre"
                 style={{ width: 48, height: 48, borderRadius: 12, border: '1px solid #E2E8F0' }}
               />
@@ -428,7 +428,7 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
 
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
               <img
-                src="/logo-icon.png"
+                src="/urbre-icon.png"
                 alt="Urbre"
                 style={{ width: 48, height: 48, borderRadius: 12, border: '1px solid #E2E8F0' }}
               />

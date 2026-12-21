@@ -380,7 +380,7 @@ export const DriverKycVerificationModal: React.FC<DriverKycVerificationModalProp
         justifyContent: 'space-between',
         flexShrink: 0
       }}>
-        <img src="/logo-horizontal-white.png" alt="Urbre" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
+        <img src="/urbre-logo-white.png" alt="Urbre" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
         <button
           type="button"
           onClick={() => { stopCamera(); onClose(); }}

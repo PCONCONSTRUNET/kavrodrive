@@ -226,18 +226,18 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
 
   const mobileHeroBanners = [
     {
-      src: resolveLandingAsset('/landing/banner-0001.png'),
-      fallbackSrc: '/landing/banner-0001.png',
+      src: resolveLandingAsset('/landing/urbre-banner-0001.png'),
+      fallbackSrc: '/landing/urbre-banner-0001.png',
       alt: 'Urbre — Taxas baixas. Mais vantagens para todos.',
     },
     {
-      src: resolveLandingAsset('/landing/banner-urbana.png'),
-      fallbackSrc: '/landing/banner-urbana.png',
+      src: resolveLandingAsset('/landing/urbre-banner-urbana.png'),
+      fallbackSrc: '/landing/urbre-banner-urbana.png',
       alt: 'Urbre — Uma plataforma completa de mobilidade urbana.',
     },
     {
-      src: resolveLandingAsset('/landing/banner-motors.png'),
-      fallbackSrc: '/landing/banner-motors.png',
+      src: resolveLandingAsset('/landing/urbre-banner-motors.png'),
+      fallbackSrc: '/landing/urbre-banner-motors.png',
       alt: 'Urbre — Conectando motoristas e passageiros.',
     },
   ];
@@ -550,7 +550,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               }}
             >
               <img
-                src="/logo-horizontal-white.png"
+                src="/urbre-logo-white.png"
                 alt="Urbre"
                 style={{
                   height: isMobile ? 25 : 32,
@@ -819,7 +819,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               }}
             >
               <img
-                src="/logo-horizontal-white.png"
+                src="/urbre-logo-white.png"
                 alt="Urbre"
                 style={{ height: 24, width: 'auto', objectFit: 'contain' }}
               />
@@ -2296,7 +2296,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               {isMobile ? (
                 <div style={mobileAppBadgeStyle}>
                   <img
-                    src="/logo-icon.png"
+                    src="/urbre-icon.png"
                     alt="App Urbre"
                     style={{ width: 46, height: 46, objectFit: 'contain', borderRadius: 8 }}
                   />
@@ -2339,7 +2339,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               {isMobile ? (
                 <div style={{ ...mobileAppBadgeStyle, backgroundColor: '#061A44', borderColor: '#1E293B' }}>
                   <img
-                    src="/logo-icon.png"
+                    src="/urbre-icon.png"
                     alt="App Parceiro Urbre"
                     style={{ width: 46, height: 46, objectFit: 'contain', borderRadius: 8 }}
                   />
@@ -2385,7 +2385,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
           >
             <div>
               <img
-                src="/logo-horizontal-white.png"
+                src="/urbre-logo-white.png"
                 alt="Urbre"
                 style={{
                   height: 32,

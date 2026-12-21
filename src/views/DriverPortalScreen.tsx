@@ -1207,7 +1207,7 @@ export const DriverPortalScreen: React.FC<DriverPortalScreenProps> = ({
           alignItems: 'center',
           justifyContent: 'space-between'
         }}>
-          <img src="/logo-horizontal-white.png" alt="Urbre" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
+          <img src="/urbre-logo-white.png" alt="Urbre" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
           <span style={{ color: '#FFFFFF', fontSize: '0.8rem', fontWeight: 500, opacity: 0.8 }}>Motorista parceiro</span>
         </header>
 
@@ -1841,7 +1841,7 @@ export const DriverPortalScreen: React.FC<DriverPortalScreenProps> = ({
           alignItems: 'center',
           justifyContent: 'space-between'
         }}>
-          <img src="/logo-horizontal-white.png" alt="Urbre" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
+          <img src="/urbre-logo-white.png" alt="Urbre" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
           <button
             type="button"
             onClick={handleLogoutDriver}

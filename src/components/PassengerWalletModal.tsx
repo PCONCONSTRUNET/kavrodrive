@@ -374,7 +374,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                 <RefreshCw size={15} className={loadingWallet ? 'animate-spin' : undefined} />
               </button>
             )}
-            <img src="/logo-horizontal.png" alt="URBRE" style={{ height: 20, objectFit: 'contain' }} />
+            <img src="/urbre-logo.png" alt="URBRE" style={{ height: 20, objectFit: 'contain' }} />
           </div>
         </div>
 

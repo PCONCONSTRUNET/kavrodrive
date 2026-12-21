@@ -272,7 +272,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
             </button>
 
             <img
-              src="/logo-horizontal-white.png"
+              src="/urbre-logo-white.png"
               alt="Urbre"
               onClick={() => navigate('/')}
               style={{

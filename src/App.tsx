@@ -56,7 +56,7 @@ const RouteLoadingFallback: React.FC = () => (
       fontFamily: "'Inter', sans-serif",
     }}
   >
-    <img src="/logo-horizontal-white.png" alt="URBRE" style={{ height: 28, objectFit: 'contain' }} />
+    <img src="/urbre-logo-white.png" alt="URBRE" style={{ height: 28, objectFit: 'contain' }} />
     <div style={{ fontSize: '0.82rem', color: '#94A3B8', fontWeight: 600 }}>Carregando...</div>
   </div>
 );
@@ -111,7 +111,7 @@ const WelcomeScreen: React.FC<{
       }}>
         {/* Logo Oficial URBRE */}
         <img
-          src="/logo-02.png"
+          src="/urbre-02.png"
           alt="URBRE"
           style={{
             width: 220,

@@ -439,7 +439,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
           </div>
 
           <img
-            src="/logo-horizontal.png"
+            src="/urbre-logo.png"
             alt="URBRE"
             style={{ height: 20, objectFit: 'contain', opacity: 0.9, flexShrink: 0 }}
           />

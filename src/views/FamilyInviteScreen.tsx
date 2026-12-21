@@ -171,7 +171,7 @@ export const FamilyInviteScreen: React.FC<FamilyInviteScreenProps> = ({ config }
       <div style={{ width: '100%', maxWidth: 460 }}>
         <div style={{ textAlign: 'center', marginBottom: 20 }}>
           <img
-            src="/logo-02-sf.png"
+            src="/urbre-02-sf.png"
             alt={brandName}
             style={{ width: 120, height: 52, objectFit: 'contain', margin: '0 auto 8px auto' }}
           />

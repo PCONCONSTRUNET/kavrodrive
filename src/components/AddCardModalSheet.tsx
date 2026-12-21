@@ -283,7 +283,7 @@ export const AddCardModalSheet: React.FC<AddCardModalSheetProps> = ({
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 0 }}>
             <img
-              src="/logo-horizontal-white.png"
+              src="/urbre-logo-white.png"
               alt="URBRE"
               style={{ height: 20, maxWidth: '100%', objectFit: 'contain', flexShrink: 0 }}
             />

@@ -716,7 +716,7 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
           backgroundColor: '#F3F4F6'
         }}>
           <img
-            src="/home-2.png"
+            src="/urbre-login-hero.png"
             alt="URBRE"
             style={{
               width: '100%',

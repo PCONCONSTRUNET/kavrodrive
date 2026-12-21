@@ -277,7 +277,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
           {/* Logo Oficial Urbre Centralizada */}
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: 16 }}>
             <img
-              src="/logo-horizontal.png"
+              src="/urbre-logo.png"
               alt="Urbre"
               style={{ height: 48, objectFit: 'contain' }}
             />

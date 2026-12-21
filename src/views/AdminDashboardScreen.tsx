@@ -1802,7 +1802,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
               backgroundColor: '#0B0F19'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <img src="/logo-horizontal-white.png" alt="URBRE" style={{ height: 24, width: 'auto', objectFit: 'contain' }} />
+                <img src="/urbre-logo-white.png" alt="URBRE" style={{ height: 24, width: 'auto', objectFit: 'contain' }} />
               </div>
 
               {isMobileDrawer && (
@@ -2074,7 +2074,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
               }}
             >
               <img
-                src="/logo-horizontal.png"
+                src="/urbre-logo.png"
                 alt="URBRE"
                 style={{
                   height: 24,

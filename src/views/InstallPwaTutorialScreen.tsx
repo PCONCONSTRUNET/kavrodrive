@@ -307,7 +307,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
             style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer' }}
           >
             <img
-              src="/logo-horizontal-white.png"
+              src="/urbre-logo-white.png"
               alt="Urbre"
               style={{ height: 24, width: 'auto', display: 'block', objectFit: 'contain' }}
             />
@@ -801,7 +801,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                   }}
                 >
                   <img
-                    src="/logo-icon.png"
+                    src="/urbre-icon.png"
                     alt={appMeta.shortName}
                     style={{ width: 24, height: 24, objectFit: 'contain' }}
                   />

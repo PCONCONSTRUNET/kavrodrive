@@ -1,11 +1,11 @@
 // Service Worker do PWA + OneSignal Web Push (um único SW no escopo "/")
 importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');
 
-const CACHE_NAME = 'urbre-v9';
+const CACHE_NAME = 'urbre-v10';
 const urlsToCache = [
-  '/logo-horizontal.png',
-  '/logo-icon.png',
-  '/logo-card.png',
+  '/urbre-logo.png',
+  '/urbre-icon.png',
+  '/urbre-card.png',
   '/sounds/new-ride-toq3.mp3'
 ];
 

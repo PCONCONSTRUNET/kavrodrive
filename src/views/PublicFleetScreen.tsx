@@ -309,7 +309,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
             </button>
 
             <img
-              src="/logo-horizontal-white.png"
+              src="/urbre-logo-white.png"
               alt="Urbre"
               onClick={() => navigate('/')}
               style={{

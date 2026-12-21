@@ -732,7 +732,7 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
             marginBottom: 16
           }}>
             <img
-              src="/logo-horizontal-white.png"
+              src="/urbre-logo-white.png"
               alt="Urbre"
               style={{ height: 22, width: 'auto', objectFit: 'contain' }}
             />
