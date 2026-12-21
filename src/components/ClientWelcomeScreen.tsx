@@ -707,25 +707,58 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
         boxSizing: 'border-box'
       }}>
 
-        {/* 1. Imagem de Cabeçalho Oficial (HOME 2 fornecida pelo usuário) */}
+        {/* 1. Cabeçalho com identidade visual Urbre */}
         <div style={{
           width: '100%',
-          height: 230,
+          height: 300,
           position: 'relative',
           overflow: 'hidden',
-          backgroundColor: '#F3F4F6'
+          background: 'linear-gradient(160deg, #061A44 0%, #0A2358 45%, #0E49B8 100%)'
         }}>
+          {/* Malha de ruas sutil */}
+          <svg width="100%" height="100%" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" style={{ position: 'absolute', inset: 0, opacity: 0.22 }} aria-hidden="true">
+            <g stroke="#5AA2FF" strokeWidth="1" fill="none">
+              <path d="M-20 70 L500 30" /><path d="M-20 150 L500 120" /><path d="M-20 230 L500 215" />
+              <path d="M60 -10 L90 320" /><path d="M170 -10 L160 320" /><path d="M290 -10 L320 320" /><path d="M400 -10 L380 320" />
+            </g>
+          </svg>
+          {/* Brilho atrás do ícone */}
+          <div style={{
+            position: 'absolute', top: 30, left: '50%', width: 260, height: 260, transform: 'translateX(-50%)',
+            background: 'radial-gradient(circle, rgba(10,108,255,0.55) 0%, rgba(10,108,255,0) 70%)'
+          }} />
+          {/* Ícone oficial */}
           <img
-            src="/urbre-login-hero.png"
-            alt="URBRE"
+            src="/urbre-icon.png"
+            alt="Urbre"
             style={{
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-              objectPosition: 'center center',
-              display: 'block'
+              position: 'absolute', top: 34, left: '50%', transform: 'translateX(-50%)',
+              width: 128, height: 128, borderRadius: '50%',
+              boxShadow: '0 0 0 6px rgba(255,255,255,0.10), 0 14px 40px rgba(10,108,255,0.55)'
             }}
           />
+          {/* Slogan */}
+          <div style={{
+            position: 'absolute', top: 178, left: 0, right: 0, textAlign: 'center', color: '#FFFFFF'
+          }}>
+            <div style={{ fontSize: '1.05rem', fontWeight: 800, letterSpacing: '-0.01em' }}>
+              Sua cidade em <span style={{ color: '#5AA2FF' }}>movimento</span>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'center', gap: 8, marginTop: 12 }}>
+              {['Corridas', 'Entregas', 'Pix'].map((t) => (
+                <span key={t} style={{
+                  fontSize: '0.7rem', fontWeight: 700, padding: '5px 12px', borderRadius: 999,
+                  color: '#FFFFFF', border: '1px solid rgba(255,255,255,0.28)', background: 'rgba(255,255,255,0.08)',
+                  backdropFilter: 'blur(6px)'
+                }}>{t}</span>
+              ))}
+            </div>
+          </div>
+          {/* Curva de estrada */}
+          <svg width="100%" height="60" viewBox="0 0 480 60" preserveAspectRatio="none" style={{ position: 'absolute', bottom: 0, left: 0 }} aria-hidden="true">
+            <path d="M0 44 C 140 8, 300 8, 480 36" stroke="#FFFFFF" strokeWidth="3" fill="none" opacity="0.9" />
+            <path d="M0 52 C 150 20, 320 22, 480 46" stroke="#0A6CFF" strokeWidth="4" fill="none" />
+          </svg>
 
           {/* Botão sutil de suporte / WhatsApp no topo superior direito */}
           <a
@@ -760,7 +793,12 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
           padding: '24px 20px 32px 20px',
           display: 'flex',
           flexDirection: 'column',
-          flex: 1
+          flex: 1,
+          backgroundColor: '#FFFFFF',
+          borderTopLeftRadius: 28,
+          borderTopRightRadius: 28,
+          marginTop: -22,
+          position: 'relative'
         }}>
 
           {/* Título Oficial Uber Style */}
@@ -772,7 +810,7 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
             color: '#000000',
             margin: '0 0 20px 0'
           }}>
-            Vá a qualquer lugar com o app da URBRE.
+            Vá a qualquer lugar com o app da <span style={{ color: '#0A6CFF' }}>URBRE</span>.
           </h1>
 
           {/* Formulário com Telefone */}
@@ -852,17 +890,18 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
               </div>
             )}
 
-            {/* Botão Preto Sólido Continuar */}
+            {/* Botão principal Continuar */}
             <button
               type="submit"
               disabled={isLoading}
               style={{
                 width: '100%',
-                height: 50,
-                backgroundColor: '#000000',
+                height: 52,
+                background: 'linear-gradient(135deg, #0A6CFF 0%, #0A2358 100%)',
+                boxShadow: '0 8px 20px rgba(10,108,255,0.35)',
                 color: '#FFFFFF',
                 border: 'none',
-                borderRadius: 10,
+                borderRadius: 14,
                 fontSize: '0.98rem',
                 fontWeight: 700,
                 cursor: 'pointer',
