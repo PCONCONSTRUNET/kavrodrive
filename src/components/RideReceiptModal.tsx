@@ -71,7 +71,7 @@ export const RideReceiptModal: React.FC<RideReceiptModalProps> = ({
 
   if (!isOpen || !ride) return null;
 
-  const companyName = config.companyName || 'Kavro Drive';
+  const companyName = config.companyName || 'Urbre';
   const rideCode = formatRideCode(ride);
   const publicTrackingUrl = `${window.location.origin}/viagem/${ride.id}`;
 
@@ -124,7 +124,7 @@ export const RideReceiptModal: React.FC<RideReceiptModalProps> = ({
   const clientFirstName = (ride.clientName || 'Passageiro').trim().split(/\s+/)[0];
   const driverDisplayName = (ride.driverName || config.driverName || 'Motorista Parceiro').trim();
   const driverFirstName = driverDisplayName.split(/\s+/)[0];
-  const categoryLabel = ride.categoryName || ride.appliedFareSnapshot?.categoryName || 'KAVRO GO';
+  const categoryLabel = ride.categoryName || ride.appliedFareSnapshot?.categoryName || 'URBRE GO';
   const isElectricCat = String(ride.category || '').toLowerCase().includes('exec') ||
     String(ride.category || '').toLowerCase().includes('plus');
   const dropoffHour = ride.status === 'finalizada' ? formatHourFromIso(ride.updatedAt) : '';
@@ -261,9 +261,9 @@ ${publicTrackingUrl}`;
           <span style={{
             fontSize: '0.72rem',
             fontWeight: 800,
-            color: '#76D800',
-            backgroundColor: 'rgba(118, 216, 0, 0.14)',
-            border: '1px solid rgba(118, 216, 0, 0.35)',
+            color: '#0A6CFF',
+            backgroundColor: 'rgba(10, 108, 255, 0.14)',
+            border: '1px solid rgba(10, 108, 255, 0.35)',
             padding: '4px 10px',
             borderRadius: 999
           }}>
@@ -292,7 +292,7 @@ ${publicTrackingUrl}`;
                   gap: 6
                 }}>
                   <span>{companyName}</span>
-                  <span style={{ width: 7, height: 7, borderRadius: '50%', backgroundColor: '#76D800' }} />
+                  <span style={{ width: 7, height: 7, borderRadius: '50%', backgroundColor: '#0A6CFF' }} />
                 </span>
                 <span style={{ fontSize: '0.7rem', fontWeight: 700, color: '#94A3B8' }}>
                   {isCancelled ? 'Cancelada' : isPaid ? 'Quitado' : 'Comprovante'}
@@ -595,7 +595,7 @@ ${publicTrackingUrl}`;
                 </div>
               </div>
 
-              {/* Bloco Proteção Kavro */}
+              {/* Bloco Proteção Urbre */}
               <div style={{
                 display: 'flex',
                 alignItems: 'center',
@@ -608,7 +608,7 @@ ${publicTrackingUrl}`;
                   height: 36,
                   borderRadius: 8,
                   backgroundColor: '#0F172A',
-                  color: '#76D800',
+                  color: '#0A6CFF',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -617,7 +617,7 @@ ${publicTrackingUrl}`;
                   letterSpacing: '0.04em',
                   flexShrink: 0
                 }}>
-                  KAVRO
+                  URBRE
                 </div>
                 <div style={{ flex: 1, fontSize: '0.78rem', color: '#334155', lineHeight: 1.35 }}>
                   Todas as suas viagens têm monitoramento GPS e proteção RideCheck.

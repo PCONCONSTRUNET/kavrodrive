@@ -398,7 +398,7 @@ export interface CityCategoryPricingOverride {
 export interface RideCategoryConfig {
   id: string;                 // ex: 'kavro_go' | 'kavro_plus' | 'kavro_exec' | 'kavro_entregas'
   code?: string;              // ex: 'GO' | 'PLUS' | 'EXEC' | 'ENTREGAS'
-  name: string;               // ex: 'KAVRO GO' | 'KAVRO PLUS' | 'KAVRO EXEC' | 'KAVRO ENTREGAS'
+  name: string;               // ex: 'URBRE GO' | 'URBRE PLUS' | 'URBRE EXEC' | 'URBRE ENTREGAS'
   subtitle?: string;          // ex: 'Econômico' | 'Conforto' | 'Executivo' | 'Produtos • Encomendas'
   description: string;
   categoryType?: ServiceCategoryType; // 'padrao' (Viagem) | 'entregas' (Produtos/Encomendas)
@@ -410,7 +410,7 @@ export interface RideCategoryConfig {
   pricePerKm: number;         // Valor por KM da categoria
   pricePerMinute: number;     // Valor por minuto da categoria
   minimumFare: number;        // Tarifa mínima da categoria
-  commissionPercent: number;  // Comissão percentual da KAVRO DRIVE nesta categoria
+  commissionPercent: number;  // Comissão percentual da URBRE nesta categoria
   maxPassengers?: number;     // Capacidade padrão (ex: 4)
   // Regras de Elegibilidade Configuráveis
   minVehicleYear: number;     // Ano mínimo do veículo (ex: 2014, 2018, 2021)
@@ -564,7 +564,7 @@ export interface DriverVehicle {
 
 export type LedgerEntryType =
   | 'ride_earning_credit'    // Crédito líquido de corrida digital (Pix/Cartão)
-  | 'platform_commission'    // Comissão retida pela Kavro Drive
+  | 'platform_commission'    // Comissão retida pela Urbre
   | 'cash_ride_received'     // Valor recebido em mãos pelo motorista (Dinheiro)
   | 'cash_commission_debit'  // Débito de comissão da plataforma sobre corrida em dinheiro
   | 'debt_auto_offset'       // Abatimento automático de dívida com ganhos digitais

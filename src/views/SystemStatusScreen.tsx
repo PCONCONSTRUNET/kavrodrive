@@ -387,7 +387,7 @@ export const SystemStatusScreen: React.FC = () => {
           boxShadow: '0 24px 60px rgba(0,0,0,0.5)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 20 }}>
-            <img src="/logo-horizontal-white.png" alt="KAVRO DRIVE" style={{ height: 26, objectFit: 'contain' }} />
+            <img src="/logo-horizontal-white.png" alt="URBRE" style={{ height: 26, objectFit: 'contain' }} />
             <span style={{
               padding: '3px 9px',
               borderRadius: 999,
@@ -589,7 +589,7 @@ export const SystemStatusScreen: React.FC = () => {
           borderBottom: '1px solid #1E293B'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <img src="/logo-horizontal-white.png" alt="KAVRO DRIVE" style={{ height: 24, objectFit: 'contain' }} />
+            <img src="/logo-horizontal-white.png" alt="URBRE" style={{ height: 24, objectFit: 'contain' }} />
             <div style={{ height: 20, width: 1, backgroundColor: '#334155' }} />
             <div>
               <div style={{ fontSize: '0.96rem', fontWeight: 800, color: '#FFFFFF' }}>

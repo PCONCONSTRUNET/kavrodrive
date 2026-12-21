@@ -1,14 +1,14 @@
 :root {
   /* Cores da Identidade Visual Oficial UP MOBILIDADE */
-  --color-primary: #76D800; /* Verde-Limão Vibrante */
-  --color-primary-hover: #65BE00;
-  --color-primary-light: rgba(118, 216, 0, 0.14);
-  --color-primary-glow: rgba(118, 216, 0, 0.35);
+  --color-primary: #0A6CFF; /* Azul Urbre */
+  --color-primary-hover: #0856CC;
+  --color-primary-light: rgba(10, 108, 255, 0.14);
+  --color-primary-glow: rgba(10, 108, 255, 0.35);
 
-  --color-dark: #121A21; /* Grafite azulado escuro da logo */
-  --color-dark-surface: #1B2631;
-  --color-dark-surface-elevated: #243342;
-  --color-dark-border: #2C3E50;
+  --color-dark: #0A2358; /* Grafite azulado escuro da logo */
+  --color-dark-surface: #12306F;
+  --color-dark-surface-elevated: #1A3D85;
+  --color-dark-border: #264A8F;
 
   --color-bg-light: #F6F8F9;
   --color-surface-white: #FFFFFF;
@@ -31,9 +31,9 @@
   --radius-full: 9999px;
 
   --shadow-subtle: 0 2px 8px rgba(0, 0, 0, 0.04);
-  --shadow-card: 0 4px 20px -2px rgba(18, 26, 33, 0.08);
-  --shadow-elevated: 0 12px 32px -4px rgba(18, 26, 33, 0.16);
-  --shadow-glow: 0 4px 18px rgba(118, 216, 0, 0.35);
+  --shadow-card: 0 4px 20px -2px rgba(10, 35, 88, 0.08);
+  --shadow-elevated: 0 12px 32px -4px rgba(10, 35, 88, 0.16);
+  --shadow-glow: 0 4px 18px rgba(10, 108, 255, 0.35);
 }
 
 * {
@@ -67,7 +67,7 @@ html, body, #root {
 }
 
 /* ==============================================================
-   BARRA DE SCROLL PERSONALIZADA — TEMA OFICIAL KAVRO DRIVE
+   BARRA DE SCROLL PERSONALIZADA — TEMA OFICIAL URBRE
    ============================================================== */
 *::-webkit-scrollbar {
   width: 7px;
@@ -91,19 +91,19 @@ body::-webkit-scrollbar-track {
 }
 
 *::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #8CE826 0%, #76D800 55%, #55A600 100%);
+  background: linear-gradient(180deg, #3D8BFF 0%, #0A6CFF 55%, #55A600 100%);
   border-radius: 9999px;
   border: 1.5px solid #0D151C;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 *::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #9DF23A 0%, #76D800 100%);
+  background: linear-gradient(180deg, #9DF23A 0%, #0A6CFF 100%);
   border-color: #131E26;
 }
 
 *::-webkit-scrollbar-thumb:active {
-  background: #76D800;
+  background: #0A6CFF;
   border-color: #0D151C;
 }
 
@@ -114,7 +114,7 @@ body::-webkit-scrollbar-track {
 @supports not selector(::-webkit-scrollbar) {
   * {
     scrollbar-width: thin;
-    scrollbar-color: #76D800 #0D151C;
+    scrollbar-color: #0A6CFF #0D151C;
   }
 }
 
@@ -299,7 +299,7 @@ input, select, textarea {
 .btn-ios-primary {
   width: 100%;
   background: linear-gradient(180deg, #7BE000 0%, #68C400 100%);
-  color: #121A21;
+  color: #0A2358;
   font-family: var(--font-heading);
   font-weight: 800;
   font-size: 1.05rem;
@@ -309,7 +309,7 @@ input, select, textarea {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  box-shadow: 0 6px 20px rgba(118, 216, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  box-shadow: 0 6px 20px rgba(10, 108, 255, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.35);
   border: none;
   cursor: pointer;
   letter-spacing: -0.01em;
@@ -322,7 +322,7 @@ input, select, textarea {
 
 .btn-ios-primary:active {
   transform: scale(0.97);
-  box-shadow: 0 2px 10px rgba(118, 216, 0, 0.3);
+  box-shadow: 0 2px 10px rgba(10, 108, 255, 0.3);
 }
 
 .btn-ios-secondary {
@@ -458,7 +458,7 @@ input, select, textarea {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background-color: rgba(18, 26, 33, 0.78);
+  background-color: rgba(10, 35, 88, 0.78);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   z-index: 9999;
@@ -506,9 +506,9 @@ input, select, textarea {
 
 /* Pulsação do ponto de localização */
 @keyframes pulseDot {
-  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(118, 216, 0, 0.7); }
-  70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(118, 216, 0, 0); }
-  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(118, 216, 0, 0); }
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(10, 108, 255, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(10, 108, 255, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(10, 108, 255, 0); }
 }
 
 .pulse-location {
@@ -547,7 +547,7 @@ input, select, textarea {
   width: 46%;
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, rgba(39, 110, 241, 0) 0%, #276EF1 42%, #76D800 82%, rgba(118, 216, 0, 0) 100%);
+  background: linear-gradient(90deg, rgba(39, 110, 241, 0) 0%, #276EF1 42%, #0A6CFF 82%, rgba(10, 108, 255, 0) 100%);
   animation: kavroRadarSweep 1.6s ease-in-out infinite;
 }
 
@@ -566,7 +566,7 @@ input, select, textarea {
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(39, 110, 241, 0.24) 0%, rgba(118, 216, 0, 0.26) 60%, rgba(118, 216, 0, 0) 100%);
+  background: radial-gradient(circle, rgba(39, 110, 241, 0.24) 0%, rgba(10, 108, 255, 0.26) 60%, rgba(10, 108, 255, 0) 100%);
   border: 2px solid rgba(39, 110, 241, 0.45);
   pointer-events: none;
   animation: kavroMapRipple 2.1s cubic-bezier(0.16, 1, 0.3, 1) infinite;
@@ -599,7 +599,7 @@ input, select, textarea {
 
 @keyframes kavroCarPulse {
   0%, 100% { transform: scale(1); box-shadow: 0 3px 10px rgba(0, 0, 0, 0.28); }
-  50% { transform: scale(1.1); box-shadow: 0 0 0 6px rgba(118, 216, 0, 0.28), 0 4px 12px rgba(0, 0, 0, 0.3); }
+  50% { transform: scale(1.1); box-shadow: 0 0 0 6px rgba(10, 108, 255, 0.28), 0 4px 12px rgba(0, 0, 0, 0.3); }
 }
 
 .kavro-car-beacon {
@@ -667,14 +667,14 @@ input, select, textarea {
   left: 0;
   width: 300px;
   max-width: 84vw;
-  background-color: #121A21;
+  background-color: #0A2358;
   color: #FFFFFF;
   z-index: 10001;
   display: flex;
   flex-direction: column;
   box-shadow: 12px 0 40px rgba(0, 0, 0, 0.6);
   animation: slideDrawerIn 0.24s cubic-bezier(0.16, 1, 0.3, 1);
-  border-right: 1.5px solid #2C3E50;
+  border-right: 1.5px solid #264A8F;
   overflow-y: auto;
 }
 
@@ -686,8 +686,8 @@ input, select, textarea {
   right: 0;
   min-height: calc(64px + env(safe-area-inset-bottom, 0px));
   height: auto;
-  background-color: #121A21;
-  border-top: 1.5px solid #2C3E50;
+  background-color: #0A2358;
+  border-top: 1.5px solid #264A8F;
   display: flex;
   align-items: center;
   justify-content: space-around;
@@ -715,7 +715,7 @@ input, select, textarea {
     bottom: 0;
     left: 0;
     width: 256px;
-    background-color: #121A21;
+    background-color: #0A2358;
     color: #FFFFFF;
     z-index: 200;
     display: flex !important;

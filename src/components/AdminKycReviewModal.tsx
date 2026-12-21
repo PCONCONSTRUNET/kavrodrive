@@ -203,7 +203,7 @@ export const AdminKycReviewModal: React.FC<AdminKycReviewModalProps> = ({
           </style>
         </head>
         <body>
-          <h1>Dossiê de Compliance KYC &amp; Biometria — Kavro Drive</h1>
+          <h1>Dossiê de Compliance KYC &amp; Biometria — Urbre</h1>
           <div class="meta">Emitido em ${new Date().toLocaleString('pt-BR')} • Analista: ${adminName || 'Equipe Compliance Master'}</div>
           <div class="card">
             <div class="row"><strong>Motorista:</strong><span>${driver.name}</span></div>

@@ -495,7 +495,7 @@ export const AdminAuditTab: React.FC = () => {
                         padding: '3px 9px',
                         borderRadius: 6,
                         backgroundColor: '#0F172A',
-                        color: '#76D800',
+                        color: '#0A6CFF',
                         fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
                         fontSize: '0.74rem',
                         fontWeight: 800
@@ -595,7 +595,7 @@ export const AdminAuditTab: React.FC = () => {
                             borderRadius: 6,
                             border: '1px solid #0F172A',
                             backgroundColor: '#0F172A',
-                            color: '#76D800',
+                            color: '#0A6CFF',
                             fontSize: '0.72rem',
                             fontWeight: 700,
                             cursor: 'pointer'

@@ -113,8 +113,8 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
           transform: 'translateX(-50%)',
           width: 'calc(100% - 24px)',
           maxWidth: 450,
-          backgroundColor: '#121A21',
-          border: '1.5px solid rgba(118, 216, 0, 0.4)',
+          backgroundColor: '#0A2358',
+          border: '1.5px solid rgba(10, 108, 255, 0.4)',
           borderRadius: 18,
           padding: '12px 14px',
           display: 'flex',
@@ -122,7 +122,7 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
           justifyContent: 'space-between',
           gap: 12,
           zIndex: 45,
-          boxShadow: '0 10px 30px -4px rgba(0, 0, 0, 0.5), 0 0 16px rgba(118, 216, 0, 0.18)',
+          boxShadow: '0 10px 30px -4px rgba(0, 0, 0, 0.5), 0 0 16px rgba(10, 108, 255, 0.18)',
           boxSizing: 'border-box'
         }}
       >
@@ -131,7 +131,7 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
           <div style={{ position: 'relative', flexShrink: 0 }}>
             <img
               src="/logo-icon.png"
-              alt="Kavro Drive"
+              alt="Urbre"
               style={{
                 width: 40,
                 height: 40,
@@ -148,8 +148,8 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
               width: 12,
               height: 12,
               borderRadius: '50%',
-              backgroundColor: '#76D800',
-              border: '2px solid #121A21'
+              backgroundColor: '#0A6CFF',
+              border: '2px solid #0A2358'
             }} />
           </div>
 
@@ -165,8 +165,8 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
             }}>
               <span>Instalar o App</span>
               <span style={{
-                backgroundColor: 'rgba(118, 216, 0, 0.2)',
-                color: '#76D800',
+                backgroundColor: 'rgba(10, 108, 255, 0.2)',
+                color: '#0A6CFF',
                 fontSize: '0.62rem',
                 fontWeight: 800,
                 padding: '1px 5px',
@@ -195,8 +195,8 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
             type="button"
             onClick={handleInstallClick}
             style={{
-              backgroundColor: '#76D800',
-              color: '#121A21',
+              backgroundColor: '#0A6CFF',
+              color: '#FFFFFF',
               border: 'none',
               borderRadius: 10,
               padding: '8px 14px',
@@ -206,7 +206,7 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
               display: 'flex',
               alignItems: 'center',
               gap: 5,
-              boxShadow: '0 2px 8px rgba(118, 216, 0, 0.4)',
+              boxShadow: '0 2px 8px rgba(10, 108, 255, 0.4)',
               transition: 'all 0.15s ease'
             }}
           >
@@ -287,11 +287,11 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
               <img
                 src="/logo-icon.png"
-                alt="Kavro Drive"
+                alt="Urbre"
                 style={{ width: 48, height: 48, borderRadius: 12, border: '1px solid #E2E8F0' }}
               />
               <div>
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: '#121A21', margin: 0 }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: '#0A2358', margin: 0 }}>
                   Como Instalar no seu iPhone
                 </h3>
                 <p style={{ fontSize: '0.74rem', color: '#64748B', margin: '2px 0 0 0' }}>
@@ -429,11 +429,11 @@ export const PwaInstallBanner: React.FC<PwaInstallBannerProps> = ({
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
               <img
                 src="/logo-icon.png"
-                alt="Kavro Drive"
+                alt="Urbre"
                 style={{ width: 48, height: 48, borderRadius: 12, border: '1px solid #E2E8F0' }}
               />
               <div>
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: '#121A21', margin: 0 }}>
+                <h3 style={{ fontSize: '1.05rem', fontWeight: 900, color: '#0A2358', margin: 0 }}>
                   Como Instalar no Android
                 </h3>
                 <p style={{ fontSize: '0.74rem', color: '#64748B', margin: '2px 0 0 0' }}>

@@ -60,7 +60,7 @@ export const AdminMercadoPagoTab: React.FC<AdminMercadoPagoTabProps> = ({ onConf
   const [showWebhookSecret, setShowWebhookSecret] = useState(false);
   const [useForCard, setUseForCard] = useState(true);
   const [useForPassengerPix, setUseForPassengerPix] = useState(true);
-  const [statementDescriptor, setStatementDescriptor] = useState('KAVRO DRIVE');
+  const [statementDescriptor, setStatementDescriptor] = useState('URBRE');
   const [computedWebhookUrl, setComputedWebhookUrl] = useState('');
 
   const [copiedWebhook, setCopiedWebhook] = useState(false);
@@ -75,7 +75,7 @@ export const AdminMercadoPagoTab: React.FC<AdminMercadoPagoTabProps> = ({ onConf
     setWebhookSecret('');
     setUseForCard(cfg.useForCard !== false);
     setUseForPassengerPix(cfg.useForPassengerPix !== false);
-    setStatementDescriptor(cfg.statementDescriptor || 'KAVRO DRIVE');
+    setStatementDescriptor(cfg.statementDescriptor || 'URBRE');
     if (whUrl) {
       setComputedWebhookUrl(whUrl);
     } else if (cfg.webhookUrl) {
@@ -107,7 +107,7 @@ export const AdminMercadoPagoTab: React.FC<AdminMercadoPagoTabProps> = ({ onConf
       publicKey: publicKey.trim(),
       useForCard,
       useForPassengerPix,
-      statementDescriptor: statementDescriptor.trim() || 'KAVRO DRIVE'
+      statementDescriptor: statementDescriptor.trim() || 'URBRE'
     };
     if (accessToken.trim()) {
       payload.accessToken = accessToken.trim();
@@ -519,7 +519,7 @@ export const AdminMercadoPagoTab: React.FC<AdminMercadoPagoTabProps> = ({ onConf
               maxLength={22}
               value={statementDescriptor}
               onChange={(e) => setStatementDescriptor(e.target.value)}
-              placeholder="KAVRO DRIVE"
+              placeholder="URBRE"
               style={inputStyle}
             />
           </div>

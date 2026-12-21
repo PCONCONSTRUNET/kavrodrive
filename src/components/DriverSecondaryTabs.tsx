@@ -850,7 +850,7 @@ export const DriverSecondaryTabs: React.FC<DriverSecondaryTabsProps> = ({
                 {currentDriver.name}
               </div>
               <div style={{ fontSize: '0.72rem', color: '#6B7280', fontWeight: 700, marginTop: 2 }}>
-                ★ {(currentDriver.rating || 4.98).toFixed(2)} • Parceiro Kavro
+                ★ {(currentDriver.rating || 4.98).toFixed(2)} • Parceiro Urbre
               </div>
             </div>
           </div>
@@ -930,7 +930,7 @@ export const DriverSecondaryTabs: React.FC<DriverSecondaryTabsProps> = ({
                       height: 34,
                       borderRadius: 9,
                       backgroundColor: isActive ? '#1F2937' : '#F3F4F6',
-                      color: isActive ? '#A3E635' : '#111111',
+                      color: isActive ? '#5AA2FF' : '#111111',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -953,7 +953,7 @@ export const DriverSecondaryTabs: React.FC<DriverSecondaryTabsProps> = ({
                       fontWeight: 800,
                       padding: '2px 7px',
                       borderRadius: 999,
-                      backgroundColor: isActive ? '#A3E635' : '#E5E7EB',
+                      backgroundColor: isActive ? '#5AA2FF' : '#E5E7EB',
                       color: '#111111',
                       flexShrink: 0
                     }}>
@@ -2013,7 +2013,7 @@ export const DriverSecondaryTabs: React.FC<DriverSecondaryTabsProps> = ({
                                   padding: '2px 8px',
                                   borderRadius: 999,
                                   backgroundColor: '#111111',
-                                  color: '#A3E635'
+                                  color: '#5AA2FF'
                                 }}>
                                   Em uso hoje
                                 </span>
@@ -2418,7 +2418,7 @@ export const DriverSecondaryTabs: React.FC<DriverSecondaryTabsProps> = ({
                                   padding: 0,
                                   borderRadius: 7,
                                   overflow: 'hidden',
-                                  border: vehPhotoUrl === cand.url ? '2px solid #84CC16' : '1px solid #CBD5E1',
+                                  border: vehPhotoUrl === cand.url ? '2px solid #2F7DFF' : '1px solid #CBD5E1',
                                   background: '#0F172A',
                                   cursor: 'pointer'
                                 }}
@@ -2949,7 +2949,7 @@ export const DriverSecondaryTabs: React.FC<DriverSecondaryTabsProps> = ({
                     </div>
                   </>
                 ) : (
-                  <>Instrumento contratual de Motorista Parceiro Kavro Drive ({DRIVER_TERMS_CONTRACT_ID}).</>
+                  <>Instrumento contratual de Motorista Parceiro Urbre ({DRIVER_TERMS_CONTRACT_ID}).</>
                 )}
               </div>
               <button

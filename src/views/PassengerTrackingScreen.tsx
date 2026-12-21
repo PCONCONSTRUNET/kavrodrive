@@ -277,7 +277,7 @@ export const PassengerTrackingScreen: React.FC<PassengerTrackingScreenProps> = (
         <div style={{ width: 64, height: 64, borderRadius: '50%', backgroundColor: '#FEE2E2', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: 16 }}>
           <AlertCircle size={32} color="#DC2626" />
         </div>
-        <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#121A21', marginBottom: 8 }}>
+        <h2 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#0A2358', marginBottom: 8 }}>
           Viagem não encontrada
         </h2>
         <p style={{ fontSize: '0.85rem', color: '#64748B', maxWidth: 320, marginBottom: 20 }}>
@@ -380,7 +380,7 @@ export const PassengerTrackingScreen: React.FC<PassengerTrackingScreenProps> = (
           color: '#15803D',
           bg: '#F0FDF4',
           border: '#BBF7D0',
-          desc: 'Serviço finalizado e registrado no histórico oficial da Kavro Drive.'
+          desc: 'Serviço finalizado e registrado no histórico oficial da Urbre.'
         };
       case 'cancelada':
         return {
@@ -705,7 +705,7 @@ export const PassengerTrackingScreen: React.FC<PassengerTrackingScreenProps> = (
                     }}>
                       {isPassed ? '✓' : item.s}
                     </div>
-                    <span style={{ fontSize: '0.62rem', fontWeight: isCurrent ? 800 : 600, color: isCurrent ? '#121A21' : '#64748B' }}>
+                    <span style={{ fontSize: '0.62rem', fontWeight: isCurrent ? 800 : 600, color: isCurrent ? '#0A2358' : '#64748B' }}>
                       {item.label}
                     </span>
                   </div>
@@ -1055,11 +1055,11 @@ export const PassengerTrackingScreen: React.FC<PassengerTrackingScreenProps> = (
               </div>
 
               <div>
-                <div style={{ fontSize: '1rem', fontWeight: 900, color: '#121A21', lineHeight: 1.2 }}>
+                <div style={{ fontSize: '1rem', fontWeight: 900, color: '#0A2358', lineHeight: 1.2 }}>
                   {ride.driverName || 'Motorista Parceiro'}
                 </div>
                 <div style={{ fontSize: '0.74rem', color: '#64748B', marginTop: 1 }}>
-                  {ride.driverRating ? `★ ${Number(ride.driverRating).toFixed(2)} • ` : ''}Kavro Drive
+                  {ride.driverRating ? `★ ${Number(ride.driverRating).toFixed(2)} • ` : ''}Urbre
                 </div>
                 {!isExternalTracking && ride.driverPhone && (
                   <div style={{ fontSize: '0.72rem', color: '#16A34A', fontWeight: 700, marginTop: 2 }}>
@@ -1169,7 +1169,7 @@ export const PassengerTrackingScreen: React.FC<PassengerTrackingScreenProps> = (
               </button>
 
               <a
-                href={`https://wa.me/${driverPhone}?text=Ol%C3%A1,%20falo%20sobre%20a%20solicita%C3%A7%C3%A3o%20${encodeURIComponent(ride.id)}%20na%20Kavro%20Drive.`}
+                href={`https://wa.me/${driverPhone}?text=Ol%C3%A1,%20falo%20sobre%20a%20solicita%C3%A7%C3%A3o%20${encodeURIComponent(ride.id)}%20na%20Urbre.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

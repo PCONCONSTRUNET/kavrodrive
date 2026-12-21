@@ -1,13 +1,13 @@
 {
   "id": "/motora",
-  "name": "KAVRO DRIVE - App do Motorista & Painel",
-  "short_name": "Kavro Motorista",
-  "description": "App do motorista parceiro e painel operacional KAVRO DRIVE.",
+  "name": "URBRE - App do Motorista & Painel",
+  "short_name": "Urbre Motorista",
+  "description": "App do motorista parceiro e painel operacional URBRE.",
   "start_url": "/motora",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#121A21",
-  "theme_color": "#121A21",
+  "background_color": "#0A2358",
+  "theme_color": "#0A2358",
   "orientation": "portrait-primary",
   "icons": [
     {

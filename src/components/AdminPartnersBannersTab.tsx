@@ -48,7 +48,7 @@ const AREA_TABS: AreaTabMeta[] = [
     id: 'site',
     shortLabel: 'Site Oficial (Home)',
     title: 'Site Oficial — Home Pública (/)',
-    description: 'Patrocinadores e logos exibidos fora do app, na página inicial pública da Kavro Drive.',
+    description: 'Patrocinadores e logos exibidos fora do app, na página inicial pública da Urbre.',
     configFlag: 'partnerShowOnSite',
     defaultEnabled: true,
     isSite: true,
@@ -430,9 +430,9 @@ export const AdminPartnersBannersTab: React.FC<AdminPartnersBannersTabProps> = (
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.82rem', fontWeight: 800 }}>
                   {tab.isSite ? (
-                    <Globe size={15} color={isSelected ? '#76D800' : '#0F172A'} />
+                    <Globe size={15} color={isSelected ? '#0A6CFF' : '#0F172A'} />
                   ) : (
-                    <Smartphone size={15} color={isSelected ? '#76D800' : '#15803D'} />
+                    <Smartphone size={15} color={isSelected ? '#0A6CFF' : '#15803D'} />
                   )}
                   <span>{tab.shortLabel}</span>
                 </span>
@@ -771,7 +771,7 @@ export const AdminPartnersBannersTab: React.FC<AdminPartnersBannersTabProps> = (
               borderRadius: 8,
               border: 'none',
               backgroundColor: '#0F172A',
-              color: '#76D800',
+              color: '#0A6CFF',
               fontSize: '0.84rem',
               fontWeight: 700,
               display: 'inline-flex',

@@ -187,7 +187,7 @@ export const InlineMapPinView: React.FC<InlineMapPinViewProps> = ({
             flexShrink: 0,
           }}
         >
-          {mapLayer === 'streets' ? <Layers size={13} /> : <MapIcon size={13} color="#76D800" />}
+          {mapLayer === 'streets' ? <Layers size={13} /> : <MapIcon size={13} color="#0A6CFF" />}
           <span>{mapLayer === 'streets' ? 'Satélite' : 'Mapa'}</span>
         </button>
       </div>

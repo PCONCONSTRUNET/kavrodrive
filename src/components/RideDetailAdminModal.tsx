@@ -100,8 +100,8 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
               display: 'inline-flex',
               alignItems: 'center',
               gap: 5,
-              backgroundColor: '#121A21',
-              color: '#76D800',
+              backgroundColor: '#0A2358',
+              color: '#0A6CFF',
               fontWeight: 800,
               fontSize: '0.84rem',
               padding: '4px 10px',
@@ -114,7 +114,7 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                 title="Copiar código"
                 style={{ background: 'none', border: 'none', color: '#94A3B8', cursor: 'pointer', padding: 0, display: 'flex' }}
               >
-                {copied ? <Check size={12} color="#76D800" /> : <Copy size={12} />}
+                {copied ? <Check size={12} color="#0A6CFF" /> : <Copy size={12} />}
               </button>
             </span>
 
@@ -231,12 +231,12 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                 width: 40,
                 height: 40,
                 borderRadius: 12,
-                backgroundColor: 'rgba(118, 216, 0, 0.15)',
-                border: '1px solid rgba(118, 216, 0, 0.35)',
+                backgroundColor: 'rgba(10, 108, 255, 0.15)',
+                border: '1px solid rgba(10, 108, 255, 0.35)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#76D800',
+                color: '#0A6CFF',
                 flexShrink: 0
               }}>
                 <Calendar size={20} />
@@ -255,8 +255,8 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
               <div style={{ fontSize: '0.64rem', fontWeight: 800, color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
                 Horário Previsto
               </div>
-              <div style={{ fontSize: '1.05rem', fontWeight: 900, color: '#76D800', letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: 5, justifyContent: 'flex-end', marginTop: 1 }}>
-                <Clock size={15} color="#76D800" />
+              <div style={{ fontSize: '1.05rem', fontWeight: 900, color: '#0A6CFF', letterSpacing: '-0.02em', display: 'flex', alignItems: 'center', gap: 5, justifyContent: 'flex-end', marginTop: 1 }}>
+                <Clock size={15} color="#0A6CFF" />
                 <span>{ride.time}</span>
               </div>
             </div>
@@ -334,17 +334,17 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
 
           {(ride.status === 'a_caminho' || ride.status === 'em_andamento') && (
             <div style={{
-              backgroundColor: '#121A21',
+              backgroundColor: '#0A2358',
               borderRadius: 12,
               padding: '9px 12px',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
               gap: 10,
-              border: '1px solid #76D800'
+              border: '1px solid #0A6CFF'
             }}>
               <div>
-                <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#76D800' }}>
+                <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#0A6CFF' }}>
                   GPS em Tempo Real Ativo
                 </div>
                 <div style={{ fontSize: '0.68rem', color: '#94A3B8' }}>
@@ -359,14 +359,14 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                 style={{
                   padding: '7px 13px',
                   borderRadius: 10,
-                  backgroundColor: '#76D800',
-                  color: '#121A21',
+                  backgroundColor: '#0A6CFF',
+                  color: '#FFFFFF',
                   fontWeight: 800,
                   fontSize: '0.78rem',
                   border: 'none',
                   cursor: 'pointer',
                   whiteSpace: 'nowrap',
-                  boxShadow: '0 2px 8px rgba(118, 216, 0, 0.35)'
+                  boxShadow: '0 2px 8px rgba(10, 108, 255, 0.35)'
                 }}
               >
                 Abrir GPS
@@ -423,8 +423,8 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                   width: 36,
                   height: 36,
                   borderRadius: '50%',
-                  backgroundColor: '#121A21',
-                  color: '#76D800',
+                  backgroundColor: '#0A2358',
+                  color: '#0A6CFF',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -438,7 +438,7 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                   <div style={{ fontSize: '0.64rem', color: '#64748B', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.04em' }}>
                     Passageiro
                   </div>
-                  <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#121A21', lineHeight: 1.2 }}>
+                  <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#0A2358', lineHeight: 1.2 }}>
                     {ride.clientName}
                   </div>
                   <div style={{ fontSize: '0.75rem', color: '#64748B', fontWeight: 600 }}>
@@ -474,7 +474,7 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                   href={`tel:${cleanPhone}`}
                   title="Ligar"
                   style={{
-                    backgroundColor: '#121A21',
+                    backgroundColor: '#0A2358',
                     color: '#ffffff',
                     width: 34,
                     height: 34,
@@ -582,18 +582,18 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                   width: 14,
                   height: 14,
                   borderRadius: '50%',
-                  backgroundColor: 'rgba(118, 216, 0, 0.2)',
+                  backgroundColor: 'rgba(10, 108, 255, 0.2)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   flexShrink: 0,
                   marginTop: 2
                 }}>
-                  <div style={{ width: 6, height: 6, borderRadius: '50%', backgroundColor: '#76D800' }} />
+                  <div style={{ width: 6, height: 6, borderRadius: '50%', backgroundColor: '#0A6CFF' }} />
                 </div>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontSize: '0.62rem', color: '#64748B', fontWeight: 600 }}>Embarque</div>
-                  <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#121A21', lineHeight: 1.25 }}>
+                  <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#0A2358', lineHeight: 1.25 }}>
                     {ride.origin.address}
                   </div>
                   {ride.origin.reference && (
@@ -608,18 +608,18 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                   width: 14,
                   height: 14,
                   borderRadius: '50%',
-                  backgroundColor: 'rgba(18, 26, 33, 0.1)',
+                  backgroundColor: 'rgba(10, 35, 88, 0.1)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   flexShrink: 0,
                   marginTop: 2
                 }}>
-                  <MapPin size={9} color="#121A21" />
+                  <MapPin size={9} color="#0A2358" />
                 </div>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontSize: '0.62rem', color: '#64748B', fontWeight: 600 }}>Destino</div>
-                  <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#121A21', lineHeight: 1.25 }}>
+                  <div style={{ fontSize: '0.8rem', fontWeight: 700, color: '#0A2358', lineHeight: 1.25 }}>
                     {ride.destination.address}
                   </div>
                 </div>
@@ -645,7 +645,7 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                 borderRadius: 10
               }}
             >
-              <Navigation size={13} color="#76D800" />
+              <Navigation size={13} color="#0A6CFF" />
               <span>Navegar no Google Maps / Waze</span>
             </a>
           </div>
@@ -723,7 +723,7 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                     <span style={{
                       fontSize: '0.68rem',
                       fontWeight: 800,
-                      color: ride.paymentMethod === 'pix' ? '#2DD4BF' : ride.paymentMethod === 'dinheiro' || ride.paymentMethod === 'carteira' ? '#A3E635' : ride.paymentMethod === 'apple_pay' ? '#FFFFFF' : '#93C5FD',
+                      color: ride.paymentMethod === 'pix' ? '#2DD4BF' : ride.paymentMethod === 'dinheiro' || ride.paymentMethod === 'carteira' ? '#5AA2FF' : ride.paymentMethod === 'apple_pay' ? '#FFFFFF' : '#93C5FD',
                       textTransform: 'uppercase'
                     }}>
                       {getPaymentMethodLabel(ride.paymentMethod)}
@@ -740,13 +740,13 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                       gap: 5,
                       fontSize: '0.82rem',
                       fontWeight: 800,
-                      color: '#76D800',
-                      backgroundColor: 'rgba(118, 216, 0, 0.12)',
+                      color: '#0A6CFF',
+                      backgroundColor: 'rgba(10, 108, 255, 0.12)',
                       padding: '2px 8px',
                       borderRadius: 6,
-                      border: '1px solid rgba(118, 216, 0, 0.25)'
+                      border: '1px solid rgba(10, 108, 255, 0.25)'
                     }}>
-                      <Calendar size={13} color="#76D800" />
+                      <Calendar size={13} color="#0A6CFF" />
                       <span>{ride.date.split('-').reverse().join('/')}</span>
                     </span>
                     <span style={{ color: '#94A3B8', fontSize: '0.76rem' }}>•</span>
@@ -881,17 +881,17 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
               gap: 8,
               padding: '11px 16px',
               borderRadius: 12,
-              backgroundColor: '#121A21',
-              color: '#76D800',
-              border: '1.5px solid #76D800',
+              backgroundColor: '#0A2358',
+              color: '#0A6CFF',
+              border: '1.5px solid #0A6CFF',
               fontSize: '0.85rem',
               fontWeight: 800,
               cursor: 'pointer',
-              boxShadow: '0 3px 12px rgba(118, 216, 0, 0.25)',
+              boxShadow: '0 3px 12px rgba(10, 108, 255, 0.25)',
               transition: 'all 0.15s ease'
             }}
           >
-            <FileText size={17} color="#76D800" />
+            <FileText size={17} color="#0A6CFF" />
             <span>🧾 Gerar Comprovante do Pagamento</span>
           </button>
 
@@ -907,11 +907,11 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                 style={{
                   padding: '7px 4px',
                   borderRadius: 8,
-                  border: ride.status === 'confirmada' ? '2px solid #76D800' : '1px solid #E2E8F0',
-                  backgroundColor: ride.status === 'confirmada' ? 'rgba(118, 216, 0, 0.1)' : '#ffffff',
+                  border: ride.status === 'confirmada' ? '2px solid #0A6CFF' : '1px solid #E2E8F0',
+                  backgroundColor: ride.status === 'confirmada' ? 'rgba(10, 108, 255, 0.1)' : '#ffffff',
                   fontSize: '0.72rem',
                   fontWeight: 700,
-                  color: '#121A21',
+                  color: '#0A2358',
                   cursor: 'pointer'
                 }}
               >
@@ -978,7 +978,7 @@ export const RideDetailAdminModal: React.FC<RideDetailAdminModalProps> = ({
                   borderRadius: 10,
                   backgroundColor: '#F1F5F9',
                   border: '1px solid #CBD5E1',
-                  color: '#121A21',
+                  color: '#0A2358',
                   fontSize: '0.78rem',
                   fontWeight: 800,
                   cursor: 'pointer'

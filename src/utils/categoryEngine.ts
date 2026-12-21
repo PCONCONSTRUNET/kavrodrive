@@ -157,7 +157,7 @@ export function normalizeCategoriesFromConfig(config?: Partial<SystemConfig> | n
   // Mantém estritamente as 2 opções oficiais da plataforma: Padrão e Entregas
   const hasKavroIds = rawList.some(c =>
     c.id === 'kavro_go' || c.id === 'kavro_plus' || c.id === 'kavro_exec' || c.id === 'kavro_entregas' ||
-    String(c.name || '').toUpperCase().includes('KAVRO GO') ||
+    ['URBRE GO', 'KAVRO GO'].some(n => String(c.name || '').toUpperCase().includes(n)) ||
     String(c.name || '').toUpperCase() === 'PADRÃO'
   );
 
@@ -202,8 +202,8 @@ export function normalizeCategoriesFromConfig(config?: Partial<SystemConfig> | n
 
     const rawName = String(item.name || '').trim();
     const isLegacyDefaultName =
-      (mappedId === 'kavro_go' && (!rawName || rawName.toUpperCase() === 'KAVRO GO')) ||
-      (mappedId === 'kavro_entregas' && (!rawName || rawName.toUpperCase() === 'KAVRO ENTREGAS'));
+      (mappedId === 'kavro_go' && (!rawName || ['URBRE GO', 'KAVRO GO'].includes(rawName.toUpperCase()))) ||
+      (mappedId === 'kavro_entregas' && (!rawName || rawName.toUpperCase() === 'URBRE ENTREGAS'));
 
     mappedList.push({
       id: mappedId === 'kavro_go' || mappedId === 'kavro_entregas' ? mappedId : (item.id || def.id),

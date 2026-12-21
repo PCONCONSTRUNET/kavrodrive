@@ -346,7 +346,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                 Carteira
               </h2>
               <div style={{ fontSize: '0.71rem', fontWeight: 600, color: '#64748B' }}>
-                Saldo Kavro e formas de pagamento
+                Saldo Urbre e formas de pagamento
               </div>
             </div>
           </div>
@@ -374,7 +374,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                 <RefreshCw size={15} className={loadingWallet ? 'animate-spin' : undefined} />
               </button>
             )}
-            <img src="/logo-horizontal.png" alt="KAVRO" style={{ height: 20, objectFit: 'contain' }} />
+            <img src="/logo-horizontal.png" alt="URBRE" style={{ height: 20, objectFit: 'contain' }} />
           </div>
         </div>
 
@@ -437,7 +437,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                 </div>
               )}
 
-              {/* ── HERO CARD DE SALDO (INSPIRADO NA CARTEIRA UBER + PALETA KAVRO) */}
+              {/* ── HERO CARD DE SALDO (INSPIRADO NA CARTEIRA UBER + PALETA URBRE) */}
               <div style={{
                 background: 'linear-gradient(155deg, #0B1117 0%, #15222C 100%)',
                 borderRadius: 22,
@@ -449,7 +449,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
                   <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#94A3B8' }}>
-                    Saldo Kavro Drive
+                    Saldo Urbre
                   </span>
                   <button
                     type="button"
@@ -478,7 +478,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                 </div>
 
                 <div style={{ fontSize: '0.74rem', color: '#94A3B8', marginTop: 8, display: 'flex', alignItems: 'center', gap: 6 }}>
-                  <ShieldCheck size={14} color="#76D800" />
+                  <ShieldCheck size={14} color="#0A6CFF" />
                   <span>Use nas corridas sem esperar aprovação • Depósito mínimo R$ 20,00</span>
                 </div>
 
@@ -506,7 +506,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                     type="button"
                     onClick={() => handleOpenDeposit(depositMethod)}
                     style={{
-                      backgroundColor: '#76D800',
+                      backgroundColor: '#0A6CFF',
                       color: '#0B1117',
                       border: 'none',
                       borderRadius: 999,
@@ -517,7 +517,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                       alignItems: 'center',
                       gap: 6,
                       cursor: 'pointer',
-                      boxShadow: '0 6px 16px rgba(118, 216, 0, 0.28)'
+                      boxShadow: '0 6px 16px rgba(10, 108, 255, 0.28)'
                     }}
                   >
                     <Plus size={16} strokeWidth={2.8} />
@@ -578,7 +578,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                           display: 'inline-block',
                           padding: 10,
                           borderRadius: 16,
-                          border: '2px solid #76D800',
+                          border: '2px solid #0A6CFF',
                           backgroundColor: '#FFFFFF',
                           marginBottom: 12
                         }}>
@@ -666,7 +666,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
                                 borderRadius: 10,
                                 border: active ? '1.5px solid #0F172A' : '1px solid #E2E8F0',
                                 backgroundColor: active ? '#0F172A' : '#F8FAFC',
-                                color: active ? '#76D800' : '#0F172A',
+                                color: active ? '#0A6CFF' : '#0F172A',
                                 fontSize: '0.8rem',
                                 fontWeight: 800,
                                 cursor: 'pointer'
@@ -1185,7 +1185,7 @@ export const PassengerWalletModal: React.FC<PassengerWalletModalProps> = ({
             isOpen
             mode="fullscreen"
             title="Adicionar cartão à Carteira"
-            subtitle="Pagamento criptografado à vista (1x, sem parcelamento) para depósitos e corridas Kavro"
+            subtitle="Pagamento criptografado à vista (1x, sem parcelamento) para depósitos e corridas Urbre"
             submitLabel="Salvar Cartão na Carteira"
             initialHolderName={currentUser.name || ''}
             initialHolderCpf={currentUser.document || ''}

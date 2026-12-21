@@ -120,7 +120,7 @@ export const RideCheckAlertModal: React.FC<RideCheckAlertModalProps> = ({
             </div>
             <div>
               <div style={{ fontSize: '0.7rem', fontWeight: 900, color: '#B45309', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
-                RideCheck Ativo • Kavro Segurança
+                RideCheck Ativo • Urbre Segurança
               </div>
               <h3 style={{ margin: 0, fontSize: '1.08rem', fontWeight: 900, color: '#111111' }}>
                 Está tudo bem na viagem?

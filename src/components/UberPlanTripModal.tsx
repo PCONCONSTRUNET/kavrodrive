@@ -900,7 +900,7 @@ export const UberPlanTripModal: React.FC<UberPlanTripModalProps> = ({
                     borderRadius: 10,
                     border: 'none',
                     backgroundColor: '#0F172A',
-                    color: '#76D800',
+                    color: '#0A6CFF',
                     fontSize: '0.8rem',
                     fontWeight: 800,
                     cursor: 'pointer',
@@ -1410,7 +1410,7 @@ export const UberPlanTripModal: React.FC<UberPlanTripModalProps> = ({
                   padding: '4px 10px',
                   borderRadius: 999,
                   backgroundColor: '#0F172A',
-                  color: '#76D800',
+                  color: '#0A6CFF',
                   fontSize: '0.7rem',
                   fontWeight: 800,
                 }}

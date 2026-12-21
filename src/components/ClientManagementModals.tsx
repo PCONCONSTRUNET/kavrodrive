@@ -117,17 +117,17 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
               width: 36,
               height: 36,
               borderRadius: 12,
-              backgroundColor: '#121A21',
+              backgroundColor: '#0A2358',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#76D800',
+              color: '#0A6CFF',
               flexShrink: 0
             }}>
               {clientToEdit ? <Edit2 size={18} /> : <User size={19} />}
             </div>
             <div>
-              <h3 style={{ fontSize: '1rem', fontWeight: 900, color: '#121A21', lineHeight: 1.1 }}>
+              <h3 style={{ fontSize: '1rem', fontWeight: 900, color: '#0A2358', lineHeight: 1.1 }}>
                 {clientToEdit ? 'Editar Cliente' : 'Novo Cliente Manual'}
               </h3>
               <p style={{ fontSize: '0.7rem', color: '#64748B', marginTop: 1 }}>
@@ -177,7 +177,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
                   fontSize: '0.86rem',
                   fontWeight: 600,
                   backgroundColor: '#FFFFFF',
-                  color: '#121A21'
+                  color: '#0A2358'
                 }}
               />
               <User size={15} color="#94A3B8" style={{ position: 'absolute', left: 11, top: 11 }} />
@@ -204,7 +204,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
                   fontSize: '0.86rem',
                   fontWeight: 600,
                   backgroundColor: '#FFFFFF',
-                  color: '#121A21'
+                  color: '#0A2358'
                 }}
               />
               <Phone size={15} color="#25D366" style={{ position: 'absolute', left: 11, top: 11 }} />
@@ -229,7 +229,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
                   border: '1px solid #CBD5E1',
                   fontSize: '0.86rem',
                   backgroundColor: '#FFFFFF',
-                  color: '#121A21'
+                  color: '#0A2358'
                 }}
               />
               <FileText size={15} color="#94A3B8" style={{ position: 'absolute', left: 11, top: 11 }} />
@@ -254,7 +254,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
                   border: '1px solid #CBD5E1',
                   fontSize: '0.86rem',
                   backgroundColor: '#FFFFFF',
-                  color: '#121A21'
+                  color: '#0A2358'
                 }}
               />
               <Mail size={15} color="#94A3B8" style={{ position: 'absolute', left: 11, top: 11 }} />
@@ -279,7 +279,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
                   border: '1px solid #CBD5E1',
                   fontSize: '0.86rem',
                   backgroundColor: '#FFFFFF',
-                  color: '#121A21'
+                  color: '#0A2358'
                 }}
               />
               <MapPin size={15} color="#94A3B8" style={{ position: 'absolute', left: 11, top: 11 }} />
@@ -303,7 +303,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
                 border: '1px solid #CBD5E1',
                 fontSize: '0.82rem',
                 backgroundColor: '#FFFFFF',
-                color: '#121A21',
+                color: '#0A2358',
                 resize: 'none'
               }}
             />
@@ -323,7 +323,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
               justifyContent: 'center',
               gap: 8,
               borderRadius: 14,
-              boxShadow: '0 4px 16px rgba(118, 216, 0, 0.4)',
+              boxShadow: '0 4px 16px rgba(10, 108, 255, 0.4)',
               marginTop: 4
             }}
           >
@@ -743,7 +743,7 @@ export const ClientDetailModal: React.FC<ClientDetailModalProps> = ({
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingBottom: 8, borderBottom: '1px solid #F1F5F9' }}>
                   <div style={{ fontSize: '0.82rem', fontWeight: 700, color: '#0F172A', display: 'flex', alignItems: 'center', gap: 6 }}>
                     <Sparkles size={14} />
-                    Pontuação Automática (Kavro Score)
+                    Pontuação Automática (Urbre Score)
                   </div>
                   <span style={{
                     padding: '2px 8px',
@@ -961,7 +961,7 @@ export const ClientDetailModal: React.FC<ClientDetailModalProps> = ({
                             </div>
                           </td>
                           <td style={{ padding: '10px 12px', color: '#334155' }}>
-                            {r.driverName || 'Frota Kavro'}
+                            {r.driverName || 'Frota Urbre'}
                           </td>
                           <td style={{ padding: '10px 12px', color: '#334155' }}>
                             <PaymentMethodBadge method={r.paymentMethod} compact iconSize={13} />

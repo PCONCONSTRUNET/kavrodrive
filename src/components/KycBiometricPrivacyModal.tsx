@@ -17,7 +17,7 @@ export const KycBiometricPrivacyModal: React.FC<KycBiometricPrivacyModalProps> =
 }) => {
   if (!isOpen) return null;
 
-  const companyName = config?.companyName || 'KAVRO DRIVE';
+  const companyName = config?.companyName || 'URBRE';
   const companyEmail = config?.companyEmail || 'contato@kavrodrive.com.br';
   const companyPhone = formatPhone(config?.companyPhone || '(48) 99691-5303');
 
@@ -73,12 +73,12 @@ export const KycBiometricPrivacyModal: React.FC<KycBiometricPrivacyModalProps> =
                 width: 38,
                 height: 38,
                 borderRadius: 12,
-                backgroundColor: 'rgba(118, 216, 0, 0.15)',
-                border: '1.5px solid #76D800',
+                backgroundColor: 'rgba(10, 108, 255, 0.15)',
+                border: '1.5px solid #0A6CFF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#76D800'
+                color: '#0A6CFF'
               }}
             >
               <ShieldCheck size={22} />
@@ -87,7 +87,7 @@ export const KycBiometricPrivacyModal: React.FC<KycBiometricPrivacyModalProps> =
               <div style={{ fontSize: '0.98rem', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.2 }}>
                 Privacidade & Dados Biométricos (KYC)
               </div>
-              <div style={{ fontSize: '0.70rem', color: '#76D800', fontWeight: 700, letterSpacing: '0.04em' }}>
+              <div style={{ fontSize: '0.70rem', color: '#0A6CFF', fontWeight: 700, letterSpacing: '0.04em' }}>
                 MOTORISTA PARCEIRO • CONFORMIDADE LGPD
               </div>
             </div>
@@ -129,13 +129,13 @@ export const KycBiometricPrivacyModal: React.FC<KycBiometricPrivacyModalProps> =
           {/* Card Resumo do Fluxo */}
           <div
             style={{
-              backgroundColor: 'rgba(118, 216, 0, 0.08)',
-              border: '1px solid rgba(118, 216, 0, 0.25)',
+              backgroundColor: 'rgba(10, 108, 255, 0.08)',
+              border: '1px solid rgba(10, 108, 255, 0.25)',
               borderRadius: 16,
               padding: '14px 16px'
             }}
           >
-            <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#76D800', marginBottom: 4 }}>
+            <div style={{ fontSize: '0.86rem', fontWeight: 800, color: '#0A6CFF', marginBottom: 4 }}>
               Como funciona o ciclo dos seus documentos e biometria:
             </div>
             <div style={{ fontSize: '0.80rem', color: '#E2E8F0', lineHeight: 1.45 }}>
@@ -241,8 +241,8 @@ export const KycBiometricPrivacyModal: React.FC<KycBiometricPrivacyModalProps> =
             </div>
             <div>
               Você pode requerer a qualquer momento a confirmação de exclusão dos seus dados através do e-mail{' '}
-              <span style={{ color: '#76D800', fontWeight: 700 }}>{companyEmail}</span> ou WhatsApp{' '}
-              <span style={{ color: '#76D800', fontWeight: 700 }}>{companyPhone}</span>.
+              <span style={{ color: '#0A6CFF', fontWeight: 700 }}>{companyEmail}</span> ou WhatsApp{' '}
+              <span style={{ color: '#0A6CFF', fontWeight: 700 }}>{companyPhone}</span>.
             </div>
           </div>
         </div>
@@ -265,8 +265,8 @@ export const KycBiometricPrivacyModal: React.FC<KycBiometricPrivacyModalProps> =
               width: '100%',
               height: 46,
               borderRadius: 12,
-              backgroundColor: '#76D800',
-              color: '#000000',
+              backgroundColor: '#0A6CFF',
+              color: '#FFFFFF',
               border: 'none',
               fontWeight: 900,
               fontSize: '0.90rem',
@@ -275,7 +275,7 @@ export const KycBiometricPrivacyModal: React.FC<KycBiometricPrivacyModalProps> =
               alignItems: 'center',
               justifyContent: 'center',
               gap: 8,
-              boxShadow: '0 4px 16px rgba(118, 216, 0, 0.3)'
+              boxShadow: '0 4px 16px rgba(10, 108, 255, 0.3)'
             }}
           >
             <CheckCircle2 size={18} />

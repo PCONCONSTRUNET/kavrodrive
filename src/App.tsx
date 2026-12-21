@@ -56,7 +56,7 @@ const RouteLoadingFallback: React.FC = () => (
       fontFamily: "'Inter', sans-serif",
     }}
   >
-    <img src="/logo-horizontal-white.png" alt="KAVRO DRIVE" style={{ height: 28, objectFit: 'contain' }} />
+    <img src="/logo-horizontal-white.png" alt="URBRE" style={{ height: 28, objectFit: 'contain' }} />
     <div style={{ fontSize: '0.82rem', color: '#94A3B8', fontWeight: 600 }}>Carregando...</div>
   </div>
 );
@@ -89,7 +89,7 @@ const WelcomeScreen: React.FC<{
             display: 'flex', alignItems: 'center', gap: 6,
             backgroundColor: '#FFFFFF', border: '1.5px solid #E2E8F0',
             padding: '6px 13px', borderRadius: 20,
-            fontSize: '0.78rem', fontWeight: 600, color: '#121A21', textDecoration: 'none',
+            fontSize: '0.78rem', fontWeight: 600, color: '#0A2358', textDecoration: 'none',
             boxShadow: '0 2px 6px rgba(0,0,0,0.04)',
           }}
         >
@@ -109,10 +109,10 @@ const WelcomeScreen: React.FC<{
         padding: '0 8px',
         marginTop: -10,
       }}>
-        {/* Logo Oficial KAVRO DRIVE */}
+        {/* Logo Oficial URBRE */}
         <img
           src="/logo-02.png"
-          alt="KAVRO DRIVE"
+          alt="URBRE"
           style={{
             width: 220,
             height: 165,
@@ -125,7 +125,7 @@ const WelcomeScreen: React.FC<{
         <h1 style={{
           fontSize: '1.35rem',
           fontWeight: 800,
-          color: '#121A21',
+          color: '#0A2358',
           lineHeight: 1.22,
           letterSpacing: '-0.02em',
           marginBottom: 8,
@@ -160,13 +160,13 @@ const WelcomeScreen: React.FC<{
             width: '100%', padding: '13px',
             backgroundColor: '#FFFFFF',
             border: '1.5px solid #E2E8F0',
-            borderRadius: 16, color: '#121A21',
+            borderRadius: 16, color: '#0A2358',
             fontSize: '0.9rem', fontWeight: 700, cursor: 'pointer',
             display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
             boxShadow: '0 2px 8px rgba(0,0,0,0.04)',
           }}
         >
-          <User size={16} color="#76D800" />
+          <User size={16} color="#0A6CFF" />
           <span>Já tenho conta — Entrar</span>
         </button>
 
@@ -697,7 +697,7 @@ const DriverRoute: React.FC<{
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <span style={{ fontSize: '1.12rem', fontWeight: 800, letterSpacing: '-0.02em', color: '#FFFFFF' }}>
-              Kavro Drive
+              Urbre
             </span>
             <span style={{
               backgroundColor: '#27272A',
@@ -1015,16 +1015,16 @@ export const App: React.FC = () => {
     const titleMeta = document.getElementById('apple-app-title');
     if (/^\/(administracion|motora|motorista)(\/|$)/i.test(p)) {
       if (manifestLink) manifestLink.setAttribute('href', '/manifest-admin.json');
-      if (titleMeta) titleMeta.setAttribute('content', 'Kavro Motorista');
+      if (titleMeta) titleMeta.setAttribute('content', 'Urbre Motorista');
     } else if (/^\/kavro-drive(\/|$)/i.test(p)) {
       if (manifestLink) manifestLink.setAttribute('href', '/manifest-driver.json');
-      if (titleMeta) titleMeta.setAttribute('content', 'Kavro Motorista');
+      if (titleMeta) titleMeta.setAttribute('content', 'Urbre Motorista');
     } else if (/^\/(cliente|app)(\/|$)/i.test(p)) {
       if (manifestLink) manifestLink.setAttribute('href', '/manifest-client.json');
-      if (titleMeta) titleMeta.setAttribute('content', 'KAVRO DRIVE');
+      if (titleMeta) titleMeta.setAttribute('content', 'URBRE');
     } else {
       if (manifestLink) manifestLink.setAttribute('href', '/manifest.json');
-      if (titleMeta) titleMeta.setAttribute('content', 'KAVRO DRIVE');
+      if (titleMeta) titleMeta.setAttribute('content', 'URBRE');
     }
   }, [location.pathname]);
 
@@ -1276,7 +1276,7 @@ export const App: React.FC = () => {
         element={<DriverRoute rides={rides} config={config} refreshData={refreshData} />}
       />
 
-      {/* Rota 404 dedicada no tema Kavro Drive */}
+      {/* Rota 404 dedicada no tema Urbre */}
       <Route
         path="*"
         element={(
@@ -1287,7 +1287,7 @@ export const App: React.FC = () => {
               </div>
               <h1 style={{ fontSize: '26px', fontWeight: 800, margin: '0 0 10px 0', letterSpacing: '-0.02em' }}>Rota não encontrada</h1>
               <p style={{ fontSize: '14px', color: '#94A3B8', lineHeight: 1.6, margin: '0 0 24px 0' }}>
-                O endereço acessado não existe ou foi movido na plataforma Kavro Drive. Escolha um dos destinos abaixo para continuar.
+                O endereço acessado não existe ou foi movido na plataforma Urbre. Escolha um dos destinos abaixo para continuar.
               </p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                 <a href="/" style={{ display: 'block', padding: '12px 16px', borderRadius: '10px', background: '#74C165', color: '#0B1117', fontWeight: 700, fontSize: '14px', textDecoration: 'none' }}>

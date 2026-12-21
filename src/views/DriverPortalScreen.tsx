@@ -1207,7 +1207,7 @@ export const DriverPortalScreen: React.FC<DriverPortalScreenProps> = ({
           alignItems: 'center',
           justifyContent: 'space-between'
         }}>
-          <img src="/logo-horizontal-white.png" alt="Kavro Drive" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
+          <img src="/logo-horizontal-white.png" alt="Urbre" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
           <span style={{ color: '#FFFFFF', fontSize: '0.8rem', fontWeight: 500, opacity: 0.8 }}>Motorista parceiro</span>
         </header>
 
@@ -1291,7 +1291,7 @@ export const DriverPortalScreen: React.FC<DriverPortalScreenProps> = ({
                   onClick={() => { setAuthMode('register'); setRegStep(1); setRegTermsAccepted(false); setAuthError(''); setLoginNotFound(false); }}
                   style={{ ...uPrimaryBtn(), backgroundColor: '#F3F3F3', color: '#000000' }}
                 >
-                  Quero dirigir com a Kavro
+                  Quero dirigir com a Urbre
                 </button>
               </form>
             ) : (
@@ -1574,7 +1574,7 @@ export const DriverPortalScreen: React.FC<DriverPortalScreenProps> = ({
                                   padding: 0,
                                   borderRadius: 8,
                                   overflow: 'hidden',
-                                  border: selected ? '2px solid #84CC16' : '1px solid #E2E8F0',
+                                  border: selected ? '2px solid #2F7DFF' : '1px solid #E2E8F0',
                                   background: '#0F172A',
                                   cursor: 'pointer'
                                 }}
@@ -1841,7 +1841,7 @@ export const DriverPortalScreen: React.FC<DriverPortalScreenProps> = ({
           alignItems: 'center',
           justifyContent: 'space-between'
         }}>
-          <img src="/logo-horizontal-white.png" alt="Kavro Drive" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
+          <img src="/logo-horizontal-white.png" alt="Urbre" style={{ height: 28, width: 'auto', objectFit: 'contain' }} />
           <button
             type="button"
             onClick={handleLogoutDriver}
@@ -3334,7 +3334,7 @@ export const DriverPortalScreen: React.FC<DriverPortalScreenProps> = ({
                                 padding: '1px 7px',
                                 borderRadius: 999,
                                 backgroundColor: '#111111',
-                                color: '#A3E635'
+                                color: '#5AA2FF'
                               }}>
                                 Atual
                               </span>

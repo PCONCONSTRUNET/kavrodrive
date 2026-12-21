@@ -58,8 +58,8 @@ function supabaseApiPlugin(envVars: Record<string, string>) {
         const html = fs.readFileSync(indexHtmlPath, 'utf8')
         const adminHtml = html
           .replace('href="/manifest.json"', 'href="/manifest-admin.json"')
-          .replace('content="KAVRO DRIVE"', 'content="Kavro Motorista"')
-          .replace('<title>KAVRO DRIVE — Mobilidade Urbana &amp; Corridas na Hora</title>', '<title>Kavro Motorista — Painel Operacional</title>')
+          .replace('content="URBRE"', 'content="Urbre Motorista"')
+          .replace('<title>URBRE — Mobilidade Urbana &amp; Corridas na Hora</title>', '<title>Urbre Motorista — Painel Operacional</title>')
         fs.writeFileSync(path.join(distDir, 'admin.html'), adminHtml, 'utf8')
       }
     }

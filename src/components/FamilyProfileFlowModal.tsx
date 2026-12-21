@@ -237,12 +237,12 @@ export const FamilyProfileFlowModal: React.FC<FamilyProfileFlowModalProps> = ({
     const fullUrl = `${window.location.origin}${member.inviteUrl}`;
     const defaultMsg =
       member.apiDispatch?.messageText ||
-      `${member.guardianName} adicionou você à Família Kavro Drive. Agora, sua conta é para adolescentes (12 a 18 anos). Acesse o link rastreável para ativar: ${fullUrl}`;
+      `${member.guardianName} adicionou você à Família Urbre. Agora, sua conta é para adolescentes (12 a 18 anos). Acesse o link rastreável para ativar: ${fullUrl}`;
 
     if (navigator.share) {
       navigator
         .share({
-          title: 'Convite Perfil Familiar Kavro Drive',
+          title: 'Convite Perfil Familiar Urbre',
           text: defaultMsg
         })
         .catch(() => {
@@ -424,7 +424,7 @@ export const FamilyProfileFlowModal: React.FC<FamilyProfileFlowModalProps> = ({
               >
                 <img
                   src="/landing/corporate-ride.jpg"
-                  alt="Adolescente viajando com segurança Kavro Drive"
+                  alt="Adolescente viajando com segurança Urbre"
                   style={{ width: '100%', height: '100%', objectFit: 'cover', opacity: 0.85 }}
                 />
                 <div
@@ -446,7 +446,7 @@ export const FamilyProfileFlowModal: React.FC<FamilyProfileFlowModalProps> = ({
                     letterSpacing: '-0.025em'
                   }}
                 >
-                  Convide seu adolescente para viajar de Kavro
+                  Convide seu adolescente para viajar de Urbre
                 </h2>
                 <p style={{ margin: '0 0 18px 0', fontSize: '0.92rem', color: '#D4D4D4', lineHeight: 1.48 }}>
                   Agora você pode permitir que adolescentes (com idades entre 12 e 18 anos)
@@ -666,7 +666,7 @@ export const FamilyProfileFlowModal: React.FC<FamilyProfileFlowModalProps> = ({
                   'Autoriza o uso de qualquer forma de pagamento compartilhada que você adicionar para todas as cobranças do Perfil Familiar',
                   'Concorda em não permitir que menores de idade não autorizados usem o Perfil Familiar',
                   'Declara ser o responsável legal com poderes para representar o adolescente',
-                  'Permite que a Kavro Drive se comunique diretamente com o adolescente'
+                  'Permite que a Urbre se comunique diretamente com o adolescente'
                 ].map((clause, idx) => (
                   <div
                     key={clause}
@@ -707,7 +707,7 @@ export const FamilyProfileFlowModal: React.FC<FamilyProfileFlowModalProps> = ({
                     lineHeight: 1.45
                   }}
                 >
-                  Termos Kavro Família (V1): O responsável legal mantém histórico integral de rotas,
+                  Termos Urbre Família (V1): O responsável legal mantém histórico integral de rotas,
                   rastreamento em tempo real, K-Código e K-Ajuda sempre ativos para viagens da conta
                   adolescente (12 a 18 anos), conforme LGPD e Estatuto da Criança e do Adolescente.
                 </div>
@@ -1304,8 +1304,8 @@ export const FamilyProfileFlowModal: React.FC<FamilyProfileFlowModalProps> = ({
 
               <p style={{ margin: '0 0 12px 0', fontSize: '0.9rem', color: '#D4D4D4', lineHeight: 1.48 }}>
                 {celebrateData.alreadyRegistered
-                  ? `${celebrateData.member.teenName} já possui conta na Kavro Drive e já foi vinculado ao seu Perfil Familiar imediatamente!`
-                  : `Se ${celebrateData.member.teenName} já tiver uma conta da Kavro Drive, fará parte do seu Perfil Familiar imediatamente.`}
+                  ? `${celebrateData.member.teenName} já possui conta na Urbre e já foi vinculado ao seu Perfil Familiar imediatamente!`
+                  : `Se ${celebrateData.member.teenName} já tiver uma conta da Urbre, fará parte do seu Perfil Familiar imediatamente.`}
               </p>
 
               {!celebrateData.alreadyRegistered && (

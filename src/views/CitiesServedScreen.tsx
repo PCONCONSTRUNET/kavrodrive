@@ -238,7 +238,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
     <div
       style={{
         minHeight: '100dvh',
-        backgroundColor: '#0B1218',
+        backgroundColor: '#071B48',
         color: '#FFFFFF',
         fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
       }}
@@ -252,7 +252,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
           backgroundColor: 'rgba(11, 18, 24, 0.88)',
           backdropFilter: 'blur(16px)',
           WebkitBackdropFilter: 'blur(16px)',
-          borderBottom: '1px solid rgba(118, 216, 0, 0.2)',
+          borderBottom: '1px solid rgba(10, 108, 255, 0.2)',
           padding: '12px 18px',
         }}
       >
@@ -290,7 +290,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
             </button>
             <img
               src="/logo-horizontal-white.png"
-              alt="Kavro Drive"
+              alt="Urbre"
               onClick={() => navigate('/')}
               style={{ height: 24, width: 'auto', objectFit: 'contain', cursor: 'pointer', flexShrink: 0 }}
             />
@@ -304,8 +304,8 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
               padding: '0 14px',
               borderRadius: 10,
               border: 'none',
-              backgroundColor: '#76D800',
-              color: '#0B1218',
+              backgroundColor: '#0A6CFF',
+              color: '#071B48',
               fontSize: '0.82rem',
               fontWeight: 800,
               cursor: 'pointer',
@@ -326,8 +326,8 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
         <section
           style={{
             background:
-              'radial-gradient(circle at 85% 15%, rgba(118, 216, 0, 0.16) 0%, rgba(19, 30, 38, 0.96) 55%)',
-            border: '1px solid rgba(118, 216, 0, 0.28)',
+              'radial-gradient(circle at 85% 15%, rgba(10, 108, 255, 0.16) 0%, rgba(19, 30, 38, 0.96) 55%)',
+            border: '1px solid rgba(10, 108, 255, 0.28)',
             borderRadius: 22,
             padding: '26px 22px',
             marginBottom: 24,
@@ -338,9 +338,9 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
               display: 'inline-flex',
               alignItems: 'center',
               gap: 7,
-              backgroundColor: 'rgba(118, 216, 0, 0.14)',
-              border: '1px solid rgba(118, 216, 0, 0.35)',
-              color: '#8CE826',
+              backgroundColor: 'rgba(10, 108, 255, 0.14)',
+              border: '1px solid rgba(10, 108, 255, 0.35)',
+              color: '#3D8BFF',
               fontSize: '0.76rem',
               fontWeight: 800,
               padding: '5px 12px',
@@ -362,7 +362,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
               color: '#FFFFFF',
             }}
           >
-            Atendemos em <span style={{ color: '#76D800' }}>100% de Santa Catarina</span> e possíveis regiões fora do estado
+            Atendemos em <span style={{ color: '#0A6CFF' }}>100% de Santa Catarina</span> e possíveis regiões fora do estado
           </h1>
 
           <p
@@ -414,7 +414,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                   border: 'none',
                   outline: 'none',
                   fontSize: '0.92rem',
-                  color: '#0B1218',
+                  color: '#071B48',
                   backgroundColor: 'transparent',
                 }}
               />
@@ -427,8 +427,8 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                 padding: '0 20px',
                 borderRadius: 11,
                 border: 'none',
-                backgroundColor: '#76D800',
-                color: '#0B1218',
+                backgroundColor: '#0A6CFF',
+                color: '#071B48',
                 fontSize: '0.9rem',
                 fontWeight: 800,
                 cursor: isSearching ? 'wait' : 'pointer',
@@ -470,7 +470,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                     border: 'none',
                     borderBottom: '1px solid #E2E8F0',
                     backgroundColor: '#FFFFFF',
-                    color: '#0B1218',
+                    color: '#071B48',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-between',
@@ -508,7 +508,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                 maxWidth: 620,
                 backgroundColor: checkedResult.isSc ? 'rgba(22, 163, 74, 0.16)' : 'rgba(59, 130, 246, 0.16)',
                 border: checkedResult.isSc
-                  ? '1px solid rgba(118, 216, 0, 0.5)'
+                  ? '1px solid rgba(10, 108, 255, 0.5)'
                   : '1px solid rgba(96, 165, 250, 0.5)',
                 borderRadius: 14,
                 padding: '14px 16px',
@@ -521,7 +521,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
             >
               <div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 7, fontSize: '0.92rem', fontWeight: 800, color: '#FFFFFF' }}>
-                  <CheckCircle2 size={17} color={checkedResult.isSc ? '#76D800' : '#60A5FA'} />
+                  <CheckCircle2 size={17} color={checkedResult.isSc ? '#0A6CFF' : '#60A5FA'} />
                   <span>{checkedResult.cityLabel}</span>
                 </div>
                 <div style={{ fontSize: '0.78rem', color: '#E2E8F0', marginTop: 3 }}>
@@ -538,8 +538,8 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                   padding: '0 14px',
                   borderRadius: 10,
                   border: 'none',
-                  backgroundColor: '#76D800',
-                  color: '#0B1218',
+                  backgroundColor: '#0A6CFF',
+                  color: '#071B48',
                   fontSize: '0.82rem',
                   fontWeight: 800,
                   cursor: 'pointer',
@@ -569,8 +569,8 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                 alignItems: 'center',
                 gap: 6,
                 backgroundColor: '#131E26',
-                border: '1px solid rgba(118, 216, 0, 0.3)',
-                color: '#8CE826',
+                border: '1px solid rgba(10, 108, 255, 0.3)',
+                color: '#3D8BFF',
                 fontSize: '0.76rem',
                 fontWeight: 700,
                 padding: '6px 12px',
@@ -594,7 +594,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                 key={group.region}
                 style={{
                   backgroundColor: '#131E26',
-                  border: '1px solid rgba(118, 216, 0, 0.2)',
+                  border: '1px solid rgba(10, 108, 255, 0.2)',
                   borderRadius: 16,
                   padding: 16,
                   display: 'flex',
@@ -604,16 +604,16 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
               >
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                    <MapPin size={16} color="#76D800" />
+                    <MapPin size={16} color="#0A6CFF" />
                     <strong style={{ fontSize: '0.96rem', color: '#FFFFFF' }}>{group.region}</strong>
                   </div>
                   <span
                     style={{
                       fontSize: '0.66rem',
                       fontWeight: 800,
-                      color: '#8CE826',
-                      backgroundColor: 'rgba(118, 216, 0, 0.12)',
-                      border: '1px solid rgba(118, 216, 0, 0.25)',
+                      color: '#3D8BFF',
+                      backgroundColor: 'rgba(10, 108, 255, 0.12)',
+                      border: '1px solid rgba(10, 108, 255, 0.25)',
                       padding: '3px 8px',
                       borderRadius: 999,
                     }}
@@ -632,7 +632,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                         padding: '6px 10px',
                         borderRadius: 999,
                         border: '1px solid rgba(255,255,255,0.12)',
-                        backgroundColor: '#0B1218',
+                        backgroundColor: '#071B48',
                         color: '#E2E8F0',
                         fontSize: '0.76rem',
                         fontWeight: 600,
@@ -652,8 +652,8 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
               marginTop: 14,
               padding: '12px 16px',
               borderRadius: 12,
-              backgroundColor: 'rgba(118, 216, 0, 0.08)',
-              border: '1px solid rgba(118, 216, 0, 0.22)',
+              backgroundColor: 'rgba(10, 108, 255, 0.08)',
+              border: '1px solid rgba(10, 108, 255, 0.22)',
               fontSize: '0.82rem',
               color: '#CBD5E1',
               display: 'flex',
@@ -661,9 +661,9 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
               gap: 8,
             }}
           >
-            <CheckCircle2 size={16} color="#76D800" style={{ flexShrink: 0 }} />
+            <CheckCircle2 size={16} color="#0A6CFF" style={{ flexShrink: 0 }} />
             <span>
-              <strong>Além dos polos acima:</strong> todos os demais 295 municípios catarinenses possuem suporte completo via busca de endereço e CEP na Kavro Drive.
+              <strong>Além dos polos acima:</strong> todos os demais 295 municípios catarinenses possuem suporte completo via busca de endereço e CEP na Urbre.
             </span>
           </div>
         </section>
@@ -735,7 +735,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                         fontWeight: 600,
                         padding: '4px 9px',
                         borderRadius: 8,
-                        backgroundColor: '#0B1218',
+                        backgroundColor: '#071B48',
                         color: '#94A3B8',
                         border: '1px solid rgba(255,255,255,0.08)',
                       }}
@@ -753,7 +753,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
         <section
           style={{
             backgroundColor: '#131E26',
-            border: '1px solid rgba(118, 216, 0, 0.28)',
+            border: '1px solid rgba(10, 108, 255, 0.28)',
             borderRadius: 18,
             padding: '20px 22px',
             display: 'flex',
@@ -768,7 +768,7 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
               Pronto para viajar ou ser motorista parceiro na sua cidade?
             </h3>
             <p style={{ fontSize: '0.82rem', color: '#94A3B8', margin: 0 }}>
-              Solicite sua viagem em segundos ou cadastre-se para dirigir na rede Kavro Drive.
+              Solicite sua viagem em segundos ou cadastre-se para dirigir na rede Urbre.
             </p>
           </div>
 
@@ -781,8 +781,8 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                 padding: '0 18px',
                 borderRadius: 10,
                 border: 'none',
-                backgroundColor: '#76D800',
-                color: '#0B1218',
+                backgroundColor: '#0A6CFF',
+                color: '#071B48',
                 fontSize: '0.86rem',
                 fontWeight: 800,
                 cursor: 'pointer',
@@ -797,8 +797,8 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                 height: 42,
                 padding: '0 16px',
                 borderRadius: 10,
-                border: '1px solid rgba(118, 216, 0, 0.38)',
-                backgroundColor: '#0B1218',
+                border: '1px solid rgba(10, 108, 255, 0.38)',
+                backgroundColor: '#071B48',
                 color: '#FFFFFF',
                 fontSize: '0.86rem',
                 fontWeight: 700,
@@ -808,12 +808,12 @@ export const CitiesServedScreen: React.FC<CitiesServedScreenProps> = ({ config }
                 gap: 6,
               }}
             >
-              <Car size={15} color="#76D800" />
+              <Car size={15} color="#0A6CFF" />
               <span>Portal do Motorista</span>
             </button>
             {cleanWa ? (
               <a
-                href={`https://wa.me/${cleanWa}?text=${encodeURIComponent('Olá! Gostaria de consultar atendimento na minha cidade pela Kavro Drive.')}`}
+                href={`https://wa.me/${cleanWa}?text=${encodeURIComponent('Olá! Gostaria de consultar atendimento na minha cidade pela Urbre.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

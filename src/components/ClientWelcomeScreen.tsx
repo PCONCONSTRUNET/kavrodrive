@@ -717,7 +717,7 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
         }}>
           <img
             src="/home-2.png"
-            alt="KAVRO DRIVE"
+            alt="URBRE"
             style={{
               width: '100%',
               height: '100%',
@@ -729,7 +729,7 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
 
           {/* Botão sutil de suporte / WhatsApp no topo superior direito */}
           <a
-            href={`https://wa.me/${getCleanWhatsappNumber(config.companyWhatsapp)}?text=Ol%C3%A1%2C%20preciso%20de%20ajuda%20no%20app%20Kavro%20Drive`}
+            href={`https://wa.me/${getCleanWhatsappNumber(config.companyWhatsapp)}?text=Ol%C3%A1%2C%20preciso%20de%20ajuda%20no%20app%20Urbre`}
             target="_blank"
             rel="noopener noreferrer"
             style={{
@@ -772,7 +772,7 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
             color: '#000000',
             margin: '0 0 20px 0'
           }}>
-            Vá a qualquer lugar com o app da KAVRO DRIVE.
+            Vá a qualquer lugar com o app da URBRE.
           </h1>
 
           {/* Formulário com Telefone */}
@@ -1317,7 +1317,7 @@ export const ClientWelcomeScreen: React.FC<ClientWelcomeScreenProps> = ({
                   {isEmailRegister ? 'Cadastre-se por e-mail' : 'Entrar por e-mail'}
                 </h3>
                 <p style={{ fontSize: '0.85rem', color: '#6B7280', margin: 0 }}>
-                  Acesse sua conta na KAVRO DRIVE
+                  Acesse sua conta na URBRE
                 </p>
               </div>
               <button

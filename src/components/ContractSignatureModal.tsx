@@ -72,7 +72,7 @@ export const ContractSignatureModal: React.FC<ContractSignatureModalProps> = ({
   if (!isOpen) return null;
 
   const isSigned = Boolean(signature?.signed);
-  const companyName = config?.companyName || 'KAVRO DRIVE';
+  const companyName = config?.companyName || 'URBRE';
   const companyPhone = config?.companyPhone ? formatPhone(config.companyPhone) : '[CANAL OFICIAL]';
   const companyEmail = config?.companyEmail || '[E-MAIL]';
 
@@ -439,7 +439,7 @@ export const ContractSignatureModal: React.FC<ContractSignatureModalProps> = ({
             color: '#475569'
           }}>
             <div style={{ fontWeight: 800, color: '#0F172A', fontSize: '0.88rem' }}>
-              KAVRO DRIVE — {contractTitle}
+              URBRE — {contractTitle}
             </div>
             <div style={{ marginTop: 4 }}>
               <strong>Versão:</strong> {contractVersion} — Minuta jurídica para revisão •{' '}

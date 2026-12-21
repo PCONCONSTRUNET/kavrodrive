@@ -52,7 +52,7 @@ function getInitialStore() {
       default: {
         id: 'default',
         config: {
-          companyName: 'Kavro Drive',
+          companyName: 'Urbre',
           companyPhone: '(48) 99691-5303',
           companyWhatsapp: '5548996915303',
           companyEmail: 'contato@kavrodrive.com.br',
@@ -103,7 +103,7 @@ function getInitialStore() {
           ],
           pixKey: 'contato@kavrodrive.com.br',
           pixType: 'email',
-          pixBeneficiary: 'Kavro Drive Plataforma',
+          pixBeneficiary: 'Urbre Plataforma',
           whatsappAutomations: {
             notifyNewBooking: true,
             notifyConfirmation: true,
@@ -137,7 +137,7 @@ function getInitialStore() {
         vehicle_category: 'standard',
         vehicle_photo: '',
         city: 'Lauro Müller/SC',
-        bio: 'Motorista parceiro verificado Kavro Drive.',
+        bio: 'Motorista parceiro verificado Urbre.',
         pix_key: '48988880000',
         pix_type: 'telefone',
         bank_name: 'Nubank (260)',

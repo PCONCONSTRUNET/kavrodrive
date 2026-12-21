@@ -17,7 +17,7 @@ export const TermsPrivacyModal: React.FC<TermsPrivacyModalProps> = ({
 }) => {
   if (!isOpen) return null;
 
-  const companyName = config?.companyName || 'Kavro Drive';
+  const companyName = config?.companyName || 'Urbre';
   const companyPhone = formatPhone(config?.companyPhone || '(48) 99691-5303');
   const companyEmail = config?.companyEmail || 'contato@kavrodrive.com.br';
 
@@ -55,13 +55,13 @@ export const TermsPrivacyModal: React.FC<TermsPrivacyModalProps> = ({
         {/* Cabeçalho do Modal */}
         <div
           style={{
-            backgroundColor: '#121A21',
+            backgroundColor: '#0A2358',
             color: '#FFFFFF',
             padding: '16px 20px',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
-            borderBottom: '1.5px solid #2C3E50',
+            borderBottom: '1.5px solid #264A8F',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -70,11 +70,11 @@ export const TermsPrivacyModal: React.FC<TermsPrivacyModalProps> = ({
                 width: 36,
                 height: 36,
                 borderRadius: 10,
-                backgroundColor: 'rgba(118, 216, 0, 0.16)',
+                backgroundColor: 'rgba(10, 108, 255, 0.16)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#76D800',
+                color: '#0A6CFF',
               }}
             >
               <ShieldCheck size={20} strokeWidth={2.5} />
@@ -246,8 +246,8 @@ export const TermsPrivacyModal: React.FC<TermsPrivacyModalProps> = ({
             style={{
               padding: '10px 20px',
               borderRadius: 12,
-              backgroundColor: '#121A21',
-              color: '#76D800',
+              backgroundColor: '#0A2358',
+              color: '#0A6CFF',
               border: 'none',
               fontSize: '0.84rem',
               fontWeight: 800,

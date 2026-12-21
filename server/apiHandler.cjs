@@ -1181,7 +1181,7 @@ function parseBirthDateAndCalculateAge(rawDate) {
 
 async function sendFamilyInviteMessageServer({ guardianName, teenName, teenPhone, fullInviteUrl, inviteToken }) {
   const waDigits = formatWhatsappE164Digits(teenPhone);
-  const messageText = `${guardianName} adicionou você à Família Kavro Drive. Agora, sua conta é para adolescentes (12 a 18 anos). Acesse o link rastreável para ativar com segurança: ${fullInviteUrl}`;
+  const messageText = `${guardianName} adicionou você à Família Urbre. Agora, sua conta é para adolescentes (12 a 18 anos). Acesse o link rastreável para ativar com segurança: ${fullInviteUrl}`;
   const whatsappUrl = `https://wa.me/${waDigits}?text=${encodeURIComponent(messageText)}`;
   const webhookEndpoint = (process.env.WHATSAPP_API_URL || process.env.OTP_WEBHOOK_URL || '').trim();
   let channel = 'kavro_auto_api_dispatcher';
@@ -1387,8 +1387,8 @@ async function dispatchTrustedContactsForRide(ride, eventType = 'ride_started', 
     const webhookEndpoint = (process.env.WHATSAPP_API_URL || process.env.OTP_WEBHOOK_URL || '').trim();
     const headerTitle =
       eventType === 'ridecheck_escalation' || eventType === 'sos_triggered'
-        ? '🚨 ALERTA DE SEGURANÇA KAVRO DRIVE'
-        : '🛡️ KAVRO SEGURANÇA — VIAGEM EM ANDAMENTO';
+        ? '🚨 ALERTA DE SEGURANÇA URBRE'
+        : '🛡️ URBRE SEGURANÇA — VIAGEM EM ANDAMENTO';
 
     const driverSummary = [
       ride.driverName ? `Motorista: ${ride.driverName}` : null,
@@ -1491,7 +1491,7 @@ async function dispatchTrustedContactsForRide(ride, eventType = 'ride_started', 
       severity: eventType === 'ridecheck_escalation' || eventType === 'sos_triggered' ? 'critico' : 'info',
       actorRole: 'sistema',
       actorId: 'security-trusted-contacts',
-      actorName: 'Guardião Kavro (API)',
+      actorName: 'Guardião Urbre (API)',
       entityType: 'corrida',
       entityId: ride.id,
       entityLabel: ride.rideCode || ride.id,
@@ -1598,7 +1598,7 @@ async function queryCommonsVehicles(searchQuery) {
   try {
     const u = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(searchQuery)}&gsrlimit=10&prop=imageinfo&iiprop=url|mime|dimensions&iiurlwidth=640&format=json`;
     const res = await fetch(u, {
-      headers: { 'User-Agent': 'KavroDrive/1.0 (https://kavrodrive.vercel.app)' },
+      headers: { 'User-Agent': 'Urbre/1.0 (https://kavrodrive.vercel.app)' },
       signal: AbortSignal.timeout(4500),
     });
     if (!res.ok) return [];
@@ -1893,7 +1893,7 @@ async function dispatchOtpDelivery({ role, user, code }) {
     try {
       await push.sendToExternalIds(
         [extId],
-        '🔐 Código de recuperação Kavro Drive',
+        '🔐 Código de recuperação Urbre',
         `Olá ${firstName}, seu código temporário é ${code} (válido por 10 minutos).`,
         { data: { type: 'password_recovery' } }
       );
@@ -1906,7 +1906,7 @@ async function dispatchOtpDelivery({ role, user, code }) {
   const resendKey = String(process.env.RESEND_API_KEY || '').trim();
   if (resendKey && user?.email) {
     try {
-      const fromAddr = String(process.env.OTP_EMAIL_FROM || 'Kavro Drive <onboarding@resend.dev>').trim();
+      const fromAddr = String(process.env.OTP_EMAIL_FROM || 'Urbre <onboarding@resend.dev>').trim();
       const emailRes = await fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: {
@@ -1916,8 +1916,8 @@ async function dispatchOtpDelivery({ role, user, code }) {
         body: JSON.stringify({
           from: fromAddr,
           to: [user.email],
-          subject: 'Código de recuperação de senha — Kavro Drive',
-          html: `<p>Olá <strong>${firstName}</strong>,</p><p>Seu código de verificação para redefinir sua senha no Kavro Drive é:</p><h2 style="letter-spacing:4px;">${code}</h2><p>Válido por 10 minutos.</p>`
+          subject: 'Código de recuperação de senha — Urbre',
+          html: `<p>Olá <strong>${firstName}</strong>,</p><p>Seu código de verificação para redefinir sua senha no Urbre é:</p><h2 style="letter-spacing:4px;">${code}</h2><p>Válido por 10 minutos.</p>`
         })
       });
       if (emailRes.ok) channels.push('email');
@@ -2259,23 +2259,23 @@ async function handleApiRequest(req, res) {
       const roleManifest = isAdmin
         ? {
             id: '/motora',
-            name: 'KAVRO DRIVE - Painel do Motorista',
-            short_name: 'Kavro Motorista',
-            description: 'App do motorista parceiro e painel operacional Kavro Drive.',
+            name: 'URBRE - Painel do Motorista',
+            short_name: 'Urbre Motorista',
+            description: 'App do motorista parceiro e painel operacional Urbre.',
             start_url: '/motora',
           }
         : isDriverPortal
           ? {
               id: '/kavro-drive',
-              name: 'KAVRO DRIVE - Portal do Motorista',
-              short_name: 'Kavro Motorista',
-              description: 'App do motorista parceiro Kavro Drive: corridas em tempo real e carteira.',
+              name: 'URBRE - Portal do Motorista',
+              short_name: 'Urbre Motorista',
+              description: 'App do motorista parceiro Urbre: corridas em tempo real e carteira.',
               start_url: '/kavro-drive',
             }
           : {
               id: '/cliente',
-              name: 'KAVRO DRIVE - Transporte Particular',
-              short_name: 'Kavro Drive',
+              name: 'URBRE - Transporte Particular',
+              short_name: 'Urbre',
               description: 'Peça sua corrida agora com segurança, Pix, Cartão ou Dinheiro.',
               start_url: '/cliente',
             };
@@ -2606,7 +2606,7 @@ async function handleApiRequest(req, res) {
             severity: hasFeeChange ? 'atencao' : 'info',
             entityType: 'configuracao_sistema',
             entityId: 'system_config:default',
-            entityLabel: body.companyName || 'Kavro Drive',
+            entityLabel: body.companyName || 'Urbre',
             relatedIds: { configId: 'default' },
             changes,
             snapshotBefore: stripMediaForAudit(beforeCfg),
@@ -3180,7 +3180,7 @@ async function handleApiRequest(req, res) {
         } else if (driver.approvalStatus === 'rejeitado') {
           errorMsg = 'Seu cadastro como motorista parceiro foi recusado pela administração.';
         } else if (driver.approvalStatus === 'em_analise' || driver.approvalStatus === 'pendente' || driver.approvalStatus === 'pendente_aprovacao') {
-          errorMsg = 'Seu cadastro está em análise pela Central de Segurança KAVRO DRIVE. Aguarde a validação para ficar Online.';
+          errorMsg = 'Seu cadastro está em análise pela Central de Segurança URBRE. Aguarde a validação para ficar Online.';
         }
         return sendJson(res, 403, {
           ok: false,
@@ -3770,7 +3770,7 @@ async function handleApiRequest(req, res) {
         performedBy: performedBy || 'Sistema Automático (LGPD)',
         notes: reason || 'Eliminação automática de fotografias e dados biométricos após conclusão da análise',
         ip: ip || '127.0.0.1',
-        userAgent: userAgent || 'Kavro KYC Auto-Purge'
+        userAgent: userAgent || 'Urbre KYC Auto-Purge'
       };
 
       return {
@@ -4088,7 +4088,7 @@ async function handleApiRequest(req, res) {
           ));
 
       ride.category = matchedCat ? matchedCat.id : mappedCatId;
-      ride.categoryName = ride.categoryName || before?.categoryName || matchedCat?.name || 'KAVRO GO';
+      ride.categoryName = ride.categoryName || before?.categoryName || matchedCat?.name || 'URBRE GO';
       const isDeliveryRide = Boolean(
         (matchedCat && finance.resolveCategoryTypeServer(matchedCat) === 'entregas') ||
         finance.resolveCategoryTypeServer(ride.category) === 'entregas' ||
@@ -4364,7 +4364,7 @@ async function handleApiRequest(req, res) {
           ride.paymentStatus = 'autorizado';
           ride.status = 'aguardando_confirmacao';
         } else if (ride.paymentMethod === 'carteira') {
-          // Regra 4: Pagamento integral usando saldo da Carteira Kavro do passageiro
+          // Regra 4: Pagamento integral usando saldo da Carteira Urbre do passageiro
           const debitRes = await finance.debitClientWalletForRide({
             clientId: ride.clientId,
             clientName: ride.clientName,
@@ -4380,7 +4380,7 @@ async function handleApiRequest(req, res) {
                 ok: false,
                 code: 'INSUFFICIENT_WALLET_BALANCE',
                 availableBalance: debitRes.availableBalance ?? 0,
-                error: debitRes.error || 'Saldo insuficiente na carteira Kavro para pagar esta corrida.',
+                error: debitRes.error || 'Saldo insuficiente na carteira Urbre para pagar esta corrida.',
                 paymentStatus: 'falhou'
               }
             };
@@ -6879,7 +6879,7 @@ async function handleApiRequest(req, res) {
       try {
         const result = await finance.createClientWalletTopup({
           clientId: targetClientId,
-          clientName: cliRow.name || body.clientName || 'Passageiro Kavro',
+          clientName: cliRow.name || body.clientName || 'Passageiro Urbre',
           clientPhone: cliRow.phone || clientSession?.phone || '',
           clientEmail: cliRow.email || clientSession?.email || '',
           amount,
@@ -7688,7 +7688,7 @@ async function handleApiRequest(req, res) {
       }
       const body = await parseBody(req);
       const target = body.externalId || push.ADMIN_EXTERNAL_ID;
-      const r = await push.sendToExternalIds([target], body.title || '🔔 Teste Kavro Drive', body.message || 'Notificações funcionando!', { url: '/administracion' });
+      const r = await push.sendToExternalIds([target], body.title || '🔔 Teste Urbre', body.message || 'Notificações funcionando!', { url: '/administracion' });
       return sendJson(res, 200, { ok: !!r?.id, result: r });
     }
     if (pathname === '/api/push/broadcast' && method === 'POST') {
@@ -7700,7 +7700,7 @@ async function handleApiRequest(req, res) {
       const audience = allowedAudiences.includes(body.audience)
         ? body.audience
         : 'todos';
-      const title = String(body.title || 'Kavro Drive').trim() || 'Kavro Drive';
+      const title = String(body.title || 'Urbre').trim() || 'Urbre';
       const message = String(body.message || '').trim();
       if (!message) {
         return sendJson(res, 400, { error: 'Mensagem da notificação Push é obrigatória.' });
@@ -8314,7 +8314,7 @@ async function handleApiRequest(req, res) {
         });
       }
 
-      const nextName = name || currentRow.name || 'Passageiro Kavro';
+      const nextName = name || currentRow.name || 'Passageiro Urbre';
       let nextTermsSignature = currentRow.terms_signature || null;
       if (nextTermsSignature && nextTermsSignature.signed && !nextTermsSignature.passengerSnapshot?.rawCpf) {
         const rebuilt = passengerTermsContract.buildPassengerTermsSignature({

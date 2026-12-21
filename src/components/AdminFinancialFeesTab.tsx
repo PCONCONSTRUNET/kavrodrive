@@ -438,7 +438,7 @@ export const AdminFinancialFeesTab: React.FC<AdminFinancialFeesTabProps> = ({
     },
     {
       id: 'carteira',
-      title: 'Saldo da Carteira Kavro',
+      title: 'Saldo da Carteira Urbre',
       subtitle: 'Crédito pré-pago depositado pelo passageiro (mín. R$ 20,00)',
       accent: '#3F6212',
       bgAccent: '#ECFCCB',
@@ -982,17 +982,17 @@ export const AdminFinancialFeesTab: React.FC<AdminFinancialFeesTabProps> = ({
                   padding: '4px 10px',
                   borderRadius: 999,
                   backgroundColor: paymentsStatus.efiPixActive
-                    ? 'rgba(118, 216, 0, 0.16)'
+                    ? 'rgba(10, 108, 255, 0.16)'
                     : paymentsStatus.gatewayProvider === 'mercadopago'
                       ? 'rgba(0, 158, 227, 0.22)'
                       : '#E2E8F0',
                   border: paymentsStatus.efiPixActive
-                    ? '1px solid rgba(118, 216, 0, 0.4)'
+                    ? '1px solid rgba(10, 108, 255, 0.4)'
                     : paymentsStatus.gatewayProvider === 'mercadopago'
                       ? '1px solid rgba(56, 189, 248, 0.45)'
                       : '1px solid #CBD5E1',
                   color: paymentsStatus.efiPixActive
-                    ? '#BEF264'
+                    ? '#9CC8FF'
                     : paymentsStatus.gatewayProvider === 'mercadopago'
                       ? '#7DD3FC'
                       : '#334155'
@@ -1013,7 +1013,7 @@ export const AdminFinancialFeesTab: React.FC<AdminFinancialFeesTabProps> = ({
                     fontWeight: 800,
                     padding: '5px 11px',
                     borderRadius: 999,
-                    backgroundColor: paymentsStatus.gatewayProvider === 'mercadopago' && !paymentsStatus.efiPixActive ? '#009EE3' : '#76D800',
+                    backgroundColor: paymentsStatus.gatewayProvider === 'mercadopago' && !paymentsStatus.efiPixActive ? '#009EE3' : '#0A6CFF',
                     color: paymentsStatus.gatewayProvider === 'mercadopago' && !paymentsStatus.efiPixActive ? '#FFFFFF' : '#0F172A',
                     border: 'none',
                     cursor: 'pointer'
@@ -1175,14 +1175,14 @@ export const AdminFinancialFeesTab: React.FC<AdminFinancialFeesTabProps> = ({
                                 <>
                                   Pass. paga <strong style={{ color: '#0F172A' }}>{formatBRL(exTotalCharged)}</strong> (+{formatBRL(exPass)}) •{' '}
                                   Motorista <strong style={{ color: '#0F172A' }}>{formatBRL(exDriver)}</strong> •{' '}
-                                  Líq. Kavro <strong style={{ color: row.accent }}>{formatBRL(exKavroNet)}</strong>
+                                  Líq. Urbre <strong style={{ color: row.accent }}>{formatBRL(exKavroNet)}</strong>
                                   {gwPct > 0 ? ` (GW ${gwPct}%)` : ''}
                                 </>
                               );
                             })()
                           ) : (
                             <>
-                              Kavro <strong style={{ color: row.accent }}>{formatBRL(exFee)}</strong> • Motorista{' '}
+                              Urbre <strong style={{ color: row.accent }}>{formatBRL(exFee)}</strong> • Motorista{' '}
                               <strong style={{ color: '#0F172A' }}>{formatBRL(exDriver)}</strong>
                               {gwPct > 0 ? ` • GW ${gwPct}%` : ''}
                             </>
@@ -1346,7 +1346,7 @@ export const AdminFinancialFeesTab: React.FC<AdminFinancialFeesTabProps> = ({
                     Gateway ({creditGwPreview}%): <strong style={{ color: '#B45309' }}>- {formatBRL(exGw50)}</strong>
                   </span>
                   <span>
-                    Líquido Kavro: <strong style={{ color: '#15803D' }}>{formatBRL(exKavroNet50)}</strong>
+                    Líquido Urbre: <strong style={{ color: '#15803D' }}>{formatBRL(exKavroNet50)}</strong>
                   </span>
                 </div>
               );
@@ -1597,13 +1597,13 @@ export const AdminFinancialFeesTab: React.FC<AdminFinancialFeesTabProps> = ({
                     </>
                   )}
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#475569' }}>Taxa Geral Kavro ({generalFeeLabel} sobre base):</span>
+                    <span style={{ color: '#475569' }}>Taxa Geral Urbre ({generalFeeLabel} sobre base):</span>
                     <strong style={{ color: '#15803D' }}>{formatBRL(simPlatformFee)}</strong>
                   </div>
                   {simGwCost > 0 && (
                     <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                       <span style={{ color: '#B45309' }}>Taxa Gateway ({gwPctMap[simMethod]}% s/ {formatBRL(simChargedTotal)}):</span>
-                      <strong style={{ color: '#B45309' }}>- {formatBRL(simGwCost)} (Líq. Kavro: {formatBRL(simPlatformNet)})</strong>
+                      <strong style={{ color: '#B45309' }}>- {formatBRL(simGwCost)} (Líq. Urbre: {formatBRL(simPlatformNet)})</strong>
                     </div>
                   )}
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>

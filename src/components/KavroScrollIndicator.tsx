@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 
 /**
- * Indicador único de scroll lateral no tema oficial Kavro Drive para mobile/touch (iOS e Android),
+ * Indicador único de scroll lateral no tema oficial Urbre para mobile/touch (iOS e Android),
  * substituindo o fundo cinza padrão sem duplicar barras com a versão desktop CSS.
  */
 export const KavroScrollIndicator: React.FC = () => {
@@ -244,9 +244,9 @@ export const KavroScrollIndicator: React.FC = () => {
           top: `${metrics.thumbTopPct}%`,
           height: `${metrics.thumbHeightPct}%`,
           borderRadius: 999,
-          background: 'linear-gradient(180deg, #8CE826 0%, #76D800 60%, #4EA100 100%)',
+          background: 'linear-gradient(180deg, #3D8BFF 0%, #0A6CFF 60%, #0646A8 100%)',
           border: '0.5px solid rgba(13, 21, 28, 0.35)',
-          boxShadow: '0 0 8px rgba(118, 216, 0, 0.42)',
+          boxShadow: '0 0 8px rgba(10, 108, 255, 0.42)',
         }}
       />
     </div>

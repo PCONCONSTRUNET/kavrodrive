@@ -171,7 +171,7 @@ export const UberPaymentMethodModal: React.FC<UberPaymentMethodModalProps> = ({
           padding: '18px 18px calc(24px + env(safe-area-inset-bottom, 0px)) 18px',
         }}
       >
-        {/* Seção Saldo Kavro (Carteira Digital com Toggle) */}
+        {/* Seção Saldo Urbre (Carteira Digital com Toggle) */}
         {allowWallet && (
           <div style={{ marginBottom: 24 }}>
             <div
@@ -185,7 +185,7 @@ export const UberPaymentMethodModal: React.FC<UberPaymentMethodModalProps> = ({
             >
               <div>
                 <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#0F172A' }}>
-                  Saldo Kavro
+                  Saldo Urbre
                 </div>
                 <div style={{ fontSize: '0.76rem', color: '#64748B', fontWeight: 600 }}>
                   {hasEnoughWalletBalance
@@ -246,7 +246,7 @@ export const UberPaymentMethodModal: React.FC<UberPaymentMethodModalProps> = ({
                 <PaymentMethodIcon method="carteira" size={24} />
                 <div>
                   <div style={{ fontSize: '0.9rem', fontWeight: 800, color: '#0F172A' }}>
-                    Créditos Kavro: {walletBalance.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}
+                    Créditos Urbre: {walletBalance.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}
                   </div>
                   <div style={{ fontSize: '0.72rem', color: '#64748B', fontWeight: 600 }}>
                     Recarga instantânea via PIX{pixGatewaySuffix}
@@ -262,7 +262,7 @@ export const UberPaymentMethodModal: React.FC<UberPaymentMethodModalProps> = ({
                   borderRadius: 999,
                   border: 'none',
                   backgroundColor: '#0F172A',
-                  color: '#76D800',
+                  color: '#0A6CFF',
                   fontSize: '0.74rem',
                   fontWeight: 800,
                   display: 'inline-flex',

@@ -234,7 +234,7 @@ export const AdminDocumentsCenterTab: React.FC<AdminDocumentsCenterTabProps> = (
             height: 44,
             borderRadius: 11,
             backgroundColor: '#0F172A',
-            color: '#A3E635',
+            color: '#5AA2FF',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center'
@@ -542,7 +542,7 @@ export const AdminDocumentsCenterTab: React.FC<AdminDocumentsCenterTabProps> = (
                               {item.vehicle.crlvDocumentPhoto ? '✓ CRLV Anexado' : 'Sem Anexo'}
                             </span>
                             {item.vehicle.isActive && (
-                              <span style={{ padding: '2px 7px', borderRadius: 6, fontSize: '0.68rem', fontWeight: 700, backgroundColor: '#0F172A', color: '#A3E635' }}>
+                              <span style={{ padding: '2px 7px', borderRadius: 6, fontSize: '0.68rem', fontWeight: 700, backgroundColor: '#0F172A', color: '#5AA2FF' }}>
                                 Em uso
                               </span>
                             )}

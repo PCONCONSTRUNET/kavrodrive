@@ -299,11 +299,11 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
       {/* ── TOPO: RESUMO E CONTADORES DO PERFIL DO MOTORISTA ── */}
       <div
         style={{
-          backgroundColor: '#121A21',
+          backgroundColor: '#0A2358',
           color: '#FFFFFF',
           borderRadius: 20,
           padding: '18px',
-          border: '1.5px solid #2C3E50',
+          border: '1.5px solid #264A8F',
           boxShadow: '0 8px 24px rgba(15, 23, 42, 0.2)',
         }}
       >
@@ -328,7 +328,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                     height: 68,
                     borderRadius: '50%',
                     objectFit: 'cover',
-                    border: '3px solid #76D800',
+                    border: '3px solid #0A6CFF',
                   }}
                 />
               ) : (
@@ -338,8 +338,8 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                     height: 68,
                     borderRadius: '50%',
                     backgroundColor: '#1E293B',
-                    color: '#76D800',
-                    border: '3px solid #76D800',
+                    color: '#0A6CFF',
+                    border: '3px solid #0A6CFF',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -361,9 +361,9 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                   width: 26,
                   height: 26,
                   borderRadius: '50%',
-                  backgroundColor: '#76D800',
-                  color: '#121A21',
-                  border: '2px solid #121A21',
+                  backgroundColor: '#0A6CFF',
+                  color: '#FFFFFF',
+                  border: '2px solid #0A2358',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -380,7 +380,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                   style={{
                     fontSize: '0.64rem',
                     fontWeight: 800,
-                    color: '#76D800',
+                    color: '#0A6CFF',
                     textTransform: 'uppercase',
                     letterSpacing: '0.05em',
                   }}
@@ -389,8 +389,8 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                 </span>
                 <span
                   style={{
-                    backgroundColor: 'rgba(118, 216, 0, 0.16)',
-                    color: '#76D800',
+                    backgroundColor: 'rgba(10, 108, 255, 0.16)',
+                    color: '#0A6CFF',
                     fontSize: '0.6rem',
                     fontWeight: 800,
                     padding: '1px 6px',
@@ -401,7 +401,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                 </span>
               </div>
               <h2 style={{ fontSize: '1.15rem', fontWeight: 900, margin: '2px 0 0 0', color: '#FFFFFF' }}>
-                {driverName || 'Motorista Kavro Drive'}
+                {driverName || 'Motorista Urbre'}
               </h2>
               <div style={{ fontSize: '0.76rem', color: '#94A3B8', fontWeight: 600, marginTop: 2 }}>
                 {driverPhone} • {driverCarBrand && driverCarModel ? `${driverCarBrand} ${driverCarModel} (${driverPlate || 'Sem placa'})` : 'Veículo pendente de cadastro'}
@@ -427,7 +427,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                 cursor: 'pointer',
               }}
             >
-              <Eye size={14} color="#76D800" />
+              <Eye size={14} color="#0A6CFF" />
               <span>Ver Visão do Cliente</span>
             </button>
 
@@ -437,9 +437,9 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
               style={{
                 padding: '8px 12px',
                 borderRadius: 10,
-                backgroundColor: copiedPublicUrl ? '#76D800' : 'rgba(118, 216, 0, 0.14)',
-                color: copiedPublicUrl ? '#121A21' : '#76D800',
-                border: '1px solid rgba(118, 216, 0, 0.4)',
+                backgroundColor: copiedPublicUrl ? '#0A6CFF' : 'rgba(10, 108, 255, 0.14)',
+                color: copiedPublicUrl ? '#0A2358' : '#0A6CFF',
+                border: '1px solid rgba(10, 108, 255, 0.4)',
                 fontSize: '0.76rem',
                 fontWeight: 800,
                 display: 'flex',
@@ -468,10 +468,10 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
               borderRadius: 12,
               padding: '10px 8px',
               textAlign: 'center',
-              border: '1px solid rgba(118, 216, 0, 0.35)',
+              border: '1px solid rgba(10, 108, 255, 0.35)',
             }}
           >
-            <div style={{ fontSize: '0.58rem', color: '#76D800', fontWeight: 800, textTransform: 'uppercase' }}>
+            <div style={{ fontSize: '0.58rem', color: '#0A6CFF', fontWeight: 800, textTransform: 'uppercase' }}>
               Finalizadas
             </div>
             <div style={{ fontSize: '1.25rem', fontWeight: 900, color: '#FFFFFF', marginTop: 2 }}>
@@ -486,7 +486,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
               borderRadius: 12,
               padding: '10px 8px',
               textAlign: 'center',
-              border: '1px solid #2C3E50',
+              border: '1px solid #264A8F',
             }}
           >
             <div style={{ fontSize: '0.58rem', color: '#94A3B8', fontWeight: 800, textTransform: 'uppercase' }}>
@@ -504,13 +504,13 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
               borderRadius: 12,
               padding: '10px 8px',
               textAlign: 'center',
-              border: '1px solid #2C3E50',
+              border: '1px solid #264A8F',
             }}
           >
             <div style={{ fontSize: '0.58rem', color: '#94A3B8', fontWeight: 800, textTransform: 'uppercase' }}>
               KM Concluídos
             </div>
-            <div style={{ fontSize: '1.2rem', fontWeight: 900, color: '#76D800', marginTop: 2 }}>
+            <div style={{ fontSize: '1.2rem', fontWeight: 900, color: '#0A6CFF', marginTop: 2 }}>
               {totalKmCompleted.toFixed(0)} km
             </div>
             <div style={{ fontSize: '0.58rem', color: '#94A3B8' }}>Percorridos</div>
@@ -522,7 +522,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
               borderRadius: 12,
               padding: '10px 8px',
               textAlign: 'center',
-              border: '1px solid #2C3E50',
+              border: '1px solid #264A8F',
             }}
           >
             <div style={{ fontSize: '0.58rem', color: '#94A3B8', fontWeight: 800, textTransform: 'uppercase' }}>
@@ -591,7 +591,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                 height: 60,
                 borderRadius: '50%',
                 objectFit: 'cover',
-                border: '2.5px solid #76D800',
+                border: '2.5px solid #0A6CFF',
                 flexShrink: 0,
               }}
             />
@@ -601,8 +601,8 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                 width: 60,
                 height: 60,
                 borderRadius: '50%',
-                backgroundColor: '#121A21',
-                color: '#76D800',
+                backgroundColor: '#0A2358',
+                color: '#0A6CFF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -636,7 +636,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                 style={{
                   padding: '6px 12px',
                   borderRadius: 8,
-                  backgroundColor: '#121A21',
+                  backgroundColor: '#0A2358',
                   color: '#FFFFFF',
                   border: 'none',
                   fontSize: '0.74rem',
@@ -647,7 +647,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                   cursor: 'pointer',
                 }}
               >
-                <Camera size={14} color="#76D800" />
+                <Camera size={14} color="#0A6CFF" />
                 <span>{driverPhoto ? 'Trocar Foto' : 'Enviar Foto'}</span>
               </button>
 
@@ -808,8 +808,8 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                   width: 32,
                   height: 32,
                   borderRadius: 8,
-                  backgroundColor: '#121A21',
-                  color: '#76D800',
+                  backgroundColor: '#0A2358',
+                  color: '#0A6CFF',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -1097,9 +1097,9 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                       gap: 6,
                       padding: '5px 10px',
                       borderRadius: 20,
-                      backgroundColor: isSelected ? '#121A21' : '#FFFFFF',
+                      backgroundColor: isSelected ? '#0A2358' : '#FFFFFF',
                       color: isSelected ? '#FFFFFF' : '#334155',
-                      border: isSelected ? '1.5px solid #76D800' : '1px solid #CBD5E1',
+                      border: isSelected ? '1.5px solid #0A6CFF' : '1px solid #CBD5E1',
                       fontSize: '0.72rem',
                       fontWeight: 700,
                       cursor: 'pointer',
@@ -1178,7 +1178,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                 style={{
                   padding: '7px 12px',
                   borderRadius: 8,
-                  backgroundColor: '#121A21',
+                  backgroundColor: '#0A2358',
                   color: '#FFFFFF',
                   border: 'none',
                   fontSize: '0.74rem',
@@ -1189,7 +1189,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                   cursor: 'pointer',
                 }}
               >
-                <Camera size={14} color="#76D800" />
+                <Camera size={14} color="#0A6CFF" />
                 <span>{driverCarPhoto ? 'Trocar Foto do Carro' : 'Enviar Foto do Carro'}</span>
               </button>
 
@@ -1471,8 +1471,8 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                     <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
                       <span
                         style={{
-                          backgroundColor: '#121A21',
-                          color: '#76D800',
+                          backgroundColor: '#0A2358',
+                          color: '#0A6CFF',
                           fontSize: '0.72rem',
                           fontWeight: 900,
                           padding: '2px 8px',
@@ -1575,7 +1575,7 @@ export const AdminDriverProfileTab: React.FC<AdminDriverProfileTabProps> = ({
                       cursor: 'pointer',
                     }}
                   >
-                    <Play size={13} color="#76D800" fill="#76D800" />
+                    <Play size={13} color="#0A6CFF" fill="#0A6CFF" />
                     <span>Abrir Gravação GPS & Emitir Laudo de Prova ({rideCode})</span>
                     <Lock size={11} color="#94A3B8" />
                   </button>

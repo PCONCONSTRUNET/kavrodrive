@@ -278,8 +278,8 @@ export const AdminEfiBankTab: React.FC<AdminEfiBankTabProps> = ({ onConfigUpdate
                 width: 38,
                 height: 38,
                 borderRadius: 10,
-                backgroundColor: enabled ? 'rgba(118, 216, 0, 0.16)' : '#E2E8F0',
-                color: enabled ? '#76D800' : '#475569',
+                backgroundColor: enabled ? 'rgba(10, 108, 255, 0.16)' : '#E2E8F0',
+                color: enabled ? '#0A6CFF' : '#475569',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center'
@@ -880,7 +880,7 @@ export const AdminEfiBankTab: React.FC<AdminEfiBankTabProps> = ({ onConfigUpdate
               gap: 7
             }}
           >
-            {isSaving ? <Loader2 size={15} className="animate-spin" /> : <Check size={15} color="#76D800" />}
+            {isSaving ? <Loader2 size={15} className="animate-spin" /> : <Check size={15} color="#0A6CFF" />}
             <span>{isSaving ? 'Salvando...' : 'Salvar Efí Bank'}</span>
           </button>
 

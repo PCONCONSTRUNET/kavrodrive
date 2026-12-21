@@ -62,12 +62,12 @@ const AREA_CONFIG: Record<PushWorkspaceArea, {
     softBg: '#F5F3FF',
     softBorder: '#DDD6FE',
     defaultUrl: '/',
-    sampleMessage: 'Novidade na Kavro Drive! Aproveite viagens rápidas, seguras e atendimento verificado na sua região.',
+    sampleMessage: 'Novidade na Urbre! Aproveite viagens rápidas, seguras e atendimento verificado na sua região.',
     defaultEventForNew: 'manual',
     presets: [
-      { label: '📢 Comunicado Geral', message: 'Aviso importante da Kavro Drive: operação funcionando 100% em toda a região!' },
-      { label: '🎉 Novidade no App', message: 'Confira as novidades e melhorias do app Kavro Drive já disponíveis para você.' },
-      { label: '⚡ Feriado / Plantão', message: 'Atendimento ativo 24h durante todo o feriado. Conte com a Kavro Drive!' },
+      { label: '📢 Comunicado Geral', message: 'Aviso importante da Urbre: operação funcionando 100% em toda a região!' },
+      { label: '🎉 Novidade no App', message: 'Confira as novidades e melhorias do app Urbre já disponíveis para você.' },
+      { label: '⚡ Feriado / Plantão', message: 'Atendimento ativo 24h durante todo o feriado. Conte com a Urbre!' },
     ],
     icon: Globe,
   },
@@ -86,7 +86,7 @@ const AREA_CONFIG: Record<PushWorkspaceArea, {
     presets: [
       { label: '📊 Resumo Operacional', message: 'Confira os novos repasses PIX, cadastros e corridas em andamento no Painel Master.' },
       { label: '🚨 Atenção Donos', message: 'Existem pendências de aprovação documental ou alertas críticos aguardando revisão no Painel.' },
-      { label: '💰 Caixa & Repasses', message: 'Movimentação financeira atualizada com sucesso no painel administrativo Kavro Drive.' },
+      { label: '💰 Caixa & Repasses', message: 'Movimentação financeira atualizada com sucesso no painel administrativo Urbre.' },
     ],
     icon: ShieldCheck,
   },
@@ -119,10 +119,10 @@ const AREA_CONFIG: Record<PushWorkspaceArea, {
     softBg: '#EFF6FF',
     softBorder: '#BFDBFE',
     defaultUrl: '/cliente',
-    sampleMessage: 'Motoristas disponíveis perto de você! Abra o app Kavro Drive e peça sua viagem ou entrega com segurança.',
+    sampleMessage: 'Motoristas disponíveis perto de você! Abra o app Urbre e peça sua viagem ou entrega com segurança.',
     defaultEventForNew: 'manual',
     presets: [
-      { label: '🎁 Promoção', message: 'Condição especial hoje na Kavro Drive! Solicite sua corrida pelo app agora mesmo.' },
+      { label: '🎁 Promoção', message: 'Condição especial hoje na Urbre! Solicite sua corrida pelo app agora mesmo.' },
       { label: '🚗 Carros Perto', message: 'Temos motoristas disponíveis na sua região prontos para te atender em minutos!' },
       { label: '📦 Entregas', message: 'Precisa enviar uma encomenda rápida? Use a categoria Entregas direto no app!' },
     ],
@@ -131,20 +131,20 @@ const AREA_CONFIG: Record<PushWorkspaceArea, {
 };
 
 export const DEFAULT_PUSH_TEMPLATES: Record<string, PushTemplate> = {
-  admin_new_ride:         { enabled: true, audience: 'admin',     event: 'new_ride',         title: 'Kavro Drive', message: '🚗 Nova corrida: {cliente} solicitou para {data} às {hora} • {valor}' },
-  admin_ride_cancelled:   { enabled: true, audience: 'admin',     event: 'ride_cancelled',   title: 'Kavro Drive', message: '❌ Corrida {id} de {cliente} ({data} às {hora}) foi cancelada.' },
-  admin_pix_paid:         { enabled: true, audience: 'admin',     event: 'pix_paid',         title: 'Kavro Drive', message: '💰 PIX recebido: {cliente} pagou {valor} • Corrida {id}.' },
-  admin_payment_pending:  { enabled: true, audience: 'admin',     event: 'new_ride',         title: 'Kavro Drive', message: '🧾 Pagamento pendente: {cliente} vai pagar {valor} em {pagamento}.' },
-  driver_new_ride:        { enabled: true, audience: 'motorista', event: 'new_ride',         title: 'Kavro Drive', message: '🚗 Nova corrida disponível! {cliente} • {origem} ➔ {destino} ({valor})' },
-  client_ride_booked:     { enabled: true, audience: 'cliente',   event: 'new_ride',         title: 'Kavro Drive', message: '✅ Corrida {id} solicitada para {data} às {hora}. Aguardando confirmação!' },
-  client_ride_confirmed:  { enabled: true, audience: 'cliente',   event: 'ride_confirmed',   title: 'Kavro Drive', message: '✅ Corrida {id} confirmada pelo motorista para {data} às {hora}!' },
-  client_ride_started:    { enabled: true, audience: 'cliente',   event: 'driver_on_way',    title: 'Kavro Drive', message: '🚗 {motorista} iniciou o deslocamento até você ({origem}). Acompanhe no GPS!' },
-  client_ride_in_progress:{ enabled: true, audience: 'cliente',   event: 'ride_in_progress', title: 'Kavro Drive', message: '🚀 Embarque realizado! Sua viagem {id} rumo a {destino} está em andamento.' },
-  client_ride_finished:   { enabled: true, audience: 'cliente',   event: 'ride_finished',    title: 'Kavro Drive', message: '🏁 Viagem {id} concluída! Obrigado por viajar com a Kavro Drive.' },
-  client_ride_cancelled:  { enabled: true, audience: 'cliente',   event: 'ride_cancelled',   title: 'Kavro Drive', message: '❌ Sua corrida {id} de {data} às {hora} foi cancelada.' },
-  client_payment_approved:{ enabled: true, audience: 'cliente',   event: 'payment_approved', title: 'Kavro Drive', message: '✅ Pagamento aprovado de {valor} ({pagamento}). Obrigado!' },
-  client_pix_approved:    { enabled: true, audience: 'cliente',   event: 'pix_paid',         title: 'Kavro Drive', message: '✅ PIX de {valor} confirmado automaticamente! Corrida {id} garantida.' },
-  client_reminder:        { enabled: true, audience: 'cliente',   event: 'reminder',         title: 'Kavro Drive', message: '⏰ Sua corrida começa em {minutos} min ({hora} em {origem}). Esteja pronto!', minutesBefore: 30 },
+  admin_new_ride:         { enabled: true, audience: 'admin',     event: 'new_ride',         title: 'Urbre', message: '🚗 Nova corrida: {cliente} solicitou para {data} às {hora} • {valor}' },
+  admin_ride_cancelled:   { enabled: true, audience: 'admin',     event: 'ride_cancelled',   title: 'Urbre', message: '❌ Corrida {id} de {cliente} ({data} às {hora}) foi cancelada.' },
+  admin_pix_paid:         { enabled: true, audience: 'admin',     event: 'pix_paid',         title: 'Urbre', message: '💰 PIX recebido: {cliente} pagou {valor} • Corrida {id}.' },
+  admin_payment_pending:  { enabled: true, audience: 'admin',     event: 'new_ride',         title: 'Urbre', message: '🧾 Pagamento pendente: {cliente} vai pagar {valor} em {pagamento}.' },
+  driver_new_ride:        { enabled: true, audience: 'motorista', event: 'new_ride',         title: 'Urbre', message: '🚗 Nova corrida disponível! {cliente} • {origem} ➔ {destino} ({valor})' },
+  client_ride_booked:     { enabled: true, audience: 'cliente',   event: 'new_ride',         title: 'Urbre', message: '✅ Corrida {id} solicitada para {data} às {hora}. Aguardando confirmação!' },
+  client_ride_confirmed:  { enabled: true, audience: 'cliente',   event: 'ride_confirmed',   title: 'Urbre', message: '✅ Corrida {id} confirmada pelo motorista para {data} às {hora}!' },
+  client_ride_started:    { enabled: true, audience: 'cliente',   event: 'driver_on_way',    title: 'Urbre', message: '🚗 {motorista} iniciou o deslocamento até você ({origem}). Acompanhe no GPS!' },
+  client_ride_in_progress:{ enabled: true, audience: 'cliente',   event: 'ride_in_progress', title: 'Urbre', message: '🚀 Embarque realizado! Sua viagem {id} rumo a {destino} está em andamento.' },
+  client_ride_finished:   { enabled: true, audience: 'cliente',   event: 'ride_finished',    title: 'Urbre', message: '🏁 Viagem {id} concluída! Obrigado por viajar com a Urbre.' },
+  client_ride_cancelled:  { enabled: true, audience: 'cliente',   event: 'ride_cancelled',   title: 'Urbre', message: '❌ Sua corrida {id} de {data} às {hora} foi cancelada.' },
+  client_payment_approved:{ enabled: true, audience: 'cliente',   event: 'payment_approved', title: 'Urbre', message: '✅ Pagamento aprovado de {valor} ({pagamento}). Obrigado!' },
+  client_pix_approved:    { enabled: true, audience: 'cliente',   event: 'pix_paid',         title: 'Urbre', message: '✅ PIX de {valor} confirmado automaticamente! Corrida {id} garantida.' },
+  client_reminder:        { enabled: true, audience: 'cliente',   event: 'reminder',         title: 'Urbre', message: '⏰ Sua corrida começa em {minutos} min ({hora} em {origem}). Esteja pronto!', minutesBefore: 30 },
 };
 
 const BUILTIN_LABELS: Record<string, string> = {
@@ -250,7 +250,7 @@ const PushPreviewCard: React.FC<{
         {!imgErr ? (
           <img
             src="/pwa-icon-192.png"
-            alt="Kavro Drive"
+            alt="Urbre"
             onError={() => setImgErr(true)}
             style={{ width: '100%', height: '100%', objectFit: 'cover' }}
           />
@@ -262,7 +262,7 @@ const PushPreviewCard: React.FC<{
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6, minWidth: 0 }}>
             <span style={{ fontSize: '0.86rem', fontWeight: 800, color: '#FFFFFF', letterSpacing: '-0.01em', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-              {title.trim() || 'Kavro Drive'}
+              {title.trim() || 'Urbre'}
             </span>
             <span
               style={{
@@ -322,7 +322,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
   const [includeAdminInAll, setIncludeAdminInAll] = useState<boolean>(true);
   const [selectedClientId, setSelectedClientId] = useState<string>('');
   const [selectedDriverId, setSelectedDriverId] = useState<string>('');
-  const [broadcastTitle, setBroadcastTitle] = useState('Kavro Drive');
+  const [broadcastTitle, setBroadcastTitle] = useState('Urbre');
   const [broadcastMessage, setBroadcastMessage] = useState(AREA_CONFIG.todos.sampleMessage);
   const [messageCustomized, setMessageCustomized] = useState(false);
   const [broadcastUrl, setBroadcastUrl] = useState<string>('');
@@ -339,7 +339,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
   const [newLabel, setNewLabel] = useState('');
   const [newEvent, setNewEvent] = useState<PushTriggerEvent>('manual');
   const [newAudience, setNewAudience] = useState<PushAudience>('todos');
-  const [newTitle, setNewTitle] = useState('Kavro Drive');
+  const [newTitle, setNewTitle] = useState('Urbre');
   const [newMessage, setNewMessage] = useState(AREA_CONFIG.todos.sampleMessage);
   const [newFocus, setNewFocus] = useState<'title' | 'message'>('message');
   const [savingCreator, setSavingCreator] = useState(false);
@@ -408,7 +408,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
     if (!def) return;
     const next = { ...templates, [key]: { ...def } };
     setSavingId(key);
-    await persistNextTemplates(next, 'Modelo original Kavro Drive restaurado e salvo.');
+    await persistNextTemplates(next, 'Modelo original Urbre restaurado e salvo.');
     setSavingId(null);
   };
 
@@ -424,7 +424,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
   const openCreatorForActiveArea = () => {
     setNewAudience(areaToAudience(activeArea));
     setNewEvent(areaMeta.defaultEventForNew);
-    setNewTitle('Kavro Drive');
+    setNewTitle('Urbre');
     setNewMessage(areaMeta.sampleMessage);
     setNewLabel('');
     setShowCreator(true);
@@ -454,7 +454,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
           'x-admin-pin': StorageService.getAdminPin(),
         },
         body: JSON.stringify({
-          title: 'Kavro Drive',
+          title: 'Urbre',
           message: '🔔 Teste de Push do Painel Master Donos ativo em tempo real!',
         }),
       });
@@ -510,7 +510,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
   };
 
   const sendManualPushNow = async (overrideTitle?: string, overrideMessage?: string, overrideUrl?: string) => {
-    const titleToSend = (overrideTitle ?? broadcastTitle).trim() || 'Kavro Drive';
+    const titleToSend = (overrideTitle ?? broadcastTitle).trim() || 'Urbre';
     const messageToSend = (overrideMessage ?? broadcastMessage).trim();
     if (!messageToSend) {
       setStatusFeedback({ type: 'err', text: 'Escreva a mensagem do Push antes de enviar.' });
@@ -582,7 +582,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
       event: 'manual',
       audience: areaToAudience(activeArea),
       label: `Push salvo (${areaMeta.shortTitle})`,
-      title: broadcastTitle.trim() || 'Kavro Drive',
+      title: broadcastTitle.trim() || 'Urbre',
       message: cleanMsg,
       url: broadcastUrl || areaMeta.defaultUrl,
     };
@@ -607,7 +607,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
       event: newEvent,
       audience: newAudience,
       label: newLabel.trim() || `${newEvent === 'manual' ? 'Campanha Push' : eventInfo?.label || 'Push'} (${targetAreaCfg.shortTitle})`,
-      title: newTitle.trim() || 'Kavro Drive',
+      title: newTitle.trim() || 'Urbre',
       message: newMessage.trim(),
     };
     const next = { ...templates, [id]: created };
@@ -762,7 +762,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
                 }}
               >
                 <div style={{ fontWeight: 800, color: '#0F172A', fontSize: '0.77rem' }}>
-                  {t.title || 'Kavro Drive'}
+                  {t.title || 'Urbre'}
                 </div>
                 <div style={{ marginTop: 2, color: '#475569' }}>{t.message}</div>
               </div>
@@ -818,10 +818,10 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
                 type="button"
                 disabled={sendingBroadcast}
                 onClick={() => {
-                  setBroadcastTitle(t.title || 'Kavro Drive');
+                  setBroadcastTitle(t.title || 'Urbre');
                   setMessageCustomized(true);
                   setBroadcastMessage(t.message);
-                  sendManualPushNow(t.title || 'Kavro Drive', t.message, t.url);
+                  sendManualPushNow(t.title || 'Urbre', t.message, t.url);
                 }}
                 title="Enviar este Push agora para esta área"
                 style={{
@@ -925,17 +925,17 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
                     </label>
                     <button
                       type="button"
-                      onClick={() => updateTemplate(key, { title: 'Kavro Drive' })}
+                      onClick={() => updateTemplate(key, { title: 'Urbre' })}
                       style={{ border: 'none', background: 'none', color: '#2563EB', fontSize: '0.7rem', fontWeight: 700, cursor: 'pointer', padding: 0 }}
                     >
-                      Usar "Kavro Drive"
+                      Usar "Urbre"
                     </button>
                   </div>
                   <input
                     type="text"
                     value={t.title}
                     onChange={e => updateTemplate(key, { title: e.target.value })}
-                    placeholder="Kavro Drive"
+                    placeholder="Urbre"
                     style={{ width: '100%', padding: '8px 11px', borderRadius: 8, border: '1px solid #CBD5E1', backgroundColor: '#FFFFFF', color: '#0F172A', fontSize: '0.84rem', fontWeight: 600, boxSizing: 'border-box' }}
                   />
                 </div>
@@ -975,7 +975,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
                   Pré-visualização em Formato Push
                 </span>
                 <PushPreviewCard
-                  title={t.title || 'Kavro Drive'}
+                  title={t.title || 'Urbre'}
                   message={t.message}
                   areaBadge={itemArea.badgeText}
                 />
@@ -1394,7 +1394,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
                 key={p.label}
                 type="button"
                 onClick={() => {
-                  setBroadcastTitle('Kavro Drive');
+                  setBroadcastTitle('Urbre');
                   setMessageCustomized(true);
                   setBroadcastMessage(p.message);
                 }}
@@ -1414,19 +1414,19 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
             ))}
           </div>
 
-          {/* Título do Push (padrão Kavro Drive) */}
+          {/* Título do Push (padrão Urbre) */}
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
               <label style={{ fontSize: '0.74rem', fontWeight: 700, color: '#475569' }}>
                 Título do Push (aparece em destaque no celular)
               </label>
-              {broadcastTitle !== 'Kavro Drive' && (
+              {broadcastTitle !== 'Urbre' && (
                 <button
                   type="button"
-                  onClick={() => setBroadcastTitle('Kavro Drive')}
+                  onClick={() => setBroadcastTitle('Urbre')}
                   style={{ border: 'none', background: 'none', color: '#2563EB', fontSize: '0.71rem', fontWeight: 700, cursor: 'pointer', padding: 0 }}
                 >
-                  Voltar para "Kavro Drive"
+                  Voltar para "Urbre"
                 </button>
               )}
             </div>
@@ -1436,7 +1436,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
               value={broadcastTitle}
               onFocus={() => setBroadcastFocus('title')}
               onChange={e => setBroadcastTitle(e.target.value)}
-              placeholder="Kavro Drive"
+              placeholder="Urbre"
               style={{
                 width: '100%',
                 padding: '10px 12px',
@@ -1522,7 +1522,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
             </div>
 
             <PushPreviewCard
-              title={broadcastTitle || 'Kavro Drive'}
+              title={broadcastTitle || 'Urbre'}
               message={broadcastMessage}
               areaBadge={areaMeta.badgeText}
             />
@@ -1540,7 +1540,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
                 <option value="/cliente">Área do Passageiro (/cliente)</option>
                 <option value="/kavro-drive">Portal do Motorista (/kavro-drive)</option>
                 <option value="/administracion">Painel Master Donos (/administracion)</option>
-                <option value="/">Página Oficial Kavro Drive (/)</option>
+                <option value="/">Página Oficial Urbre (/)</option>
               </select>
             </div>
 
@@ -1576,7 +1576,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
                       <button
                         type="button"
                         onClick={() => {
-                          setBroadcastTitle(item.title || 'Kavro Drive');
+                          setBroadcastTitle(item.title || 'Urbre');
                           setMessageCustomized(true);
                           setBroadcastMessage(item.message);
                         }}
@@ -1650,7 +1650,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
               Pushs Salvos &amp; Regras — {areaMeta.title} ({activeAreaTemplates.length})
             </h4>
             <p style={{ margin: '2px 0 0 0', fontSize: '0.78rem', color: '#64748B' }}>
-              Ative ou desative com 1 clique, edite título ("Kavro Drive") e mensagem ou crie novos Pushs nesta área.
+              Ative ou desative com 1 clique, edite título ("Urbre") e mensagem ou crie novos Pushs nesta área.
             </p>
           </div>
 
@@ -1692,7 +1692,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
             }}
           >
             <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#0F172A' }}>
-              Criar Novo Push — Título padrão Kavro Drive
+              Criar Novo Push — Título padrão Urbre
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 12 }}>
@@ -1751,7 +1751,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
                   value={newTitle}
                   onFocus={() => setNewFocus('title')}
                   onChange={e => setNewTitle(e.target.value)}
-                  placeholder="Kavro Drive"
+                  placeholder="Urbre"
                   style={{ width: '100%', padding: '8px 10px', borderRadius: 8, border: '1px solid #CBD5E1', backgroundColor: '#FFFFFF', fontSize: '0.84rem', fontWeight: 700, boxSizing: 'border-box' }}
                 />
               </div>
@@ -1771,7 +1771,7 @@ export const PushTemplatesEditor: React.FC<Props> = ({ value, clients = [], driv
             </div>
 
             <PushPreviewCard
-              title={newTitle || 'Kavro Drive'}
+              title={newTitle || 'Urbre'}
               message={newMessage}
               areaBadge={(AREA_CONFIG[newAudience === 'ambos' || newAudience === 'todos' ? 'todos' : newAudience] || areaMeta).badgeText}
             />

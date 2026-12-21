@@ -233,8 +233,8 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
     if (navigator.share) {
       navigator
         .share({
-          title: 'Frota Verificada — Kavro Drive',
-          text: 'Confira os motoristas habilitados e veículos verificados da Kavro Drive.',
+          title: 'Frota Verificada — Urbre',
+          text: 'Confira os motoristas habilitados e veículos verificados da Urbre.',
           url: fleetUrl,
         })
         .catch(() => {});
@@ -258,7 +258,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
       style={{
         minHeight: '100vh',
         backgroundColor: '#F2F6F3',
-        color: '#0B1218',
+        color: '#071B48',
         fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
         overflowX: 'hidden',
       }}
@@ -272,7 +272,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
           backgroundColor: 'rgba(11, 18, 24, 0.88)',
           backdropFilter: 'blur(16px)',
           WebkitBackdropFilter: 'blur(16px)',
-          borderBottom: '1px solid rgba(118, 216, 0, 0.2)',
+          borderBottom: '1px solid rgba(10, 108, 255, 0.2)',
         }}
       >
         <div
@@ -310,7 +310,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
 
             <img
               src="/logo-horizontal-white.png"
-              alt="Kavro Drive"
+              alt="Urbre"
               onClick={() => navigate('/')}
               style={{
                 height: isMobile ? 24 : 28,
@@ -328,7 +328,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                   paddingLeft: 12,
                   fontSize: '0.82rem',
                   fontWeight: 700,
-                  color: '#8CE826',
+                  color: '#3D8BFF',
                   whiteSpace: 'nowrap',
                 }}
               >
@@ -348,7 +348,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                     height: 36,
                     padding: '0 13px',
                     borderRadius: 10,
-                    border: '1px solid rgba(118, 216, 0, 0.25)',
+                    border: '1px solid rgba(10, 108, 255, 0.25)',
                     backgroundColor: '#131E26',
                     color: '#E2E8F0',
                     fontSize: '0.8rem',
@@ -372,7 +372,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                     borderRadius: 10,
                     border: '1px solid rgba(255,255,255,0.16)',
                     backgroundColor: '#131E26',
-                    color: copiedLink ? '#76D800' : '#FFFFFF',
+                    color: copiedLink ? '#0A6CFF' : '#FFFFFF',
                     fontSize: '0.8rem',
                     fontWeight: 700,
                     display: 'inline-flex',
@@ -395,8 +395,8 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                 padding: isMobile ? '0 15px' : '0 16px',
                 borderRadius: 10,
                 border: 'none',
-                backgroundColor: '#76D800',
-                color: '#0B1218',
+                backgroundColor: '#0A6CFF',
+                color: '#071B48',
                 fontSize: isMobile ? '0.8rem' : '0.82rem',
                 fontWeight: 800,
                 cursor: 'pointer',
@@ -417,7 +417,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
       <section
         style={{
           background:
-            'radial-gradient(ellipse at 82% 0%, rgba(118, 216, 0, 0.14) 0%, rgba(11, 18, 24, 0) 52%), #0B1218',
+            'radial-gradient(ellipse at 82% 0%, rgba(10, 108, 255, 0.14) 0%, rgba(11, 18, 24, 0) 52%), #071B48',
           color: '#FFFFFF',
           paddingTop: isMobile ? 20 : 34,
           paddingBottom: isMobile ? 24 : 36,
@@ -442,9 +442,9 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                   gap: 6,
                   padding: '4px 10px',
                   borderRadius: 999,
-                  backgroundColor: 'rgba(118, 216, 0, 0.14)',
-                  border: '1px solid rgba(118, 216, 0, 0.3)',
-                  color: '#8CE826',
+                  backgroundColor: 'rgba(10, 108, 255, 0.14)',
+                  border: '1px solid rgba(10, 108, 255, 0.3)',
+                  color: '#3D8BFF',
                   fontSize: '0.7rem',
                   fontWeight: 800,
                   textTransform: 'uppercase',
@@ -453,7 +453,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                 }}
               >
                 <ShieldCheck size={13} />
-                <span>Frota Oficial Kavro • {effectiveSummary.city}</span>
+                <span>Frota Oficial Urbre • {effectiveSummary.city}</span>
               </div>
 
               <h1
@@ -469,7 +469,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
               </h1>
               <p style={{ fontSize: isMobile ? '0.84rem' : '0.92rem', lineHeight: 1.5, color: '#CBD5E1' }}>
                 Conheça os motoristas parceiros habilitados e os veículos aprovados em vistoria documental (CNH, CRLV e
-                biometria facial KYC) disponíveis na Kavro Drive — com total proteção à privacidade das rotas.
+                biometria facial KYC) disponíveis na Urbre — com total proteção à privacidade das rotas.
               </p>
             </div>
 
@@ -481,9 +481,9 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                   height: 38,
                   padding: '0 14px',
                   borderRadius: 10,
-                  border: '1px solid rgba(118, 216, 0, 0.38)',
+                  border: '1px solid rgba(10, 108, 255, 0.38)',
                   backgroundColor: '#131E26',
-                  color: '#8CE826',
+                  color: '#3D8BFF',
                   fontSize: '0.8rem',
                   fontWeight: 700,
                   display: 'inline-flex',
@@ -494,7 +494,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                 }}
               >
                 <Car size={14} />
-                <span>Quero dirigir na Kavro</span>
+                <span>Quero dirigir na Urbre</span>
               </button>
 
               {isMobile && (
@@ -508,7 +508,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                       borderRadius: 10,
                       border: '1px solid rgba(255,255,255,0.16)',
                       backgroundColor: '#131E26',
-                      color: copiedLink ? '#76D800' : '#E2E8F0',
+                      color: copiedLink ? '#0A6CFF' : '#E2E8F0',
                       fontSize: '0.8rem',
                       fontWeight: 700,
                       display: 'inline-flex',
@@ -559,36 +559,36 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                 label: 'Motoristas Ativos',
                 value: effectiveSummary.totalApprovedDrivers,
                 sub: `${effectiveSummary.onlineDrivers} online agora`,
-                accent: '#76D800',
-                icon: <Users size={15} color="#76D800" />,
+                accent: '#0A6CFF',
+                icon: <Users size={15} color="#0A6CFF" />,
               },
               {
                 label: 'Veículos na Frota',
                 value: effectiveSummary.totalVehicles,
                 sub: 'Vistoria CRLV aprovada',
                 accent: '#FFFFFF',
-                icon: <Car size={15} color="#76D800" />,
+                icon: <Car size={15} color="#0A6CFF" />,
               },
               {
                 label: 'Biometria KYC',
                 value: effectiveSummary.verifiedKycCount,
                 sub: 'CNH EAR conferida',
                 accent: '#FFFFFF',
-                icon: <ShieldCheck size={15} color="#76D800" />,
+                icon: <ShieldCheck size={15} color="#0A6CFF" />,
               },
               {
                 label: 'Avaliação da Rede',
                 value: `★ ${effectiveSummary.avgRating.toFixed(2)}`,
                 sub: 'Média dos parceiros',
-                accent: '#76D800',
-                icon: <Award size={15} color="#76D800" />,
+                accent: '#0A6CFF',
+                icon: <Award size={15} color="#0A6CFF" />,
               },
             ].map((kpi) => (
               <div
                 key={kpi.label}
                 style={{
                   backgroundColor: '#131E26',
-                  border: '1px solid rgba(118, 216, 0, 0.18)',
+                  border: '1px solid rgba(10, 108, 255, 0.18)',
                   borderRadius: 12,
                   padding: isMobile ? '11px 12px' : '14px 16px',
                 }}
@@ -662,7 +662,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                 borderRadius: 9,
                 border: '1px solid #CBD5E1',
                 backgroundColor: '#F8FAFC',
-                color: '#0B1218',
+                color: '#071B48',
                 fontSize: '0.86rem',
                 outline: 'none',
                 boxSizing: 'border-box',
@@ -696,8 +696,8 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                     padding: isMobile ? '0 6px' : '0 13px',
                     borderRadius: 9,
                     border: active ? 'none' : '1px solid #DCE5DF',
-                    backgroundColor: active ? '#121A21' : '#F2F6F3',
-                    color: active ? '#76D800' : '#334155',
+                    backgroundColor: active ? '#0A2358' : '#F2F6F3',
+                    color: active ? '#0A6CFF' : '#334155',
                     fontSize: isMobile ? '0.73rem' : '0.8rem',
                     fontWeight: 700,
                     cursor: 'pointer',
@@ -736,7 +736,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
             }}
           >
             <Car size={32} color="#94A3B8" style={{ margin: '0 auto 10px', display: 'block' }} />
-            <div style={{ fontSize: '0.98rem', fontWeight: 700, color: '#0B1218', marginBottom: 4 }}>
+            <div style={{ fontSize: '0.98rem', fontWeight: 700, color: '#071B48', marginBottom: 4 }}>
               Nenhum motorista encontrado com esse filtro
             </div>
             <div style={{ fontSize: '0.84rem', color: '#64748B' }}>
@@ -755,7 +755,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
             {filteredDrivers.map((drv) => {
               const vehicleLabel =
                 [drv.vehicleBrand, drv.vehicleModel, drv.vehicleVersion].filter(Boolean).join(' ') ||
-                'Veículo Kavro Drive';
+                'Veículo Urbre';
               const colorInfo = getCarColorProfile(drv.vehicleColor || '');
               const extraVehiclesCount =
                 Array.isArray(drv.vehicles) && drv.vehicles.length > 1 ? drv.vehicles.length - 1 : 0;
@@ -799,7 +799,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                             height: 42,
                             borderRadius: '50%',
                             objectFit: 'cover',
-                            border: drv.isOnline ? '2px solid #76D800' : '2px solid #CBD5E1',
+                            border: drv.isOnline ? '2px solid #0A6CFF' : '2px solid #CBD5E1',
                             flexShrink: 0,
                           }}
                         />
@@ -809,14 +809,14 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                             width: 42,
                             height: 42,
                             borderRadius: '50%',
-                            backgroundColor: '#121A21',
-                            color: '#76D800',
+                            backgroundColor: '#0A2358',
+                            color: '#0A6CFF',
                             fontWeight: 800,
                             fontSize: '1rem',
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'center',
-                            border: drv.isOnline ? '2px solid #76D800' : '2px solid #334155',
+                            border: drv.isOnline ? '2px solid #0A6CFF' : '2px solid #334155',
                             flexShrink: 0,
                           }}
                         >
@@ -829,7 +829,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                           style={{
                             fontSize: '0.96rem',
                             fontWeight: 800,
-                            color: '#0B1218',
+                            color: '#071B48',
                             overflow: 'hidden',
                             textOverflow: 'ellipsis',
                             whiteSpace: 'nowrap',
@@ -852,7 +852,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                               alignItems: 'center',
                               gap: 3,
                               fontWeight: 700,
-                              color: '#0B1218',
+                              color: '#071B48',
                             }}
                           >
                             <Star size={12} color="#F59E0B" fill="#F59E0B" />
@@ -921,7 +921,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                         borderRadius: 9,
                         overflow: 'hidden',
                         flexShrink: 0,
-                        backgroundColor: '#0B1218',
+                        backgroundColor: '#071B48',
                       }}
                     >
                       <ResolvedVehicleImg
@@ -941,7 +941,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                         style={{
                           fontSize: '0.64rem',
                           fontWeight: 800,
-                          color: '#76D800',
+                          color: '#0A6CFF',
                           textTransform: 'uppercase',
                           letterSpacing: '0.04em',
                         }}
@@ -990,8 +990,8 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                             style={{
                               fontSize: '0.66rem',
                               fontWeight: 700,
-                              color: '#8CE826',
-                              backgroundColor: 'rgba(118, 216, 0, 0.14)',
+                              color: '#3D8BFF',
+                              backgroundColor: 'rgba(10, 108, 255, 0.14)',
                               padding: '1px 6px',
                               borderRadius: 999,
                             }}
@@ -1051,8 +1051,8 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                         padding: '0 12px',
                         borderRadius: 9,
                         border: 'none',
-                        backgroundColor: '#121A21',
-                        color: '#76D800',
+                        backgroundColor: '#0A2358',
+                        color: '#0A6CFF',
                         fontSize: '0.76rem',
                         fontWeight: 800,
                         cursor: 'pointer',
@@ -1107,20 +1107,20 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
             {/* Header compacto */}
             <div
               style={{
-                backgroundColor: '#121A21',
+                backgroundColor: '#0A2358',
                 color: '#FFFFFF',
                 padding: '13px 16px',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 gap: 10,
-                borderBottom: '1px solid rgba(118, 216, 0, 0.25)',
+                borderBottom: '1px solid rgba(10, 108, 255, 0.25)',
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 9, minWidth: 0 }}>
-                <ShieldCheck size={18} color="#76D800" style={{ flexShrink: 0 }} />
+                <ShieldCheck size={18} color="#0A6CFF" style={{ flexShrink: 0 }} />
                 <div style={{ minWidth: 0 }}>
-                  <div style={{ fontSize: '0.68rem', fontWeight: 700, color: '#8CE826' }}>
+                  <div style={{ fontSize: '0.68rem', fontWeight: 700, color: '#3D8BFF' }}>
                     MOTORISTA &amp; VEÍCULO VERIFICADOS
                   </div>
                   <div
@@ -1190,13 +1190,13 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                   }}
                 />
                 <div style={{ flex: 1, minWidth: 0 }}>
-                  <div style={{ fontSize: '0.68rem', color: '#76D800', fontWeight: 700 }}>
+                  <div style={{ fontSize: '0.68rem', color: '#0A6CFF', fontWeight: 700 }}>
                     VEÍCULO HABILITADO
                   </div>
                   <div style={{ fontSize: '0.92rem', fontWeight: 800 }}>
                     {[selectedDriver.vehicleBrand, selectedDriver.vehicleModel, selectedDriver.vehicleYear]
                       .filter(Boolean)
-                      .join(' ') || 'Veículo Kavro Drive'}
+                      .join(' ') || 'Veículo Urbre'}
                   </div>
                   <div style={{ fontSize: '0.75rem', color: '#CBD5E1' }}>
                     Cor: {selectedDriver.vehicleColor || 'Padrão'} • Nota ★ {selectedDriver.rating.toFixed(2)}
@@ -1234,7 +1234,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                 </div>
                 <div style={{ backgroundColor: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 10, padding: 10 }}>
                   <div style={{ fontSize: '0.68rem', color: '#64748B', fontWeight: 700 }}>Documentação CRLV/CNH</div>
-                  <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#0B1218' }}>
+                  <div style={{ fontSize: '0.84rem', fontWeight: 800, color: '#071B48' }}>
                     Regular ✓
                   </div>
                 </div>
@@ -1243,7 +1243,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
               {/* Outros veículos aprovados do motorista */}
               {Array.isArray(selectedDriver.vehicles) && selectedDriver.vehicles.length > 1 && (
                 <div>
-                  <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#0B1218', marginBottom: 6 }}>
+                  <div style={{ fontSize: '0.8rem', fontWeight: 800, color: '#071B48', marginBottom: 6 }}>
                     Veículos cadastrados na frota ({selectedDriver.vehicles.length})
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
@@ -1257,12 +1257,12 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                           gap: 10,
                           padding: '9px 11px',
                           backgroundColor: '#F8FAFC',
-                          border: veh.isActive ? '1px solid #76D800' : '1px solid #E2E8F0',
+                          border: veh.isActive ? '1px solid #0A6CFF' : '1px solid #E2E8F0',
                           borderRadius: 10,
                         }}
                       >
                         <div style={{ minWidth: 0 }}>
-                          <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#0B1218' }}>
+                          <div style={{ fontSize: '0.82rem', fontWeight: 800, color: '#071B48' }}>
                             {[veh.brand, veh.model, veh.version].filter(Boolean).join(' ')}
                             {veh.year ? ` (${veh.year})` : ''}
                           </div>
@@ -1290,7 +1290,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                   lineHeight: 1.45,
                 }}
               >
-                Por privacidade e segurança (LGPD), a Kavro Drive não exibe rotas, horários ou localizações de viagens
+                Por privacidade e segurança (LGPD), a Urbre não exibe rotas, horários ou localizações de viagens
                 publicamente. Ao chamar uma corrida, confira sempre a placa e o veículo acima no embarque.
               </div>
 
@@ -1304,8 +1304,8 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                   height: 44,
                   borderRadius: 11,
                   border: 'none',
-                  backgroundColor: '#76D800',
-                  color: '#0B1218',
+                  backgroundColor: '#0A6CFF',
+                  color: '#071B48',
                   fontSize: '0.88rem',
                   fontWeight: 800,
                   cursor: 'pointer',
@@ -1316,7 +1316,7 @@ export const PublicFleetScreen: React.FC<PublicFleetScreenProps> = ({ config }) 
                 }}
               >
                 <Sparkles size={15} />
-                <span>Solicitar viagem na Kavro</span>
+                <span>Solicitar viagem na Urbre</span>
               </button>
             </div>
           </div>

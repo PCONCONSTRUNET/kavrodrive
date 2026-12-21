@@ -397,7 +397,7 @@ export const DriverHomeMap: React.FC<DriverHomeMapProps> = ({
             zIndex: 65,
             backgroundColor: 'rgba(17, 17, 17, 0.9)',
             color: '#FFFFFF',
-            border: '1px solid rgba(118, 216, 0, 0.65)',
+            border: '1px solid rgba(10, 108, 255, 0.65)',
             borderRadius: 999,
             padding: '7px 14px',
             fontSize: '0.74rem',
@@ -409,7 +409,7 @@ export const DriverHomeMap: React.FC<DriverHomeMapProps> = ({
             cursor: 'pointer',
           }}
         >
-          <Compass size={15} color="#76D800" />
+          <Compass size={15} color="#0A6CFF" />
           <span>
             {compass.needsPermission
               ? 'Ativar Bússola 3D'

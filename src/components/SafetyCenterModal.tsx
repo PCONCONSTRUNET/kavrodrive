@@ -1244,7 +1244,7 @@ export const SafetyCenterModal: React.FC<SafetyCenterModalProps> = ({
                     <ShieldAlert size={22} color="#E5E5E5" style={{ flexShrink: 0 }} />
                     <div>
                       <div style={{ fontSize: '0.96rem', fontWeight: 600, color: '#FFFFFF' }}>
-                        Segurança na {config?.companyName || 'Kavro Drive'}
+                        Segurança na {config?.companyName || 'Urbre'}
                       </div>
                       <div style={{ fontSize: '0.82rem', color: '#A3A3A3', marginTop: 2, lineHeight: 1.35 }}>
                         Saiba como priorizamos a sua segurança.
@@ -2542,7 +2542,7 @@ export const SafetyCenterModal: React.FC<SafetyCenterModalProps> = ({
                 Dicas de segurança
               </h2>
               <p style={{ margin: '0 0 18px 0', fontSize: '0.88rem', color: '#A3A3A3', lineHeight: 1.45 }}>
-                Boas práticas rápidas antes e durante qualquer corrida Kavro Drive:
+                Boas práticas rápidas antes e durante qualquer corrida Urbre:
               </p>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
@@ -2561,7 +2561,7 @@ export const SafetyCenterModal: React.FC<SafetyCenterModalProps> = ({
                   },
                   {
                     title: '4. Botão SOS e 190 sempre acessíveis',
-                    desc: 'Durante o trajeto, use o botão SOS para ligar para a Polícia (190) e alertar a Central Kavro com GPS ativo.'
+                    desc: 'Durante o trajeto, use o botão SOS para ligar para a Polícia (190) e alertar a Central Urbre com GPS ativo.'
                   }
                 ].map((tip) => (
                   <div

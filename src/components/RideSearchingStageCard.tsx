@@ -90,7 +90,7 @@ export const RideSearchingStageCard: React.FC<RideSearchingStageCardProps> = ({
             width: status === 'em_andamento' ? '100%' : status === 'no_local' ? '85%' : '68%',
             height: '100%',
             borderRadius: 999,
-            background: 'linear-gradient(90deg, #16A34A 0%, #76D800 100%)',
+            background: 'linear-gradient(90deg, #16A34A 0%, #0A6CFF 100%)',
             transition: 'width 0.5s ease'
           }} />
         </div>

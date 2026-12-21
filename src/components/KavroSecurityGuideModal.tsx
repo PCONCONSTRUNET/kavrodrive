@@ -77,7 +77,7 @@ export const KavroSecurityGuideModal: React.FC<KavroSecurityGuideModalProps> = (
 
   if (!isOpen && !asPage) return null;
 
-  const brandName = config?.companyName || 'Kavro Drive';
+  const brandName = config?.companyName || 'Urbre';
   const toggleTopic = (key: string) => {
     setExpandedTopics((prev) => ({ ...prev, [key]: !prev[key] }));
   };

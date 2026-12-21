@@ -52,7 +52,7 @@ const HELP_FAQS: HelpFaqItem[] = [
     id: 'faq-ride-request',
     category: 'passenger',
     categoryLabel: 'Passageiros',
-    question: 'Como solicito ou agendo uma corrida na Kavro Drive?',
+    question: 'Como solicito ou agendo uma corrida na Urbre?',
     answer:
       'Na página inicial ou na Área do Passageiro, informe o endereço de embarque e o destino para visualizar a estimativa antes de confirmar. Você pode chamar para embarque imediato ou escolher data e hora no modo Agendar.',
     highlights: [
@@ -87,7 +87,7 @@ const HELP_FAQS: HelpFaqItem[] = [
     categoryLabel: 'Passageiros',
     question: 'Esqueci um objeto dentro do veículo. Como recupero?',
     answer:
-      'Acesse a lista de "Minhas Corridas" para identificar a placa e o código da viagem, ou confira os veículos na página de Frota Verificada e acione o suporte Kavro via WhatsApp imediatamente.',
+      'Acesse a lista de "Minhas Corridas" para identificar a placa e o código da viagem, ou confira os veículos na página de Frota Verificada e acione o suporte Urbre via WhatsApp imediatamente.',
     actionLabel: 'Ver Frota Verificada',
     actionRoute: '/frotas',
   },
@@ -95,7 +95,7 @@ const HELP_FAQS: HelpFaqItem[] = [
     id: 'faq-driver-docs',
     category: 'driver',
     categoryLabel: 'Motoristas',
-    question: 'Quais documentos são exigidos para dirigir na Kavro Drive?',
+    question: 'Quais documentos são exigidos para dirigir na Urbre?',
     answer:
       'O parceiro precisa possuir CNH válida com observação EAR (Exerce Atividade Remunerada), CPF regular, documentação do veículo (CRLV atualizado), foto nítida do rosto para biometria facial (KYC) e termo contratual assinado eletronicamente.',
     highlights: [
@@ -112,13 +112,13 @@ const HELP_FAQS: HelpFaqItem[] = [
     categoryLabel: 'Motoristas',
     question: 'Como o sistema identifica meu carro pela cor, modelo e ano?',
     answer:
-      'Durante o cadastro no Portal do Motorista, você pode digitar o veículo por extenso (ex: "Corolla 2024 Prata") ou selecionar marca, modelo, ano e cor. A plataforma identifica automaticamente a categoria elegível (Kavro Go, Kavro Plus ou Kavro Exec) e exibe a foto exata correspondente ao veículo.',
+      'Durante o cadastro no Portal do Motorista, você pode digitar o veículo por extenso (ex: "Corolla 2024 Prata") ou selecionar marca, modelo, ano e cor. A plataforma identifica automaticamente a categoria elegível (Urbre Go, Urbre Plus ou Urbre Exec) e exibe a foto exata correspondente ao veículo.',
   },
   {
     id: 'faq-driver-categories',
     category: 'driver',
     categoryLabel: 'Motoristas',
-    question: 'Qual a diferença entre Kavro Go, Kavro Plus e Kavro Exec?',
+    question: 'Qual a diferença entre Urbre Go, Urbre Plus e Urbre Exec?',
     answer:
       'As categorias são liberadas automaticamente conforme ano de fabricação, porte, porta-malas e acabamento interno do veículo. Veículos habilitados em níveis superiores também podem optar por receber chamados das categorias abaixo nas Preferências do motorista.',
   },
@@ -128,7 +128,7 @@ const HELP_FAQS: HelpFaqItem[] = [
     categoryLabel: 'Pagamentos & Pix',
     question: 'Quais formas de pagamento a plataforma aceita?',
     answer:
-      'A Kavro Drive aceita pagamento via Pix (com validação automática ou chave configurada), Cartão de Crédito/Débito salvo no aplicativo e Dinheiro diretamente ao motorista parceiro ao término da corrida.',
+      'A Urbre aceita pagamento via Pix (com validação automática ou chave configurada), Cartão de Crédito/Débito salvo no aplicativo e Dinheiro diretamente ao motorista parceiro ao término da corrida.',
     highlights: [
       'Valor estimado exibido antes de chamar o motorista',
       'Sem cobranças ocultas ou taxas surpresa no destino',
@@ -163,9 +163,9 @@ const HELP_FAQS: HelpFaqItem[] = [
 ];
 
 const WHATSAPP_TOPICS = [
-  { id: 'passageiro', label: 'Sou Passageiro', msg: 'Olá! Preciso de ajuda na Central de Ajuda Kavro Drive (Área do Passageiro).' },
-  { id: 'motorista', label: 'Sou Motorista', msg: 'Olá! Preciso de suporte para motorista parceiro na Kavro Drive.' },
-  { id: 'empresa', label: 'Empresa / Frota', msg: 'Olá! Gostaria de falar sobre mobilidade corporativa e parcerias com a Kavro Drive.' },
+  { id: 'passageiro', label: 'Sou Passageiro', msg: 'Olá! Preciso de ajuda na Central de Ajuda Urbre (Área do Passageiro).' },
+  { id: 'motorista', label: 'Sou Motorista', msg: 'Olá! Preciso de suporte para motorista parceiro na Urbre.' },
+  { id: 'empresa', label: 'Empresa / Frota', msg: 'Olá! Gostaria de falar sobre mobilidade corporativa e parcerias com a Urbre.' },
 ];
 
 export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) => {
@@ -222,7 +222,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
       style={{
         minHeight: '100vh',
         backgroundColor: '#F3F6F4',
-        color: '#0B1218',
+        color: '#071B48',
         fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
         overflowX: 'hidden',
       }}
@@ -273,7 +273,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
 
             <img
               src="/logo-horizontal-white.png"
-              alt="Kavro Drive"
+              alt="Urbre"
               onClick={() => navigate('/')}
               style={{
                 height: isMobile ? 22 : 27,
@@ -291,7 +291,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                   paddingLeft: 12,
                   fontSize: '0.84rem',
                   fontWeight: 700,
-                  color: '#8CE826',
+                  color: '#3D8BFF',
                   whiteSpace: 'nowrap',
                 }}
               >
@@ -319,7 +319,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                 gap: 6,
               }}
             >
-              <Car size={14} color="#8CE826" />
+              <Car size={14} color="#3D8BFF" />
               <span>{isMobile ? 'Frotas' : 'Frota Verificada'}</span>
             </button>
 
@@ -331,7 +331,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                 padding: isMobile ? '0 11px' : '0 14px',
                 borderRadius: 9,
                 border: 'none',
-                backgroundColor: '#84CC16',
+                backgroundColor: '#2F7DFF',
                 color: '#0A120E',
                 fontSize: '0.78rem',
                 fontWeight: 800,
@@ -367,7 +367,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                 borderRadius: 999,
                 backgroundColor: 'rgba(132, 204, 22, 0.14)',
                 border: '1px solid rgba(132, 204, 22, 0.3)',
-                color: '#A3E635',
+                color: '#5AA2FF',
                 fontSize: '0.72rem',
                 fontWeight: 700,
                 letterSpacing: '0.03em',
@@ -375,7 +375,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
               }}
             >
               <HelpCircle size={13} />
-              <span>SUPORTE &amp; ORIENTAÇÕES KAVRO DRIVE</span>
+              <span>SUPORTE &amp; ORIENTAÇÕES URBRE</span>
             </div>
 
             <h1
@@ -433,7 +433,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                   borderRadius: 14,
                   border: '1.5px solid rgba(255,255,255,0.16)',
                   backgroundColor: '#FFFFFF',
-                  color: '#0B1218',
+                  color: '#071B48',
                   fontSize: isMobile ? '0.9rem' : '0.95rem',
                   fontWeight: 500,
                   outline: 'none',
@@ -543,7 +543,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                   {card.icon}
                 </div>
                 <div>
-                  <div style={{ fontSize: '0.96rem', fontWeight: 700, color: '#0B1218', marginBottom: 4 }}>
+                  <div style={{ fontSize: '0.96rem', fontWeight: 700, color: '#071B48', marginBottom: 4 }}>
                     {card.title}
                   </div>
                   <div style={{ fontSize: '0.82rem', color: '#64748B', lineHeight: 1.45 }}>
@@ -590,7 +590,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
             }}
           >
             <div>
-              <h2 style={{ fontSize: isMobile ? '1.1rem' : '1.25rem', fontWeight: 800, color: '#0B1218', margin: 0 }}>
+              <h2 style={{ fontSize: isMobile ? '1.1rem' : '1.25rem', fontWeight: 800, color: '#071B48', margin: 0 }}>
                 Perguntas Frequentes
               </h2>
               <p style={{ fontSize: '0.83rem', color: '#64748B', margin: '3px 0 0' }}>
@@ -633,9 +633,9 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                     height: 35,
                     padding: '0 14px',
                     borderRadius: 999,
-                    border: active ? '1px solid #0B1218' : '1px solid #E2E8F0',
-                    backgroundColor: active ? '#0B1218' : '#F8FAFC',
-                    color: active ? '#A3E635' : '#334155',
+                    border: active ? '1px solid #071B48' : '1px solid #E2E8F0',
+                    backgroundColor: active ? '#071B48' : '#F8FAFC',
+                    color: active ? '#5AA2FF' : '#334155',
                     fontSize: '0.82rem',
                     fontWeight: 700,
                     cursor: 'pointer',
@@ -665,7 +665,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                   borderRadius: 10,
                   border: '1px solid #CBD5E1',
                   backgroundColor: '#FFFFFF',
-                  color: '#0B1218',
+                  color: '#071B48',
                   fontWeight: 700,
                   fontSize: '0.82rem',
                   cursor: 'pointer',
@@ -683,7 +683,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                     key={faq.id}
                     style={{
                       borderRadius: 13,
-                      border: isOpen ? '1px solid #84CC16' : '1px solid #E2E8F0',
+                      border: isOpen ? '1px solid #2F7DFF' : '1px solid #E2E8F0',
                       backgroundColor: isOpen ? '#FAFCF8' : '#FFFFFF',
                       overflow: 'hidden',
                       transition: 'border-color 0.15s ease',
@@ -724,7 +724,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                           style={{
                             fontSize: isMobile ? '0.9rem' : '0.96rem',
                             fontWeight: 700,
-                            color: '#0B1218',
+                            color: '#071B48',
                             lineHeight: 1.35,
                           }}
                         >
@@ -784,9 +784,9 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                                 height: 36,
                                 padding: '0 14px',
                                 borderRadius: 9,
-                                border: '1px solid #0B1218',
-                                backgroundColor: '#0B1218',
-                                color: '#A3E635',
+                                border: '1px solid #071B48',
+                                backgroundColor: '#071B48',
+                                color: '#5AA2FF',
                                 fontSize: '0.8rem',
                                 fontWeight: 700,
                                 cursor: 'pointer',
@@ -820,7 +820,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
           {/* Card WhatsApp Direto com Seleção de Assunto */}
           <div
             style={{
-              backgroundColor: '#0B1218',
+              backgroundColor: '#071B48',
               color: '#FFFFFF',
               borderRadius: 18,
               padding: isMobile ? '18px 16px' : '24px 26px',
@@ -833,9 +833,9 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
           >
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-                <MessageCircle size={18} color="#8CE826" />
-                <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#8CE826', letterSpacing: '0.03em' }}>
-                  ATENDIMENTO DIRETO KAVRO
+                <MessageCircle size={18} color="#3D8BFF" />
+                <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#3D8BFF', letterSpacing: '0.03em' }}>
+                  ATENDIMENTO DIRETO URBRE
                 </span>
               </div>
               <h3 style={{ fontSize: isMobile ? '1.1rem' : '1.25rem', fontWeight: 800, margin: '0 0 6px' }}>
@@ -857,9 +857,9 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                         height: 34,
                         padding: '0 12px',
                         borderRadius: 999,
-                        border: selected ? '1px solid #84CC16' : '1px solid rgba(255,255,255,0.18)',
+                        border: selected ? '1px solid #2F7DFF' : '1px solid rgba(255,255,255,0.18)',
                         backgroundColor: selected ? 'rgba(132, 204, 22, 0.18)' : 'rgba(255,255,255,0.05)',
-                        color: selected ? '#BEF264' : '#E2E8F0',
+                        color: selected ? '#9CC8FF' : '#E2E8F0',
                         fontSize: '0.78rem',
                         fontWeight: 700,
                         cursor: 'pointer',
@@ -882,7 +882,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                     height: 44,
                     padding: '0 18px',
                     borderRadius: 11,
-                    backgroundColor: '#84CC16',
+                    backgroundColor: '#2F7DFF',
                     color: '#091015',
                     fontWeight: 800,
                     fontSize: '0.88rem',
@@ -904,7 +904,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                     padding: '0 18px',
                     borderRadius: 11,
                     border: 'none',
-                    backgroundColor: '#84CC16',
+                    backgroundColor: '#2F7DFF',
                     color: '#091015',
                     fontWeight: 800,
                     fontSize: '0.88rem',
@@ -954,7 +954,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
             }}
           >
             <div>
-              <h3 style={{ fontSize: '1.02rem', fontWeight: 800, color: '#0B1218', margin: '0 0 12px' }}>
+              <h3 style={{ fontSize: '1.02rem', fontWeight: 800, color: '#071B48', margin: '0 0 12px' }}>
                 Canais &amp; Prazos Operacionais
               </h3>
 
@@ -962,7 +962,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
                   <Clock size={16} color="#16A34A" style={{ marginTop: 2, flexShrink: 0 }} />
                   <div style={{ fontSize: '0.82rem', color: '#475569', lineHeight: 1.45 }}>
-                    <strong style={{ color: '#0B1218', display: 'block' }}>Atendimento prioritário</strong>
+                    <strong style={{ color: '#071B48', display: 'block' }}>Atendimento prioritário</strong>
                     Suporte em tempo real para corridas ativas e acionamentos de emergência SOS 24h.
                   </div>
                 </div>
@@ -970,7 +970,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
                   <CreditCard size={16} color="#16A34A" style={{ marginTop: 2, flexShrink: 0 }} />
                   <div style={{ fontSize: '0.82rem', color: '#475569', lineHeight: 1.45 }}>
-                    <strong style={{ color: '#0B1218', display: 'block' }}>Revisão cadastral &amp; Pix</strong>
+                    <strong style={{ color: '#071B48', display: 'block' }}>Revisão cadastral &amp; Pix</strong>
                     Solicitações de troca de dados e aprovação documental são analisadas pela Central Master.
                   </div>
                 </div>
@@ -978,7 +978,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: 10 }}>
                   <Mail size={16} color="#16A34A" style={{ marginTop: 2, flexShrink: 0 }} />
                   <div style={{ fontSize: '0.82rem', color: '#475569', lineHeight: 1.45 }}>
-                    <strong style={{ color: '#0B1218', display: 'block' }}>E-mail &amp; Base Operacional</strong>
+                    <strong style={{ color: '#071B48', display: 'block' }}>E-mail &amp; Base Operacional</strong>
                     {companyEmail} • Operação {operationCity}
                   </div>
                 </div>
@@ -994,7 +994,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
                 borderRadius: 10,
                 border: '1px solid #CBD5E1',
                 backgroundColor: '#F8FAFC',
-                color: '#0B1218',
+                color: '#071B48',
                 fontWeight: 700,
                 fontSize: '0.82rem',
                 cursor: 'pointer',
@@ -1026,7 +1026,7 @@ export const HelpCenterScreen: React.FC<HelpCenterScreenProps> = ({ config }) =>
           }}
         >
           <span>
-            © {new Date().getFullYear()} {config.companyName || 'Kavro Drive Mobilidade'} — Central de Ajuda Oficial
+            © {new Date().getFullYear()} {config.companyName || 'Urbre Mobilidade'} — Central de Ajuda Oficial
           </span>
           <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
             <button

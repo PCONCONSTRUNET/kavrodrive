@@ -440,7 +440,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
 
           <img
             src="/logo-horizontal.png"
-            alt="KAVRO"
+            alt="URBRE"
             style={{ height: 20, objectFit: 'contain', opacity: 0.9, flexShrink: 0 }}
           />
         </div>
@@ -492,7 +492,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
               {isSearching && (
                 <Loader2
                   size={16}
-                  color="#65A30D"
+                  color="#0856CC"
                   className="animate-spin"
                   style={{
                     position: 'absolute',
@@ -556,7 +556,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
                   flexShrink: 0,
                 }}
               >
-                <MapPin size={15} color="#65A30D" />
+                <MapPin size={15} color="#0856CC" />
                 <span>Mapa</span>
               </button>
             )}
@@ -617,7 +617,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
                       fontWeight: 600,
                     }}
                   >
-                    <Loader2 size={16} color="#65A30D" className="animate-spin" />
+                    <Loader2 size={16} color="#0856CC" className="animate-spin" />
                     <span>Buscando endereços próximos...</span>
                   </div>
                 )}
@@ -1125,13 +1125,13 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
                   </>
                 ) : (
                   <>
-                    <MapIcon size={14} color="#76D800" />
+                    <MapIcon size={14} color="#0A6CFF" />
                     <span>Mapa</span>
                   </>
                 )}
               </button>
 
-              {/* Pin central limpo estilo Kavro / Uber */}
+              {/* Pin central limpo estilo Urbre / Uber */}
               <div
                 style={{
                   position: 'absolute',
@@ -1163,7 +1163,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
                   }}
                 >
                   <div style={{ transform: 'rotate(45deg)' }}>
-                    <MapPin size={19} color="#76D800" strokeWidth={2.4} />
+                    <MapPin size={19} color="#0A6CFF" strokeWidth={2.4} />
                   </div>
                 </div>
                 <div
@@ -1203,7 +1203,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
                 }}
               >
                 {isGettingGps ? (
-                  <Loader2 size={19} color="#65A30D" className="animate-spin" />
+                  <Loader2 size={19} color="#0856CC" className="animate-spin" />
                 ) : (
                   <LocateFixed size={19} color="#0F172A" />
                 )}
@@ -1260,7 +1260,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
                         marginTop: 4,
                       }}
                     >
-                      <Loader2 size={15} color="#65A30D" className="animate-spin" />
+                      <Loader2 size={15} color="#0856CC" className="animate-spin" />
                       <span style={{ fontSize: '0.92rem', fontWeight: 600, color: '#64748B' }}>
                         Identificando endereço exato...
                       </span>
@@ -1315,7 +1315,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
                     color: '#475569',
                   }}
                 >
-                  <Plus size={14} color="#65A30D" />
+                  <Plus size={14} color="#0856CC" />
                   <span>Complemento ou referência (opcional)</span>
                   <ChevronDown
                     size={14}
@@ -1407,7 +1407,7 @@ export const AddressPickerModal: React.FC<AddressPickerModalProps> = ({
                   </>
                 ) : (
                   <>
-                    <Check size={18} color="#76D800" strokeWidth={2.6} />
+                    <Check size={18} color="#0A6CFF" strokeWidth={2.6} />
                     <span>Confirmar local</span>
                   </>
                 )}

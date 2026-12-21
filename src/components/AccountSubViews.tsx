@@ -318,7 +318,7 @@ function getAddressVisual(label: string) {
   if (lower.includes('acad')) {
     return { bg: '#FEF3C7', fg: '#B45309', icon: <Star size={16} /> };
   }
-  return { bg: 'rgba(118, 216, 0, 0.16)', fg: '#3F6212', icon: <MapPin size={16} /> };
+  return { bg: 'rgba(10, 108, 255, 0.16)', fg: '#3F6212', icon: <MapPin size={16} /> };
 }
 
 export function formatCo2Saved(grams: number): string {
@@ -469,7 +469,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
       subtitle: 'Leitura ampliada e botões mais confortáveis'
     },
     vip: {
-      title: 'Kavro VIP & Benefícios',
+      title: 'Urbre VIP & Benefícios',
       subtitle: 'Seu histórico, pontualidade e meios de pagamento'
     },
     sustainability: {
@@ -485,7 +485,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
       subtitle: 'Atendimento rápido e dúvidas frequentes'
     },
     partner_driver: {
-      title: 'Ganhe dinheiro com a Kavro',
+      title: 'Ganhe dinheiro com a Urbre',
       subtitle: 'Dirija passageiros ou faça entregas locais'
     },
     legal: {
@@ -937,7 +937,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
                     gap: 6
                   }}
                 >
-                  <MapPin size={15} color="#76D800" />
+                  <MapPin size={15} color="#0A6CFF" />
                   <span>Buscar no Mapa</span>
                 </button>
                 <button
@@ -1441,7 +1441,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
                   {safetyScore} de {safetyItems.length} itens configurados
                 </div>
                 <div style={{ fontSize: '0.78rem', color: '#64748B', marginTop: 3, lineHeight: 1.4 }}>
-                  Ative todos os recursos abaixo para viajar com máxima proteção na Kavro Drive.
+                  Ative todos os recursos abaixo para viajar com máxima proteção na Urbre.
                 </div>
               </div>
               <SafetyCheckupRing completed={safetyScore} total={safetyItems.length} />
@@ -1505,7 +1505,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
                   <Smartphone size={19} color="#0F172A" />
                   <div>
                     <div style={{ fontSize: '0.88rem', fontWeight: 800, color: '#0F172A' }}>
-                      Instalar Aplicativo Kavro Drive
+                      Instalar Aplicativo Urbre
                     </div>
                     <div style={{ fontSize: '0.72rem', color: '#64748B' }}>
                       Adicione o atalho direto na tela inicial do celular
@@ -1657,7 +1657,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
           </div>
         )}
 
-        {/* 8. KAVRO VIP & BENEFÍCIOS */}
+        {/* 8. URBRE VIP & BENEFÍCIOS */}
         {subView === 'vip' && (
           <>
             <div style={cardSurface}>
@@ -1693,9 +1693,9 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
             >
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
                 <span style={{ fontSize: '0.78rem', fontWeight: 700, color: '#94A3B8' }}>Saldo na Carteira</span>
-                <Wallet size={18} color="#76D800" />
+                <Wallet size={18} color="#0A6CFF" />
               </div>
-              <div style={{ fontSize: '1.65rem', fontWeight: 900, color: '#BEF264' }}>
+              <div style={{ fontSize: '1.65rem', fontWeight: 900, color: '#9CC8FF' }}>
                 {formatCurrency(walletBalance)}
               </div>
               <div style={{ fontSize: '0.75rem', color: '#CBD5E1', marginTop: 4 }}>
@@ -1706,8 +1706,8 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
                 onClick={() => onOpenWallet('deposit')}
                 style={{
                   marginTop: 12,
-                  backgroundColor: '#76D800',
-                  color: '#0F172A',
+                  backgroundColor: '#0A6CFF',
+                  color: '#FFFFFF',
                   border: 'none',
                   borderRadius: 999,
                   padding: '9px 16px',
@@ -1969,7 +1969,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
                     Suporte Direto no WhatsApp
                   </div>
                   <div style={{ fontSize: '0.72rem', color: '#15803D' }}>
-                    Atendimento rápido com a equipe {config.companyName || 'Kavro Drive'}
+                    Atendimento rápido com a equipe {config.companyName || 'Urbre'}
                   </div>
                 </div>
               </div>
@@ -1984,7 +1984,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
                     height: 38,
                     borderRadius: 10,
                     backgroundColor: '#111111',
-                    color: '#76D800',
+                    color: '#0A6CFF',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center'
@@ -2046,7 +2046,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
                   height: 44,
                   borderRadius: 14,
                   backgroundColor: '#111111',
-                  color: '#76D800',
+                  color: '#0A6CFF',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center'
@@ -2168,7 +2168,7 @@ export const AccountSubViews: React.FC<AccountSubViewsProps> = ({
                 </div>
                 <div>
                   <div style={{ fontSize: '0.88rem', fontWeight: 800, color: '#0F172A' }}>
-                    Frota Verificada Kavro
+                    Frota Verificada Urbre
                   </div>
                   <div style={{ fontSize: '0.72rem', color: '#64748B' }}>
                     Consulte os motoristas parceiros e veículos aprovados

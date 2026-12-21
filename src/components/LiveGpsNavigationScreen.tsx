@@ -267,7 +267,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
   ]);
 
   const cleanPhone = (ride.clientPhone || '').replace(/\D/g, '');
-  const whatsappUrl = `https://wa.me/55${cleanPhone}?text=Ol%C3%A1%20${encodeURIComponent(ride.clientName)},%20sou%20seu%20motorista%20da%20Kavro%20Drive%20e%20estou%20no%20GPS%20a%20caminho%20da%20sua%20corrida%20${encodeURIComponent(String(ride.rideCode || ride.id).replace(/^#?\s*UP\b/i, '#KV'))}.`;
+  const whatsappUrl = `https://wa.me/55${cleanPhone}?text=Ol%C3%A1%20${encodeURIComponent(ride.clientName)},%20sou%20seu%20motorista%20da%20Urbre%20e%20estou%20no%20GPS%20a%20caminho%20da%20sua%20corrida%20${encodeURIComponent(String(ride.rideCode || ride.id).replace(/^#?\s*UP\b/i, '#KV'))}.`;
 
   // Atualiza cálculo em tempo real (metros exatos) até o cliente, destino e ETA em segundos
   useEffect(() => {
@@ -518,11 +518,11 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
     const trackingUrl = `${window.location.origin}${sharePath}`;
     const vehicleText = liveRide.driverVehicle ? ` (${liveRide.driverVehicle}${liveRide.driverPlate ? ` • Placa ${liveRide.driverPlate}` : ''})` : '';
     const driverText = hasAssignedDriver ? ` com o motorista ${driverDisplayName}${vehicleText}` : '';
-    const text = `🚗 *Kavro Drive - Acompanhamento de Viagem*\n\nEstou em viagem${driverText} rumo a *${destAddr}*.\n\nAcompanhe minha localização e rota em tempo real por este link seguro:\n${trackingUrl}`;
+    const text = `🚗 *Urbre - Acompanhamento de Viagem*\n\nEstou em viagem${driverText} rumo a *${destAddr}*.\n\nAcompanhe minha localização e rota em tempo real por este link seguro:\n${trackingUrl}`;
 
     if (navigator.share) {
       navigator.share({
-        title: `Viagem ${liveRide.id} - Kavro Drive`,
+        title: `Viagem ${liveRide.id} - Urbre`,
         text: text,
         url: trackingUrl
       }).catch(() => {
@@ -534,12 +534,12 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
   };
 
   const renderManeuverIcon = (modifier?: string, type?: string) => {
-    if (modifier?.includes('right')) return <CornerUpRight size={18} color="#121A21" strokeWidth={2.6} />;
-    if (modifier?.includes('left')) return <CornerUpLeft size={18} color="#121A21" strokeWidth={2.6} />;
+    if (modifier?.includes('right')) return <CornerUpRight size={18} color="#0A2358" strokeWidth={2.6} />;
+    if (modifier?.includes('left')) return <CornerUpLeft size={18} color="#0A2358" strokeWidth={2.6} />;
     if (type?.includes('roundabout') || type?.includes('rotary') || modifier?.includes('rotary')) {
-      return <RotateCw size={18} color="#121A21" strokeWidth={2.6} />;
+      return <RotateCw size={18} color="#0A2358" strokeWidth={2.6} />;
     }
-    return <ArrowUp size={18} color="#121A21" strokeWidth={2.6} />;
+    return <ArrowUp size={18} color="#0A2358" strokeWidth={2.6} />;
   };
 
   // Helpers para atualizar posição apenas quando houver mudança real (evita re-renders desnecessários)
@@ -895,7 +895,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
       right: 0,
       bottom: 0,
       zIndex: 10000,
-      backgroundColor: '#121A21',
+      backgroundColor: '#0A2358',
       display: 'flex',
       flexDirection: 'column',
       overflow: 'hidden',
@@ -909,8 +909,8 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
           left: 16,
           right: 16,
           zIndex: 10005,
-          backgroundColor: 'rgba(18, 26, 33, 0.96)',
-          border: '2px solid #76D800',
+          backgroundColor: 'rgba(10, 35, 88, 0.96)',
+          border: '2px solid #0A6CFF',
           borderRadius: 18,
           padding: '16px 20px',
           color: '#FFFFFF',
@@ -919,7 +919,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
           backdropFilter: 'blur(10px)'
         }}>
           <div style={{ fontSize: '1.4rem', marginBottom: 4 }}>🎉</div>
-          <div style={{ fontSize: '1.02rem', fontWeight: 800, color: '#76D800', marginBottom: 4 }}>
+          <div style={{ fontSize: '1.02rem', fontWeight: 800, color: '#0A6CFF', marginBottom: 4 }}>
             {rideStatus === 'finalizada' ? 'Viagem Finalizada com Sucesso!' : 'Corrida Cancelada'}
           </div>
           <div style={{ fontSize: '0.84rem', color: '#E2E8F0', lineHeight: 1.35 }}>
@@ -1146,9 +1146,9 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                 height: 32,
                 padding: '0 9px',
                 borderRadius: 9,
-                backgroundColor: voiceEnabled ? 'rgba(118, 216, 0, 0.22)' : 'rgba(255, 255, 255, 0.08)',
-                border: voiceEnabled ? '1.5px solid #76D800' : '1px solid #475569',
-                color: voiceEnabled ? '#76D800' : '#94A3B8',
+                backgroundColor: voiceEnabled ? 'rgba(10, 108, 255, 0.22)' : 'rgba(255, 255, 255, 0.08)',
+                border: voiceEnabled ? '1.5px solid #0A6CFF' : '1px solid #475569',
+                color: voiceEnabled ? '#0A6CFF' : '#94A3B8',
                 display: 'flex',
                 alignItems: 'center',
                 gap: 5,
@@ -1179,9 +1179,9 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
               width: 36,
               height: 36,
               borderRadius: 11,
-              backgroundColor: cameraMode === 'heading_3d' || cameraMode === 'north_follow' ? '#76D800' : 'rgba(18, 26, 33, 0.92)',
-              color: cameraMode === 'heading_3d' || cameraMode === 'north_follow' ? '#121A21' : '#FFFFFF',
-              border: '1px solid #2C3E50',
+              backgroundColor: cameraMode === 'heading_3d' || cameraMode === 'north_follow' ? '#0A6CFF' : 'rgba(10, 35, 88, 0.92)',
+              color: cameraMode === 'heading_3d' || cameraMode === 'north_follow' ? '#0A2358' : '#FFFFFF',
+              border: '1px solid #264A8F',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -1207,9 +1207,9 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
               width: 36,
               height: 36,
               borderRadius: 11,
-              backgroundColor: cameraMode === 'overview' ? '#76D800' : 'rgba(18, 26, 33, 0.92)',
-              color: cameraMode === 'overview' ? '#121A21' : '#FFFFFF',
-              border: '1px solid #2C3E50',
+              backgroundColor: cameraMode === 'overview' ? '#0A6CFF' : 'rgba(10, 35, 88, 0.92)',
+              color: cameraMode === 'overview' ? '#0A2358' : '#FFFFFF',
+              border: '1px solid #264A8F',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -1228,9 +1228,9 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
               width: 36,
               height: 36,
               borderRadius: 11,
-              backgroundColor: mapLayer === 'hybrid' ? '#76D800' : 'rgba(18, 26, 33, 0.92)',
-              color: mapLayer === 'hybrid' ? '#121A21' : '#FFFFFF',
-              border: '1px solid #2C3E50',
+              backgroundColor: mapLayer === 'hybrid' ? '#0A6CFF' : 'rgba(10, 35, 88, 0.92)',
+              color: mapLayer === 'hybrid' ? '#0A2358' : '#FFFFFF',
+              border: '1px solid #264A8F',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -1320,7 +1320,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
               zIndex: 10001,
               backgroundColor: isRerouting ? '#1D4ED8' : 'rgba(17, 17, 17, 0.92)',
               color: '#FFFFFF',
-              border: '1px solid rgba(118, 216, 0, 0.7)',
+              border: '1px solid rgba(10, 108, 255, 0.7)',
               borderRadius: 999,
               padding: '6px 12px',
               fontSize: '0.7rem',
@@ -1332,7 +1332,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
               cursor: 'pointer'
             }}
           >
-            <Compass size={14} color="#76D800" />
+            <Compass size={14} color="#0A6CFF" />
             <span>
               {isRerouting
                 ? 'Recalculando rota...'
@@ -1379,7 +1379,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
               alignItems: 'center',
               gap: 5
             }}>
-              <span style={{ color: gpsFixed ? '#76D800' : '#F59E0B' }}>●</span>
+              <span style={{ color: gpsFixed ? '#0A6CFF' : '#F59E0B' }}>●</span>
               <span>
                 {gpsFixed
                   ? (gpsAccuracy ? `GPS ±${gpsAccuracy}m` : 'GPS Ao Vivo')
@@ -1518,8 +1518,8 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                   width: 32,
                   height: 32,
                   borderRadius: '50%',
-                  backgroundColor: '#121A21',
-                  color: '#76D800',
+                  backgroundColor: '#0A2358',
+                  color: '#0A6CFF',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -1620,7 +1620,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                         width: 30,
                         height: 30,
                         borderRadius: 8,
-                        backgroundColor: '#121A21',
+                        backgroundColor: '#0A2358',
                         color: '#FFFFFF',
                         display: 'flex',
                         alignItems: 'center',
@@ -1645,12 +1645,12 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => {
-                      setExternalMapHint('Volte para o app Kavro ao navegar para manter seu GPS ao vivo.');
+                      setExternalMapHint('Volte para o app Urbre ao navegar para manter seu GPS ao vivo.');
                       setTimeout(() => setExternalMapHint(null), 6500);
                     }}
                     style={{
                       borderRadius: 8,
-                      backgroundColor: '#121A21',
+                      backgroundColor: '#0A2358',
                       color: '#FFFFFF',
                       fontSize: '0.72rem',
                       fontWeight: 700,
@@ -1661,7 +1661,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                       textDecoration: 'none'
                     }}
                   >
-                    <ExternalLink size={12} color="#76D800" />
+                    <ExternalLink size={12} color="#0A6CFF" />
                     <span>Maps</span>
                   </a>
                   <button
@@ -1784,7 +1784,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                   height: 38,
                   borderRadius: '50%',
                   objectFit: 'cover',
-                  border: '2px solid #76D800',
+                  border: '2px solid #0A6CFF',
                   flexShrink: 0
                 }}
               />
@@ -1793,8 +1793,8 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                 width: 38,
                 height: 38,
                 borderRadius: '50%',
-                backgroundColor: '#121A21',
-                color: '#76D800',
+                backgroundColor: '#0A2358',
+                color: '#0A6CFF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -1887,7 +1887,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                     width: 32,
                     height: 32,
                     borderRadius: 9,
-                    backgroundColor: '#121A21',
+                    backgroundColor: '#0A2358',
                     color: '#FFFFFF',
                     display: 'flex',
                     alignItems: 'center',
@@ -1942,7 +1942,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
           marginBottom: 8
         }}>
           <div style={{
-            backgroundColor: '#121A21',
+            backgroundColor: '#0A2358',
             borderRadius: 9,
             padding: '5px 6px',
             color: '#FFFFFF',
@@ -1954,7 +1954,7 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
             <div style={{
               fontSize: '0.86rem',
               fontWeight: 900,
-              color: '#76D800',
+              color: '#0A6CFF',
               fontVariantNumeric: 'tabular-nums',
               lineHeight: 1.2,
               marginTop: 2
@@ -2083,11 +2083,11 @@ export const LiveGpsNavigationScreen: React.FC<LiveGpsNavigationScreenProps> = (
                 style={{
                   height: 36,
                   borderRadius: 10,
-                  backgroundColor: '#121A21',
+                  backgroundColor: '#0A2358',
                   color: '#FFFFFF',
                   fontSize: '0.78rem',
                   fontWeight: 700,
-                  border: '1px solid #2C3E50',
+                  border: '1px solid #264A8F',
                   cursor: 'pointer'
                 }}
               >

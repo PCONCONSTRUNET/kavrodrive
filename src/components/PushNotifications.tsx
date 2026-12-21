@@ -20,7 +20,7 @@ const COPY: Record<PushRole, { title: string; text: string; bullets: string[] }>
   },
   motorista: {
     title: 'Alertas em tempo real de corridas',
-    text: 'Receba notificações instantâneas de novos passageiros e avisos da Kavro Drive.',
+    text: 'Receba notificações instantâneas de novos passageiros e avisos da Urbre.',
     bullets: ['Novas corridas na região', 'Atualizações de embarque', 'Avisos da plataforma']
   }
 };
@@ -78,13 +78,13 @@ export const PushPermissionPrompt: React.FC<CommonProps & { delayMs?: number }> 
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 10 }}>
           <div style={{ position: 'relative', flexShrink: 0 }}>
-            <img src="/pwa-icon-192.png" alt="Kavro Drive" style={{ width: 52, height: 52, borderRadius: 14, background: '#121A21', objectFit: 'cover' }} />
-            <span style={{ position: 'absolute', bottom: -4, right: -4, background: '#76D800', color: '#121A21', borderRadius: '50%', width: 22, height: 22, display: 'flex', alignItems: 'center', justifyContent: 'center', border: '2px solid #FFF' }}>
+            <img src="/pwa-icon-192.png" alt="Urbre" style={{ width: 52, height: 52, borderRadius: 14, background: '#0A2358', objectFit: 'cover' }} />
+            <span style={{ position: 'absolute', bottom: -4, right: -4, background: '#0A6CFF', color: '#FFFFFF', borderRadius: '50%', width: 22, height: 22, display: 'flex', alignItems: 'center', justifyContent: 'center', border: '2px solid #FFF' }}>
               <BellRing size={12} />
             </span>
           </div>
           <div style={{ paddingRight: 24 }}>
-            <div style={{ fontWeight: 800, fontSize: '0.98rem', color: '#121A21', lineHeight: 1.2 }}>{c.title}</div>
+            <div style={{ fontWeight: 800, fontSize: '0.98rem', color: '#0A2358', lineHeight: 1.2 }}>{c.title}</div>
             <div style={{ fontSize: '0.76rem', color: '#64748B', marginTop: 3 }}>{c.text}</div>
           </div>
         </div>
@@ -110,7 +110,7 @@ export const PushPermissionPrompt: React.FC<CommonProps & { delayMs?: number }> 
           </button>
           {!iosInstall && (
             <button type="button" onClick={handleEnable} disabled={busy}
-              style={{ flex: 1.6, padding: '10px', borderRadius: 12, border: 'none', background: '#76D800', color: '#121A21', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, opacity: busy ? 0.7 : 1 }}>
+              style={{ flex: 1.6, padding: '10px', borderRadius: 12, border: 'none', background: '#0A6CFF', color: '#FFFFFF', fontWeight: 800, fontSize: '0.85rem', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, opacity: busy ? 0.7 : 1 }}>
               <Bell size={15} /> {busy ? 'Ativando...' : 'Ativar notificações'}
             </button>
           )}
@@ -208,7 +208,7 @@ export const PushToggleButton: React.FC<CommonProps & { dark?: boolean }> = ({ r
         borderRadius: 14,
         border: `1.5px solid ${on ? '#86EFAC' : dark ? 'rgba(255,255,255,0.14)' : '#CBD5E1'}`,
         background: on
-          ? (dark ? 'rgba(118,216,0,0.12)' : '#F0FDF4')
+          ? (dark ? 'rgba(10, 108, 255,0.12)' : '#F0FDF4')
           : dark
           ? 'rgba(255,255,255,0.05)'
           : '#F8FAFC',
@@ -226,14 +226,14 @@ export const PushToggleButton: React.FC<CommonProps & { dark?: boolean }> = ({ r
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              background: on ? '#76D800' : dark ? '#1E293B' : '#121A21',
-              color: on ? '#121A21' : '#76D800'
+              background: on ? '#0A6CFF' : dark ? '#1E293B' : '#0A2358',
+              color: on ? '#0A2358' : '#0A6CFF'
             }}
           >
             {on ? <BellRing size={19} /> : state === 'denied' ? <BellOff size={19} /> : <Bell size={19} />}
           </div>
           <div style={{ minWidth: 0 }}>
-            <div style={{ fontWeight: 800, fontSize: '0.86rem', color: dark ? '#F8FAFC' : '#121A21', lineHeight: 1.2 }}>
+            <div style={{ fontWeight: 800, fontSize: '0.86rem', color: dark ? '#F8FAFC' : '#0A2358', lineHeight: 1.2 }}>
               {title}
             </div>
             <div style={{ fontSize: '0.72rem', color: dark ? '#94A3B8' : '#64748B', marginTop: 2, lineHeight: 1.3 }}>
@@ -249,8 +249,8 @@ export const PushToggleButton: React.FC<CommonProps & { dark?: boolean }> = ({ r
             onClick={handleAction}
             disabled={state === 'loading'}
             style={{
-              backgroundColor: on ? (dark ? 'rgba(255,255,255,0.1)' : '#FFFFFF') : '#76D800',
-              color: on ? (dark ? '#E2E8F0' : '#334155') : '#121A21',
+              backgroundColor: on ? (dark ? 'rgba(255,255,255,0.1)' : '#FFFFFF') : '#0A6CFF',
+              color: on ? (dark ? '#E2E8F0' : '#334155') : '#0A2358',
               border: on ? '1.5px solid #CBD5E1' : 'none',
               padding: '9px 14px',
               borderRadius: 10,
@@ -262,7 +262,7 @@ export const PushToggleButton: React.FC<CommonProps & { dark?: boolean }> = ({ r
               justifyContent: 'center',
               gap: 6,
               flexShrink: 0,
-              boxShadow: on ? 'none' : '0 3px 10px rgba(118, 216, 0, 0.3)'
+              boxShadow: on ? 'none' : '0 3px 10px rgba(10, 108, 255, 0.3)'
             }}
           >
             {on ? (

@@ -155,7 +155,7 @@ export function getEstimatedPassengerCancelFee(
 }
 
 export const DEFAULT_CONFIG: SystemConfig = {
-  companyName: 'Kavro Drive',
+  companyName: 'Urbre',
   companyPhone: '(48) 99691-5303',
   companyWhatsapp: '5548996915303',
   companyEmail: 'contato@kavrodrive.com.br',
@@ -212,7 +212,7 @@ export const DEFAULT_CONFIG: SystemConfig = {
   serviceCategories: DEFAULT_RIDE_CATEGORIES,
   pixKey: 'contato@kavrodrive.com.br',
   pixType: 'email',
-  pixBeneficiary: 'Kavro Drive Plataforma',
+  pixBeneficiary: 'Urbre Plataforma',
   whatsappAutomations: {
     notifyNewBooking: true,
     notifyConfirmation: true,

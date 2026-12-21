@@ -675,7 +675,7 @@ export const TrustedContactsModal: React.FC<TrustedContactsModalProps> = ({
                     ? activeRide.trackingUrl.replace(/^\/track\//, '/viagem/')
                     : `/viagem/${encodeURIComponent(activeRide.id)}`;
                   const shareUrl = `${window.location.origin}${sharePath}`;
-                  const msg = `Acompanhe minha viagem Kavro Drive (${activeRide.origin.address} -> ${activeRide.destination.address}): ${shareUrl}`;
+                  const msg = `Acompanhe minha viagem Urbre (${activeRide.origin.address} -> ${activeRide.destination.address}): ${shareUrl}`;
                   window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
                 }}
                 style={{

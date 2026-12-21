@@ -134,7 +134,7 @@ function crc16Ccitt(str) {
 
 function generateDynamicPixPayload({ key, beneficiaryName, city, amount, txid }) {
   const cleanKey = String(key || 'contato@kavrodrive.com.br').trim();
-  const cleanName = String(beneficiaryName || 'KAVRO DRIVE')
+  const cleanName = String(beneficiaryName || 'URBRE')
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .slice(0, 25)
@@ -145,7 +145,7 @@ function generateDynamicPixPayload({ key, beneficiaryName, city, amount, txid })
     .slice(0, 15)
     .trim();
   const formattedAmount = amount && Number(amount) > 0 ? Number(amount).toFixed(2) : '';
-  const cleanTxid = String(txid || 'KAVRO').replace(/[^a-zA-Z0-9]/g, '').slice(0, 25) || 'KAVRO';
+  const cleanTxid = String(txid || 'URBRE').replace(/[^a-zA-Z0-9]/g, '').slice(0, 25) || 'URBRE';
 
   const merchantAccount =
     formatEmvField('00', 'br.gov.bcb.pix') +
@@ -759,7 +759,7 @@ function normalizeCategoriesServer(cfg) {
 
   const hasKavro = rawList.some(c =>
     c.id === 'kavro_go' || c.id === 'kavro_plus' || c.id === 'kavro_exec' || c.id === 'kavro_entregas' ||
-    String(c.name || '').toUpperCase().includes('KAVRO GO') ||
+    ['URBRE GO', 'KAVRO GO'].some(n => String(c.name || '').toUpperCase().includes(n)) ||
     String(c.name || '').toUpperCase() === 'PADRÃO'
   );
 
@@ -780,8 +780,8 @@ function normalizeCategoriesServer(cfg) {
     const def = DEFAULT_RIDE_CATEGORIES_SERVER.find(d => d.id === mappedId) || DEFAULT_RIDE_CATEGORIES_SERVER[0];
     const rawName = String(item.name || '').trim();
     const isLegacyDefaultName =
-      (mappedId === 'kavro_go' && (!rawName || rawName.toUpperCase() === 'KAVRO GO')) ||
-      (mappedId === 'kavro_entregas' && (!rawName || rawName.toUpperCase() === 'KAVRO ENTREGAS'));
+      (mappedId === 'kavro_go' && (!rawName || ['URBRE GO', 'KAVRO GO'].includes(rawName.toUpperCase()))) ||
+      (mappedId === 'kavro_entregas' && (!rawName || rawName.toUpperCase() === 'URBRE ENTREGAS'));
 
     mappedList.push({
       ...def,
@@ -2274,7 +2274,7 @@ async function dispatchAutomatedPixPayout(wd) {
         amountBrl: amount,
         pixKey: wd.pixKey,
         cpfFavorecido: drv?.document || '',
-        description: `Repasse Motorista Kavro Drive (${wd.driverName || wd.driverId}) - ${wd.id}`
+        description: `Repasse Motorista Urbre (${wd.driverName || wd.driverId}) - ${wd.id}`
       });
       if (!efiRes.ok) {
         return {
@@ -2318,7 +2318,7 @@ async function dispatchAutomatedPixPayout(wd) {
           amount,
           pixKey: wd.pixKey,
           pixType: wd.pixType || 'cpf',
-          description: `Repasse Kavro Drive ${wd.id}`
+          description: `Repasse Urbre ${wd.id}`
         })
       });
       const data = await resp.json().catch(() => ({}));
@@ -2355,7 +2355,7 @@ async function dispatchAutomatedPixPayout(wd) {
           operationType: 'PIX',
           pixAddressKey: String(wd.pixKey || '').trim(),
           pixAddressKeyType: mapAsaasPixType(wd.pixType),
-          description: `Repasse Motorista Kavro Drive (${wd.driverName || wd.driverId}) - ${wd.id}`
+          description: `Repasse Motorista Urbre (${wd.driverName || wd.driverId}) - ${wd.id}`
         })
       });
       const data = await resp.json().catch(() => ({}));
@@ -2618,7 +2618,7 @@ async function tokenizeAndSaveCard({
   let mpCardId = '';
   if (mpCardEnabled && realMpToken) {
     let resolvedEmail = String(clientEmail || '').trim().toLowerCase();
-    let resolvedName = String(clientName || holderName || 'Passageiro Kavro').trim();
+    let resolvedName = String(clientName || holderName || 'Passageiro Urbre').trim();
     if ((!resolvedEmail || !resolvedName) && clientId) {
       try {
         const cliR = await db.query('SELECT email, name FROM public.clients WHERE id = $1 LIMIT 1', [clientId]);
@@ -2632,7 +2632,7 @@ async function tokenizeAndSaveCard({
     }
     const nameParts = resolvedName.split(/\s+/).filter(Boolean);
     const firstName = nameParts[0] || 'Passageiro';
-    const lastName = nameParts.slice(1).join(' ') || 'Kavro';
+    const lastName = nameParts.slice(1).join(' ') || 'Urbre';
 
     const custRes = await mercadoPagoGateway.ensureCustomer({
       accessToken: mpCreds.accessToken,
@@ -2729,7 +2729,7 @@ async function createPixChargeForRide(ride) {
 
   let pixCopyPaste = generateDynamicPixPayload({
     key: cfg.pixKey || 'contato@kavrodrive.com.br',
-    beneficiaryName: cfg.pixBeneficiary || cfg.companyName || 'KAVRO DRIVE',
+    beneficiaryName: cfg.pixBeneficiary || cfg.companyName || 'URBRE',
     city: cfg.driverCarCity || 'BRASIL',
     amount: split.grossAmount,
     txid
@@ -2751,9 +2751,9 @@ async function createPixChargeForRide(ride) {
       amountBrl: split.grossAmount,
       txidPrefix: 'KVRIDE',
       entityId: ride.id,
-      payerName: ride.clientName || 'Passageiro Kavro',
+      payerName: ride.clientName || 'Passageiro Urbre',
       payerCpf,
-      description: `Corrida Kavro Drive ${ride.rideCode || ride.id}`,
+      description: `Corrida Urbre ${ride.rideCode || ride.id}`,
       split:
         drv && drv.efiAccountId
           ? {
@@ -2785,7 +2785,7 @@ async function createPixChargeForRide(ride) {
       amountBrl: split.grossAmount,
       externalReference: ride.id,
       idempotencyKey: `mp_pix_${ride.id}_${split.grossAmount}`,
-      description: `Corrida Kavro Drive ${ride.rideCode || ride.id}`,
+      description: `Corrida Urbre ${ride.rideCode || ride.id}`,
       payerName: ride.clientName || 'Passageiro',
       payerEmail: ride.clientEmail || 'passageiro@kavrodrive.com.br',
       payerCpf,
@@ -2920,7 +2920,7 @@ async function executeMercadoPagoCardCharge({
         transaction_amount: round2(amount),
         token: paymentToken,
         description,
-        statement_descriptor: mpCreds.statementDescriptor || 'KAVRO DRIVE',
+        statement_descriptor: mpCreds.statementDescriptor || 'URBRE',
         installments: 1,
         capture: Boolean(capture),
         payment_method_id: mapMpPaymentMethodId(savedCard?.brand || cardBrand, savedCard?.cardType || cardType),
@@ -3007,7 +3007,7 @@ async function authorizeCardForRide(ride, cardInfo = {}) {
       cardType: ride.paymentMethod || 'cartao_credito',
       cvv: cardInfo.cvv,
       amount: split.grossAmount,
-      description: `Corrida Kavro Drive ${ride.rideCode || ride.id}`,
+      description: `Corrida Urbre ${ride.rideCode || ride.id}`,
       idempotencyKey: `mp_card_auth_${ride.id}_${split.grossAmount}`,
       externalReference: ride.id,
       capture: false,
@@ -3274,8 +3274,8 @@ async function settleDigitalRideToLedger(ride, finalAmountOverride = null) {
     balanceBucket: 'platform',
     status: 'confirmado',
     description: split.cardFeeAmount > 0
-      ? `Comissão Kavro Drive (${commFormulaLabel} sobre R$ ${split.baseTotal.toFixed(2)} + R$ ${split.cardFeeAmount.toFixed(2)} repasse cartão) na corrida ${ride.rideCode || ride.id}`
-      : `Comissão Kavro Drive (${commFormulaLabel}) retida via split na corrida ${ride.rideCode || ride.id}`,
+      ? `Comissão Urbre (${commFormulaLabel} sobre R$ ${split.baseTotal.toFixed(2)} + R$ ${split.cardFeeAmount.toFixed(2)} repasse cartão) na corrida ${ride.rideCode || ride.id}`
+      : `Comissão Urbre (${commFormulaLabel}) retida via split na corrida ${ride.rideCode || ride.id}`,
     metadata: {
       rideBaseTotal: split.baseTotal,
       baseCommissionAmount: split.baseCommissionAmount,
@@ -3316,12 +3316,12 @@ async function settleCashRideToLedger(ride, receivedAmount, resolutionType = 'co
     : `${split.commissionPercent}%`;
 
   const debitDescription = !deductFromBalanceFirst
-    ? `Comissão Kavro Drive (${cashFormulaLabel} = R$ ${split.commissionAmount.toFixed(2)}) lançada no Saldo Devedor separado (sem abater Saldo Livre) ref. corrida em dinheiro ${ride.rideCode || ride.id}`
+    ? `Comissão Urbre (${cashFormulaLabel} = R$ ${split.commissionAmount.toFixed(2)}) lançada no Saldo Devedor separado (sem abater Saldo Livre) ref. corrida em dinheiro ${ride.rideCode || ride.id}`
     : deductedFromBalance >= split.commissionAmount
-      ? `Comissão Kavro Drive (${cashFormulaLabel} = R$ ${split.commissionAmount.toFixed(2)}) descontada do Saldo Livre ref. corrida em dinheiro ${ride.rideCode || ride.id}`
+      ? `Comissão Urbre (${cashFormulaLabel} = R$ ${split.commissionAmount.toFixed(2)}) descontada do Saldo Livre ref. corrida em dinheiro ${ride.rideCode || ride.id}`
       : deductedFromBalance > 0
-        ? `Comissão Kavro Drive (${cashFormulaLabel} = R$ ${split.commissionAmount.toFixed(2)}): R$ ${deductedFromBalance.toFixed(2)} descontado do Saldo Livre + R$ ${addedToDebt.toFixed(2)} no Saldo Devedor ref. corrida ${ride.rideCode || ride.id}`
-        : `Comissão Kavro Drive (${cashFormulaLabel} = R$ ${split.commissionAmount.toFixed(2)}) lançada no Saldo Devedor ref. corrida em dinheiro ${ride.rideCode || ride.id}`;
+        ? `Comissão Urbre (${cashFormulaLabel} = R$ ${split.commissionAmount.toFixed(2)}): R$ ${deductedFromBalance.toFixed(2)} descontado do Saldo Livre + R$ ${addedToDebt.toFixed(2)} no Saldo Devedor ref. corrida ${ride.rideCode || ride.id}`
+        : `Comissão Urbre (${cashFormulaLabel} = R$ ${split.commissionAmount.toFixed(2)}) lançada no Saldo Devedor ref. corrida em dinheiro ${ride.rideCode || ride.id}`;
 
   // 1. Registro informativo do valor recebido em espécie pelo motorista
   await recordLedgerEntry({
@@ -3344,7 +3344,7 @@ async function settleCashRideToLedger(ride, receivedAmount, resolutionType = 'co
     description: `Recebimento em Dinheiro na corrida ${ride.rideCode || ride.id} (Valor cobrado: R$ ${grossFare.toFixed(2)} | Recebido: R$ ${actualPaid.toFixed(2)})`
   });
 
-  // 2. Débito automático da comissão da Kavro Drive
+  // 2. Débito automático da comissão da Urbre
   const { entry: debitEntry } = await recordLedgerEntry({
     idempotencyKey: `cash_comm_debit_${ride.id}`,
     driverId,
@@ -3426,9 +3426,9 @@ async function createDriverDebtSettlementPix(driverId, customAmount = null) {
       amountBrl: amountToPay,
       txidPrefix: 'KVDEBT',
       entityId: driverId,
-      payerName: drv?.name || 'Motorista Parceiro Kavro',
+      payerName: drv?.name || 'Motorista Parceiro Urbre',
       payerCpf: drv?.document || '',
-      description: `Quitação saldo devedor Kavro (${driverId})`,
+      description: `Quitação saldo devedor Urbre (${driverId})`,
       qrFallbackGenerator: getQrCodeUrl
     });
     const finalQr = efiDebtPix.pixQrCode || getQrCodeUrl(efiDebtPix.pixCopyPaste, 240);
@@ -3468,8 +3468,8 @@ async function createDriverDebtSettlementPix(driverId, customAmount = null) {
       amountBrl: amountToPay,
       externalReference: `DEBT_${driverId}`,
       idempotencyKey: `mp_debt_${driverId}_${txid}`,
-      description: `Quitação saldo devedor Kavro (${driverId})`,
-      payerName: drv?.name || 'Motorista Parceiro Kavro',
+      description: `Quitação saldo devedor Urbre (${driverId})`,
+      payerName: drv?.name || 'Motorista Parceiro Urbre',
       payerEmail: drv?.email || 'motorista@kavrodrive.com.br',
       payerCpf: drv?.document || '',
       qrFallbackGenerator: getQrCodeUrl
@@ -3508,7 +3508,7 @@ async function createDriverDebtSettlementPix(driverId, customAmount = null) {
 
   const pixCopyPaste = generateDynamicPixPayload({
     key: cfg.pixKey || 'contato@kavrodrive.com.br',
-    beneficiaryName: cfg.pixBeneficiary || 'KAVRO DRIVE',
+    beneficiaryName: cfg.pixBeneficiary || 'URBRE',
     city: 'BRASIL',
     amount: amountToPay,
     txid
@@ -4601,7 +4601,7 @@ async function createClientWalletTopup({
     const txid = `CW${cid.replace(/[^a-zA-Z0-9]/g, '').slice(-8)}${Date.now().toString().slice(-6)}`.slice(0, 25);
     let pixCopyPaste = generateDynamicPixPayload({
       key: cfg.pixKey || 'contato@kavrodrive.com.br',
-      beneficiaryName: cfg.pixBeneficiary || cfg.companyName || 'KAVRO DRIVE',
+      beneficiaryName: cfg.pixBeneficiary || cfg.companyName || 'URBRE',
       city: cfg.driverCarCity || 'BRASIL',
       amount: cleanAmount,
       txid
@@ -4621,9 +4621,9 @@ async function createClientWalletTopup({
         amountBrl: cleanAmount,
         txidPrefix: 'KVWLT',
         entityId: cid,
-        payerName: clientName || 'Passageiro Kavro',
+        payerName: clientName || 'Passageiro Urbre',
         payerCpf,
-        description: `Recarga Carteira Kavro (${cid})`,
+        description: `Recarga Carteira Urbre (${cid})`,
         qrFallbackGenerator: getQrCodeUrl
       });
       if (!efiPix.pixCopyPaste && !efiPix.pixQrCode) {
@@ -4644,8 +4644,8 @@ async function createClientWalletTopup({
         amountBrl: cleanAmount,
         externalReference: entryId,
         idempotencyKey: `mp_wlt_${entryId}`,
-        description: `Recarga Carteira Kavro (${cid})`,
-        payerName: clientName || 'Passageiro Kavro',
+        description: `Recarga Carteira Urbre (${cid})`,
+        payerName: clientName || 'Passageiro Urbre',
         payerEmail: clientEmail || 'passageiro@kavrodrive.com.br',
         payerCpf,
         qrFallbackGenerator: getQrCodeUrl
@@ -4713,7 +4713,7 @@ async function createClientWalletTopup({
       cardType: chosenCard.cardType || normalizedMethod,
       cvv,
       amount: chargedTotalAmount,
-      description: `Recarga Carteira Kavro Drive (${cid})`,
+      description: `Recarga Carteira Urbre (${cid})`,
       idempotencyKey: `mp_wallet_card_${entryId}_${chargedTotalAmount}`,
       externalReference: entryId,
       capture: true,

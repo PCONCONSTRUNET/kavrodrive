@@ -145,7 +145,7 @@ export function evaluateDriverWithdrawalRule(
         ? 'Hoje é Sexta-feira — Dia de Fazer Saque!'
         : `Hoje (${currentWeekdayLabel}) o saque PIX está liberado!`,
       subline: isFridayOnlyDefault
-        ? 'Toda Sexta-feira é dia de fazer saque na Kavro Drive.'
+        ? 'Toda Sexta-feira é dia de fazer saque na Urbre.'
         : `Dias configurados para saque: ${daysText}.`,
       buttonText: 'Solicitar Saque PIX',
       blockedReason: '',

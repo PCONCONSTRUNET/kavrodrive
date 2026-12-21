@@ -115,7 +115,7 @@ export const RideChatModal: React.FC<DriverChatModalProps> = ({
     ? (ride.clientName || 'Passageiro')
     : (ride.driverName || driverName || 'Motorista Parceiro');
   const counterpartSub = isDriverView
-    ? 'Passageiro Kavro Drive • Tempo real'
+    ? 'Passageiro Urbre • Tempo real'
     : `${ride.driverVehicle || 'Motorista Parceiro'} • Tempo real`;
   const counterpartPhone = isDriverView
     ? getCleanWhatsappNumber(ride.clientPhone || '')

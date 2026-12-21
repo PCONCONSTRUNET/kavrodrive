@@ -539,7 +539,7 @@ export const PaymentHealthDonutChart: React.FC<{
     { label: 'PIX', val: summary.byMethod.pix, color: '#22C55E' },
     { label: 'Cartão Créd.', val: summary.byMethod.cartao_credito, color: '#F97316' },
     { label: 'Cartão Déb.', val: summary.byMethod.cartao_debito, color: '#38BDF8' },
-    { label: 'Dinheiro', val: summary.byMethod.dinheiro, color: '#A3E635' },
+    { label: 'Dinheiro', val: summary.byMethod.dinheiro, color: '#5AA2FF' },
     { label: 'Carteira', val: summary.byMethod.carteira, color: '#C084FC' }
   ];
   const maxMethodVal = Math.max(1, ...methods.map(m => m.val));

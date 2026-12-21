@@ -179,7 +179,7 @@ export const AdminCrlvReviewModal: React.FC<AdminCrlvReviewModalProps> = ({
           </style>
         </head>
         <body>
-          <h1>Dossiê de Análise de Veículo &amp; CRLV — Kavro Drive Compliance</h1>
+          <h1>Dossiê de Análise de Veículo &amp; CRLV — Urbre Compliance</h1>
           <div class="meta">Emitido em ${new Date().toLocaleString('pt-BR')} • Analista: ${analystName || 'Equipe Compliance Master'}</div>
           <div class="card">
             <div class="row"><strong>Motorista Titular:</strong><span>${driver.name} (CPF: ${driver.document || '—'})</span></div>

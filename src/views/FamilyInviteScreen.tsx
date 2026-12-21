@@ -154,7 +154,7 @@ export const FamilyInviteScreen: React.FC<FamilyInviteScreenProps> = ({ config }
     navigate('/cliente');
   };
 
-  const brandName = config?.companyName || 'Kavro Drive';
+  const brandName = config?.companyName || 'Urbre';
 
   return (
     <div
@@ -227,7 +227,7 @@ export const FamilyInviteScreen: React.FC<FamilyInviteScreenProps> = ({ config }
                 cursor: 'pointer'
               }}
             >
-              Ir para o app Kavro Drive
+              Ir para o app Urbre
             </button>
           </div>
         ) : (
@@ -315,8 +315,8 @@ export const FamilyInviteScreen: React.FC<FamilyInviteScreenProps> = ({ config }
                     height: 48,
                     borderRadius: 12,
                     border: 'none',
-                    backgroundColor: '#76D800',
-                    color: '#0F172A',
+                    backgroundColor: '#0A6CFF',
+                    color: '#FFFFFF',
                     fontSize: '0.95rem',
                     fontWeight: 900,
                     cursor: 'pointer',
@@ -383,8 +383,8 @@ export const FamilyInviteScreen: React.FC<FamilyInviteScreenProps> = ({ config }
                     height: 48,
                     borderRadius: 12,
                     border: 'none',
-                    backgroundColor: '#76D800',
-                    color: '#0F172A',
+                    backgroundColor: '#0A6CFF',
+                    color: '#FFFFFF',
                     fontSize: '0.95rem',
                     fontWeight: 900,
                     cursor: 'pointer'
@@ -494,7 +494,7 @@ export const FamilyInviteScreen: React.FC<FamilyInviteScreenProps> = ({ config }
                     type="checkbox"
                     checked={acceptedTerms}
                     onChange={(e) => setAcceptedTerms(e.target.checked)}
-                    style={{ marginTop: 2, accentColor: '#76D800' }}
+                    style={{ marginTop: 2, accentColor: '#0A6CFF' }}
                   />
                   <span>
                     Concordo com os Termos de Uso da {brandName} e confirmo meu vínculo supervisionado
@@ -512,8 +512,8 @@ export const FamilyInviteScreen: React.FC<FamilyInviteScreenProps> = ({ config }
                     height: 48,
                     borderRadius: 12,
                     border: 'none',
-                    backgroundColor: '#76D800',
-                    color: '#0F172A',
+                    backgroundColor: '#0A6CFF',
+                    color: '#FFFFFF',
                     fontSize: '0.95rem',
                     fontWeight: 900,
                     cursor: 'pointer',

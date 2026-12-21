@@ -1,7 +1,7 @@
 import { SystemConfig } from '../types';
 
 /**
- * KAVRO DRIVE - Serviço de Identificação e Validação Veicular Manual
+ * URBRE - Serviço de Identificação e Validação Veicular Manual
  * Garante transparência real sem dados fictícios para o passageiro
  */
 

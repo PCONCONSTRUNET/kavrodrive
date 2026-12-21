@@ -488,7 +488,7 @@ async function createAndAttachRideSplit({
   driverPercent,
   driverCpf,
   driverEfiAccountId,
-  description = 'Repasse Corrida Kavro Drive',
+  description = 'Repasse Corrida Urbre',
   cfgOverride = null
 }) {
   const cfg = cfgOverride ? normalizeEfiConfig(cfgOverride) : await getEfiConfig();
@@ -502,7 +502,7 @@ async function createAndAttachRideSplit({
   }
 
   const payload = {
-    descricao: String(description || 'Repasse Kavro Drive').slice(0, 140),
+    descricao: String(description || 'Repasse Urbre').slice(0, 140),
     lancamento: { imediato: true },
     split: {
       divisaoTarifa: 'assumir_total',
@@ -561,7 +561,7 @@ async function createPixCharge({
   entityId = '',
   payerName = '',
   payerCpf = '',
-  description = 'Pagamento Kavro Drive',
+  description = 'Pagamento Urbre',
   expirationSec = 900,
   split = null,
   qrFallbackGenerator = null
@@ -584,7 +584,7 @@ async function createPixCharge({
       original: originalStr
     },
     chave: cfg.pixKey,
-    solicitacaoPagador: String(description || 'Kavro Drive').slice(0, 140)
+    solicitacaoPagador: String(description || 'Urbre').slice(0, 140)
   };
 
   if (cleanCpf.length === 11 && cleanName) {
@@ -692,7 +692,7 @@ async function sendPixPayout({
   amountBrl,
   pixKey,
   cpfFavorecido = '',
-  description = 'Repasse Motorista Kavro Drive'
+  description = 'Repasse Motorista Urbre'
 }) {
   const cfg = await getEfiConfig();
   if (!cfg.enabled || !cfg.driverPixSendEnabled) {
@@ -712,7 +712,7 @@ async function sendPixPayout({
     valor: Number(amountBrl || 0).toFixed(2),
     pagador: {
       chave: cfg.pixKey,
-      infoPagador: String(description || 'Repasse Kavro Drive').slice(0, 140)
+      infoPagador: String(description || 'Repasse Urbre').slice(0, 140)
     },
     favorecido: {
       chave: cleanReceiverKey,

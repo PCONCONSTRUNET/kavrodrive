@@ -137,7 +137,7 @@ export const AdminFinanceTreasurySection: React.FC<AdminFinanceTreasurySectionPr
                 height: 34,
                 borderRadius: 9,
                 backgroundColor: 'rgba(163, 230, 53, 0.16)',
-                color: '#A3E635',
+                color: '#5AA2FF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center'
@@ -160,7 +160,7 @@ export const AdminFinanceTreasurySection: React.FC<AdminFinanceTreasurySectionPr
               <div style={{
                 fontSize: '1.15rem',
                 fontWeight: 900,
-                color: metrics.cashBalance >= 0 ? '#A3E635' : '#F87171'
+                color: metrics.cashBalance >= 0 ? '#5AA2FF' : '#F87171'
               }}>
                 {formatBRL(metrics.cashBalance)}
               </div>

@@ -49,7 +49,7 @@ export const PaymentMethodIcon: React.FC<PaymentMethodIconProps> = ({ method, si
           height: badgeSize,
           borderRadius: Math.max(5, Math.round(badgeSize * 0.28)),
           backgroundColor: '#0F172A',
-          border: '1px solid rgba(118, 216, 0, 0.45)',
+          border: '1px solid rgba(10, 108, 255, 0.45)',
           display: 'inline-flex',
           alignItems: 'center',
           justifyContent: 'center',
@@ -57,7 +57,7 @@ export const PaymentMethodIcon: React.FC<PaymentMethodIconProps> = ({ method, si
           ...style
         }}
       >
-        <Wallet size={Math.max(10, Math.round(badgeSize * 0.62))} color="#76D800" strokeWidth={2.4} />
+        <Wallet size={Math.max(10, Math.round(badgeSize * 0.62))} color="#0A6CFF" strokeWidth={2.4} />
       </span>
     );
   }
@@ -102,9 +102,9 @@ export const PaymentMethodBadge: React.FC<PaymentMethodBadgeProps> = ({
     ? key === 'pix'
       ? { bg: 'rgba(20, 184, 166, 0.16)', border: 'rgba(45, 212, 191, 0.35)', text: '#5EEAD4' }
       : key === 'dinheiro'
-        ? { bg: 'rgba(132, 204, 22, 0.16)', border: 'rgba(163, 230, 53, 0.35)', text: '#BEF264' }
+        ? { bg: 'rgba(132, 204, 22, 0.16)', border: 'rgba(163, 230, 53, 0.35)', text: '#9CC8FF' }
         : key === 'carteira'
-          ? { bg: 'rgba(118, 216, 0, 0.16)', border: 'rgba(163, 230, 53, 0.38)', text: '#BEF264' }
+          ? { bg: 'rgba(10, 108, 255, 0.16)', border: 'rgba(163, 230, 53, 0.38)', text: '#9CC8FF' }
         : key === 'apple_pay'
           ? { bg: 'rgba(255, 255, 255, 0.12)', border: 'rgba(255, 255, 255, 0.28)', text: '#FFFFFF' }
           : { bg: 'rgba(59, 130, 246, 0.16)', border: 'rgba(96, 165, 250, 0.35)', text: '#93C5FD' }
@@ -113,7 +113,7 @@ export const PaymentMethodBadge: React.FC<PaymentMethodBadgeProps> = ({
       : key === 'dinheiro'
         ? { bg: '#F0FDF4', border: '#BBF7D0', text: '#15803D' }
         : key === 'carteira'
-          ? { bg: '#ECFCCB', border: '#BEF264', text: '#3F6212' }
+          ? { bg: '#ECFCCB', border: '#9CC8FF', text: '#3F6212' }
         : key === 'apple_pay'
           ? { bg: '#0F172A', border: '#0F172A', text: '#FFFFFF' }
           : { bg: '#EFF6FF', border: '#BFDBFE', text: '#1D4ED8' };

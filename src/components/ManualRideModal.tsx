@@ -184,21 +184,21 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
               width: 36,
               height: 36,
               borderRadius: 12,
-              backgroundColor: '#121A21',
+              backgroundColor: '#0A2358',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#76D800',
+              color: '#0A6CFF',
               flexShrink: 0
             }}>
               {editingRide ? <Edit2 size={18} /> : <Plus size={20} strokeWidth={2.8} />}
             </div>
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                <h3 style={{ fontSize: '1rem', fontWeight: 900, color: '#121A21', lineHeight: 1.1 }}>
+                <h3 style={{ fontSize: '1rem', fontWeight: 900, color: '#0A2358', lineHeight: 1.1 }}>
                   {editingRide ? `Editar Corrida (${formatRideCode(editingRide)})` : 'Nova Corrida Manual'}
                 </h3>
-                <span style={{ fontSize: '0.62rem', fontWeight: 800, backgroundColor: 'rgba(118, 216, 0, 0.18)', color: '#15803D', padding: '1px 6px', borderRadius: 8 }}>
+                <span style={{ fontSize: '0.62rem', fontWeight: 800, backgroundColor: 'rgba(10, 108, 255, 0.18)', color: '#15803D', padding: '1px 6px', borderRadius: 8 }}>
                   ADMIN
                 </span>
               </div>
@@ -290,7 +290,7 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                     fontSize: '0.86rem',
                     fontWeight: 600,
                     backgroundColor: '#ffffff',
-                    color: '#121A21'
+                    color: '#0A2358'
                   }}
                 />
                 <User size={15} color="#94A3B8" style={{ position: 'absolute', left: 11, top: 11 }} />
@@ -316,7 +316,7 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                     fontSize: '0.86rem',
                     fontWeight: 600,
                     backgroundColor: '#ffffff',
-                    color: '#121A21'
+                    color: '#0A2358'
                   }}
                 />
                 <Phone size={15} color="#25D366" style={{ position: 'absolute', left: 11, top: 11 }} />
@@ -340,8 +340,8 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                     style={{
                       padding: '8px 10px',
                       borderRadius: 12,
-                      border: isSelected ? '2px solid #76D800' : '1px solid #E2E8F0',
-                      backgroundColor: isSelected ? 'rgba(118, 216, 0, 0.08)' : '#ffffff',
+                      border: isSelected ? '2px solid #0A6CFF' : '1px solid #E2E8F0',
+                      backgroundColor: isSelected ? 'rgba(10, 108, 255, 0.08)' : '#ffffff',
                       textAlign: 'left',
                       cursor: 'pointer',
                       transition: 'all 0.15s ease',
@@ -349,7 +349,7 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                       flexDirection: 'column'
                     }}
                   >
-                    <div style={{ fontSize: '0.82rem', fontWeight: 800, color: isSelected ? '#121A21' : '#334155' }}>
+                    <div style={{ fontSize: '0.82rem', fontWeight: 800, color: isSelected ? '#0A2358' : '#334155' }}>
                       {cat.name}
                     </div>
                     <div style={{ fontSize: '0.68rem', color: isSelected ? '#15803D' : '#64748B', fontWeight: 700, marginTop: 1 }}>
@@ -390,20 +390,20 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                   width: 14,
                   height: 14,
                   borderRadius: '50%',
-                  backgroundColor: 'rgba(118, 216, 0, 0.25)',
+                  backgroundColor: 'rgba(10, 108, 255, 0.25)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   flexShrink: 0
                 }}>
-                  <div style={{ width: 6, height: 6, borderRadius: '50%', backgroundColor: '#76D800' }} />
+                  <div style={{ width: 6, height: 6, borderRadius: '50%', backgroundColor: '#0A6CFF' }} />
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontSize: '0.62rem', color: '#64748B', fontWeight: 700, textTransform: 'uppercase' }}>Embarque</div>
                   <div style={{
                     fontSize: '0.82rem',
                     fontWeight: 700,
-                    color: origin ? '#121A21' : '#94A3B8',
+                    color: origin ? '#0A2358' : '#94A3B8',
                     overflow: 'hidden',
                     textOverflow: 'ellipsis',
                     whiteSpace: 'nowrap'
@@ -429,20 +429,20 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                   width: 14,
                   height: 14,
                   borderRadius: '50%',
-                  backgroundColor: 'rgba(18, 26, 33, 0.1)',
+                  backgroundColor: 'rgba(10, 35, 88, 0.1)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   flexShrink: 0
                 }}>
-                  <MapPin size={10} color="#121A21" />
+                  <MapPin size={10} color="#0A2358" />
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontSize: '0.62rem', color: '#64748B', fontWeight: 700, textTransform: 'uppercase' }}>Destino</div>
                   <div style={{
                     fontSize: '0.82rem',
                     fontWeight: 700,
-                    color: destination ? '#121A21' : '#94A3B8',
+                    color: destination ? '#0A2358' : '#94A3B8',
                     overflow: 'hidden',
                     textOverflow: 'ellipsis',
                     whiteSpace: 'nowrap'
@@ -474,11 +474,11 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                     fontSize: '0.82rem',
                     fontWeight: 700,
                     backgroundColor: '#FFFFFF',
-                    color: '#121A21'
+                    color: '#0A2358'
                   }}
                   required
                 />
-                <Calendar size={14} color="#76D800" style={{ position: 'absolute', left: 9, top: 10 }} />
+                <Calendar size={14} color="#0A6CFF" style={{ position: 'absolute', left: 9, top: 10 }} />
               </div>
             </div>
 
@@ -499,11 +499,11 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                     fontSize: '0.82rem',
                     fontWeight: 700,
                     backgroundColor: '#FFFFFF',
-                    color: '#121A21'
+                    color: '#0A2358'
                   }}
                   required
                 />
-                <Clock size={14} color="#76D800" style={{ position: 'absolute', left: 9, top: 10 }} />
+                <Clock size={14} color="#0A6CFF" style={{ position: 'absolute', left: 9, top: 10 }} />
               </div>
             </div>
           </div>
@@ -522,9 +522,9 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                   style={{
                     padding: '7px 4px',
                     borderRadius: 10,
-                    border: passengers === num ? '2px solid #76D800' : '1px solid #E2E8F0',
-                    backgroundColor: passengers === num ? 'rgba(118, 216, 0, 0.1)' : '#FFFFFF',
-                    color: passengers === num ? '#121A21' : '#64748B',
+                    border: passengers === num ? '2px solid #0A6CFF' : '1px solid #E2E8F0',
+                    backgroundColor: passengers === num ? 'rgba(10, 108, 255, 0.1)' : '#FFFFFF',
+                    color: passengers === num ? '#0A2358' : '#64748B',
                     fontWeight: passengers === num ? 900 : 700,
                     fontSize: '0.78rem',
                     cursor: 'pointer',
@@ -590,18 +590,18 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                 style={{
                   padding: '8px 4px',
                   borderRadius: 12,
-                  border: paymentMethod === 'pix' ? '2px solid #76D800' : '1px solid #CBD5E1',
-                  backgroundColor: paymentMethod === 'pix' ? 'rgba(118, 216, 0, 0.1)' : '#ffffff',
+                  border: paymentMethod === 'pix' ? '2px solid #0A6CFF' : '1px solid #CBD5E1',
+                  backgroundColor: paymentMethod === 'pix' ? 'rgba(10, 108, 255, 0.1)' : '#ffffff',
                   cursor: 'pointer',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
                   gap: 3,
-                  boxShadow: paymentMethod === 'pix' ? '0 2px 8px rgba(118, 216, 0, 0.2)' : 'none'
+                  boxShadow: paymentMethod === 'pix' ? '0 2px 8px rgba(10, 108, 255, 0.2)' : 'none'
                 }}
               >
                 <PaymentMethodIcon method="pix" size={24} />
-                <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#121A21' }}>PIX</span>
+                <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0A2358' }}>PIX</span>
               </div>
 
               {/* Cartão */}
@@ -610,18 +610,18 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                 style={{
                   padding: '8px 4px',
                   borderRadius: 12,
-                  border: paymentMethod === 'cartao_credito' ? '2px solid #76D800' : '1px solid #CBD5E1',
-                  backgroundColor: paymentMethod === 'cartao_credito' ? 'rgba(118, 216, 0, 0.1)' : '#ffffff',
+                  border: paymentMethod === 'cartao_credito' ? '2px solid #0A6CFF' : '1px solid #CBD5E1',
+                  backgroundColor: paymentMethod === 'cartao_credito' ? 'rgba(10, 108, 255, 0.1)' : '#ffffff',
                   cursor: 'pointer',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
                   gap: 3,
-                  boxShadow: paymentMethod === 'cartao_credito' ? '0 2px 8px rgba(118, 216, 0, 0.2)' : 'none'
+                  boxShadow: paymentMethod === 'cartao_credito' ? '0 2px 8px rgba(10, 108, 255, 0.2)' : 'none'
                 }}
               >
                 <PaymentMethodIcon method="cartao_credito" size={24} />
-                <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#121A21' }}>Cartão</span>
+                <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0A2358' }}>Cartão</span>
               </div>
 
               {/* Dinheiro */}
@@ -630,25 +630,25 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                 style={{
                   padding: '8px 4px',
                   borderRadius: 12,
-                  border: paymentMethod === 'dinheiro' ? '2px solid #76D800' : '1px solid #CBD5E1',
-                  backgroundColor: paymentMethod === 'dinheiro' ? 'rgba(118, 216, 0, 0.1)' : '#ffffff',
+                  border: paymentMethod === 'dinheiro' ? '2px solid #0A6CFF' : '1px solid #CBD5E1',
+                  backgroundColor: paymentMethod === 'dinheiro' ? 'rgba(10, 108, 255, 0.1)' : '#ffffff',
                   cursor: 'pointer',
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
                   gap: 3,
-                  boxShadow: paymentMethod === 'dinheiro' ? '0 2px 8px rgba(118, 216, 0, 0.2)' : 'none'
+                  boxShadow: paymentMethod === 'dinheiro' ? '0 2px 8px rgba(10, 108, 255, 0.2)' : 'none'
                 }}
               >
                 <PaymentMethodIcon method="dinheiro" size={24} />
-                <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#121A21' }}>Dinheiro</span>
+                <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#0A2358' }}>Dinheiro</span>
               </div>
             </div>
           </div>
 
           {/* Seção 7: Preço da Viagem (Card Escuro Limpo & Compacto) */}
           <div style={{
-            background: '#121A21',
+            background: '#0A2358',
             borderRadius: 14,
             padding: '12px 14px',
             color: '#ffffff',
@@ -660,16 +660,16 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
               <span style={{ fontSize: '0.66rem', color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
                 Valor da Corrida
               </span>
-              <div style={{ fontSize: '0.68rem', color: '#76D800' }}>
+              <div style={{ fontSize: '0.68rem', color: '#0A6CFF' }}>
                 {distanceKm.toFixed(1)} km • ~{durationMin} min
               </div>
               {useAutoPrice ? (
-                <div style={{ fontSize: '1.4rem', fontWeight: 900, color: '#76D800', lineHeight: 1.1, marginTop: 2 }}>
+                <div style={{ fontSize: '1.4rem', fontWeight: 900, color: '#0A6CFF', lineHeight: 1.1, marginTop: 2 }}>
                   R$ {autoPrice.toFixed(2)}
                 </div>
               ) : (
                 <div style={{ display: 'flex', alignItems: 'center', gap: 4, marginTop: 4 }}>
-                  <span style={{ color: '#76D800', fontWeight: 900, fontSize: '1rem' }}>R$</span>
+                  <span style={{ color: '#0A6CFF', fontWeight: 900, fontSize: '1rem' }}>R$</span>
                   <input
                     type="text"
                     inputMode="numeric"
@@ -703,8 +703,8 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                     fontWeight: 800,
                     border: 'none',
                     cursor: 'pointer',
-                    backgroundColor: useAutoPrice ? '#76D800' : 'transparent',
-                    color: useAutoPrice ? '#121A21' : '#94A3B8'
+                    backgroundColor: useAutoPrice ? '#0A6CFF' : 'transparent',
+                    color: useAutoPrice ? '#0A2358' : '#94A3B8'
                   }}
                 >
                   Auto
@@ -719,8 +719,8 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                     fontWeight: 800,
                     border: 'none',
                     cursor: 'pointer',
-                    backgroundColor: !useAutoPrice ? '#76D800' : 'transparent',
-                    color: !useAutoPrice ? '#121A21' : '#94A3B8'
+                    backgroundColor: !useAutoPrice ? '#0A6CFF' : 'transparent',
+                    color: !useAutoPrice ? '#0A2358' : '#94A3B8'
                   }}
                 >
                   Manual
@@ -746,7 +746,7 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
                 border: '1px solid #CBD5E1',
                 fontSize: '0.82rem',
                 backgroundColor: '#F8FAFC',
-                color: '#121A21'
+                color: '#0A2358'
               }}
             />
           </div>
@@ -765,7 +765,7 @@ export const ManualRideModal: React.FC<ManualRideModalProps> = ({
               justifyContent: 'center',
               gap: 8,
               borderRadius: 14,
-              boxShadow: '0 4px 16px rgba(118, 216, 0, 0.4)',
+              boxShadow: '0 4px 16px rgba(10, 108, 255, 0.4)',
               margin: 0
             }}
           >

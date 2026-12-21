@@ -223,7 +223,7 @@ export const DriverDrawerMenu: React.FC<DriverDrawerMenuProps> = ({
                   {(driver.rating || 4.98).toFixed(2)}
                 </span>
                 <span style={{ fontSize: '0.72rem', color: '#15803D', fontWeight: 700 }}>
-                  {driver.vehiclePlate || 'Parceiro Kavro'}
+                  {driver.vehiclePlate || 'Parceiro Urbre'}
                 </span>
               </div>
             </div>
@@ -286,7 +286,7 @@ export const DriverDrawerMenu: React.FC<DriverDrawerMenuProps> = ({
                     height: 38,
                     borderRadius: 10,
                     backgroundColor: isSelected ? '#1F2937' : '#F3F4F6',
-                    color: isSelected ? '#A3E635' : '#111111',
+                    color: isSelected ? '#5AA2FF' : '#111111',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -319,7 +319,7 @@ export const DriverDrawerMenu: React.FC<DriverDrawerMenuProps> = ({
                     )}
                   </div>
                 </div>
-                <ChevronRight size={18} color={isSelected ? '#A3E635' : '#9CA3AF'} style={{ flexShrink: 0 }} />
+                <ChevronRight size={18} color={isSelected ? '#5AA2FF' : '#9CA3AF'} style={{ flexShrink: 0 }} />
               </button>
             );
           })}
@@ -354,7 +354,7 @@ export const DriverDrawerMenu: React.FC<DriverDrawerMenuProps> = ({
             <span>Sair da conta</span>
           </button>
           <div style={{ fontSize: '0.68rem', color: '#9CA3AF', textAlign: 'center', fontWeight: 600 }}>
-            KAVRO DRIVE Parceiro
+            URBRE Parceiro
           </div>
         </div>
       </div>

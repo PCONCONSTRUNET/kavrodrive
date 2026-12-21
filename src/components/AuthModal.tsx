@@ -224,17 +224,17 @@ export const AuthModal: React.FC<AuthModalProps> = ({
           overflowY: 'auto',
           backgroundColor: '#FFFFFF',
           borderRadius: '28px 28px 0 0',
-          boxShadow: '0 -15px 45px rgba(18, 26, 33, 0.4)'
+          boxShadow: '0 -15px 45px rgba(10, 35, 88, 0.4)'
         }}
       >
         {/* Banner Superior */}
         <div style={{
           background: 'linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%)',
           padding: '24px 22px 18px 22px',
-          color: '#121A21',
+          color: '#0A2358',
           position: 'relative',
           overflow: 'hidden',
-          borderBottom: '3px solid #76D800'
+          borderBottom: '3px solid #0A6CFF'
         }}>
           {/* Efeito de iluminação sutil verde-limão */}
           <div style={{
@@ -244,7 +244,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
             width: 140,
             height: 140,
             borderRadius: '50%',
-            background: 'radial-gradient(circle, rgba(118, 216, 0, 0.25) 0%, rgba(118, 216, 0, 0) 70%)',
+            background: 'radial-gradient(circle, rgba(10, 108, 255, 0.25) 0%, rgba(10, 108, 255, 0) 70%)',
             pointerEvents: 'none'
           }} />
 
@@ -274,17 +274,17 @@ export const AuthModal: React.FC<AuthModalProps> = ({
             </button>
           )}
 
-          {/* Logo Oficial Kavro Drive Centralizada */}
+          {/* Logo Oficial Urbre Centralizada */}
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: 16 }}>
             <img
               src="/logo-horizontal.png"
-              alt="Kavro Drive"
+              alt="Urbre"
               style={{ height: 48, objectFit: 'contain' }}
             />
           </div>
 
           <div style={{ textAlign: 'center' }}>
-            <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#121A21', letterSpacing: '-0.02em', marginBottom: 4 }}>
+            <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#0A2358', letterSpacing: '-0.02em', marginBottom: 4 }}>
               {customTitle || (mode === 'register' ? 'Criar Conta de Passageiro' : 'Acessar Minha Conta')}
             </h3>
             <p style={{ fontSize: '0.82rem', color: '#64748B', lineHeight: 1.35 }}>
@@ -317,9 +317,9 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                 fontSize: '0.85rem',
                 fontWeight: 700,
                 border: 'none',
-                backgroundColor: mode === 'login' ? '#121A21' : 'transparent',
-                color: mode === 'login' ? '#76D800' : '#64748B',
-                boxShadow: mode === 'login' ? '0 2px 8px rgba(18,26,33,0.2)' : 'none',
+                backgroundColor: mode === 'login' ? '#0A2358' : 'transparent',
+                color: mode === 'login' ? '#0A6CFF' : '#64748B',
+                boxShadow: mode === 'login' ? '0 2px 8px rgba(10, 35, 88,0.2)' : 'none',
                 cursor: 'pointer',
                 transition: 'all 0.15s ease'
               }}
@@ -335,9 +335,9 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                 fontSize: '0.85rem',
                 fontWeight: 700,
                 border: 'none',
-                backgroundColor: mode === 'register' ? '#121A21' : 'transparent',
-                color: mode === 'register' ? '#76D800' : '#64748B',
-                boxShadow: mode === 'register' ? '0 2px 8px rgba(18,26,33,0.2)' : 'none',
+                backgroundColor: mode === 'register' ? '#0A2358' : 'transparent',
+                color: mode === 'register' ? '#0A6CFF' : '#64748B',
+                boxShadow: mode === 'register' ? '0 2px 8px rgba(10, 35, 88,0.2)' : 'none',
                 cursor: 'pointer',
                 transition: 'all 0.15s ease'
               }}
@@ -373,8 +373,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                     width: 26,
                     height: 26,
                     borderRadius: '50%',
-                    backgroundColor: '#121A21',
-                    color: '#76D800',
+                    backgroundColor: '#0A2358',
+                    color: '#0A6CFF',
                     fontSize: '0.78rem',
                     fontWeight: 800,
                     display: 'flex',
@@ -383,7 +383,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
                   }}>
                     {step}
                   </span>
-                  <span style={{ fontSize: '0.88rem', fontWeight: 800, color: '#121A21' }}>
+                  <span style={{ fontSize: '0.88rem', fontWeight: 800, color: '#0A2358' }}>
                     {step === 1 && 'Identificação & Contato'}
                     {step === 2 && 'Documento Oficial'}
                     {step === 3 && 'Acesso & Segurança'}
@@ -396,9 +396,9 @@ export const AuthModal: React.FC<AuthModalProps> = ({
 
               {/* Linha visual de progresso */}
               <div style={{ display: 'flex', gap: 6, marginBottom: 20 }}>
-                <div style={{ height: 4, flex: 1, borderRadius: 2, backgroundColor: '#76D800' }} />
-                <div style={{ height: 4, flex: 1, borderRadius: 2, backgroundColor: step >= 2 ? '#76D800' : '#E2E8F0', transition: 'all 0.25s' }} />
-                <div style={{ height: 4, flex: 1, borderRadius: 2, backgroundColor: step >= 3 ? '#76D800' : '#E2E8F0', transition: 'all 0.25s' }} />
+                <div style={{ height: 4, flex: 1, borderRadius: 2, backgroundColor: '#0A6CFF' }} />
+                <div style={{ height: 4, flex: 1, borderRadius: 2, backgroundColor: step >= 2 ? '#0A6CFF' : '#E2E8F0', transition: 'all 0.25s' }} />
+                <div style={{ height: 4, flex: 1, borderRadius: 2, backgroundColor: step >= 3 ? '#0A6CFF' : '#E2E8F0', transition: 'all 0.25s' }} />
               </div>
 
               <form onSubmit={handleNextStep} style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>

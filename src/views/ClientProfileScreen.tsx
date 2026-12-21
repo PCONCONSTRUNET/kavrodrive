@@ -398,11 +398,11 @@ export const ClientProfileScreen: React.FC<ClientProfileScreenProps> = ({
 
   const supportWhatsapp = getCleanWhatsappNumber(config.companyWhatsapp || config.companyPhone || '48996915303');
   const supportUrl = `https://wa.me/${supportWhatsapp}?text=${encodeURIComponent(
-    `Olá! Sou o cliente ${currentUser?.name || ''} da ${config.companyName || 'Kavro Drive'} e gostaria de tirar uma dúvida.`
+    `Olá! Sou o cliente ${currentUser?.name || ''} da ${config.companyName || 'Urbre'} e gostaria de tirar uma dúvida.`
   )}`;
 
   const savedCount = currentUser?.savedAddresses?.length || 0;
-  const brandName = config.companyName || 'Kavro Drive';
+  const brandName = config.companyName || 'Urbre';
 
   const quickTiles = [
     {
@@ -568,7 +568,7 @@ export const ClientProfileScreen: React.FC<ClientProfileScreenProps> = ({
                 width: 56,
                 height: 56,
                 borderRadius: '50%',
-                backgroundColor: 'rgba(118, 216, 0, 0.16)',
+                backgroundColor: 'rgba(10, 108, 255, 0.16)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -921,9 +921,9 @@ export const ClientProfileScreen: React.FC<ClientProfileScreenProps> = ({
             ))}
           </div>
 
-          {/* 3. Cartões de Destaque (Kavro VIP, Checagem de Segurança X/5, Redução CO2) */}
+          {/* 3. Cartões de Destaque (Urbre VIP, Checagem de Segurança X/5, Redução CO2) */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 18 }}>
-            {/* Card 1: Kavro VIP & Benefícios */}
+            {/* Card 1: Urbre VIP & Benefícios */}
             <button
               type="button"
               onClick={() => openSubView('vip')}
@@ -955,7 +955,7 @@ export const ClientProfileScreen: React.FC<ClientProfileScreenProps> = ({
                   height: 46,
                   borderRadius: 14,
                   backgroundColor: '#111111',
-                  color: '#76D800',
+                  color: '#0A6CFF',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',

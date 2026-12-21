@@ -42,7 +42,7 @@ function resolveTier(score: number): Pick<AutoScoreResult, 'level' | 'levelBg' |
 }
 
 /**
- * Calcula automaticamente a Pontuação Kavro Score (0 a 1.000 pts) e a reputação
+ * Calcula automaticamente a Pontuação Urbre Score (0 a 1.000 pts) e a reputação
  * real do Motorista Parceiro com base em corridas, avaliações, KYC, termo e carteira.
  */
 export function computeDriverAutoScore(
@@ -74,7 +74,7 @@ export function computeDriverAutoScore(
     label: 'Cadastro Base na Frota',
     points: 400,
     positive: true,
-    detail: 'Pontuação inicial de entrada na Kavro Drive',
+    detail: 'Pontuação inicial de entrada na Urbre',
   });
 
   const kycOk = driver.approvalStatus === 'aprovado' || driver.kyc?.status === 'aprovado';
@@ -189,7 +189,7 @@ export function computeDriverAutoScore(
 }
 
 /**
- * Calcula automaticamente a Pontuação Kavro Score (0 a 1.000 pts) e a reputação
+ * Calcula automaticamente a Pontuação Urbre Score (0 a 1.000 pts) e a reputação
  * do Passageiro com base em corridas concluídas, cancelamentos, documento, termo e notas.
  */
 export function computeClientAutoScore(client: ClientProfile, clientRides: Ride[]): AutoScoreResult {
@@ -216,7 +216,7 @@ export function computeClientAutoScore(client: ClientProfile, clientRides: Ride[
     label: 'Cadastro Base do Passageiro',
     points: 450,
     positive: true,
-    detail: 'Pontuação inicial da conta na Kavro Drive',
+    detail: 'Pontuação inicial da conta na Urbre',
   });
 
   if ((client.document || '').replace(/\D/g, '').length >= 11) {

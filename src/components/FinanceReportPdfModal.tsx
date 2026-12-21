@@ -82,7 +82,7 @@ export const FinanceReportPdfModal: React.FC<FinanceReportPdfModalProps> = ({
       const filename = `Relatorio_Financeiro_KV_${reportId}.pdf`;
       const res = await downloadElementAsPdf(reportRef.current, {
         filename,
-        title: `Relatório Financeiro Kavro Drive - ${periodLabel}`,
+        title: `Relatório Financeiro Urbre - ${periodLabel}`,
       });
       if (res.success) {
         setPdfSuccess(true);
@@ -138,8 +138,8 @@ export const FinanceReportPdfModal: React.FC<FinanceReportPdfModalProps> = ({
       }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4 }}>
-            <div style={{ backgroundColor: '#121A21', color: '#76D800', fontWeight: 900, padding: '3px 8px', borderRadius: 7, fontSize: '0.88rem', letterSpacing: '0.04em' }}>
-              KAVRO DRIVE
+            <div style={{ backgroundColor: '#0A2358', color: '#0A6CFF', fontWeight: 900, padding: '3px 8px', borderRadius: 7, fontSize: '0.88rem', letterSpacing: '0.04em' }}>
+              URBRE
             </div>
             <span style={{ fontSize: '0.7rem', fontWeight: 700, color: '#64748B', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
               Gestão Financeira & Operacional
@@ -197,16 +197,16 @@ export const FinanceReportPdfModal: React.FC<FinanceReportPdfModalProps> = ({
 
         {/* Lucro Líquido */}
         <div style={{ 
-          backgroundColor: stats.net >= 0 ? '#121A21' : '#7F1D1D', 
-          border: stats.net >= 0 ? '1.5px solid #243342' : '1.5px solid #991B1B', 
+          backgroundColor: stats.net >= 0 ? '#0A2358' : '#7F1D1D', 
+          border: stats.net >= 0 ? '1.5px solid #1A3D85' : '1.5px solid #991B1B', 
           borderRadius: 10, 
           padding: '8px 8px',
           color: '#FFFFFF'
         }}>
-          <div style={{ fontSize: '0.62rem', fontWeight: 800, color: stats.net >= 0 ? '#76D800' : '#FCA5A5', textTransform: 'uppercase', letterSpacing: '0.02em', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
+          <div style={{ fontSize: '0.62rem', fontWeight: 800, color: stats.net >= 0 ? '#0A6CFF' : '#FCA5A5', textTransform: 'uppercase', letterSpacing: '0.02em', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
             Lucro Líquido
           </div>
-          <div style={{ fontSize: '1.1rem', fontWeight: 900, color: stats.net >= 0 ? '#76D800' : '#FFFFFF', marginTop: 2, letterSpacing: '-0.02em', whiteSpace: 'nowrap' }}>
+          <div style={{ fontSize: '1.1rem', fontWeight: 900, color: stats.net >= 0 ? '#0A6CFF' : '#FFFFFF', marginTop: 2, letterSpacing: '-0.02em', whiteSpace: 'nowrap' }}>
             R$ {stats.net.toFixed(2)}
           </div>
           <div style={{ fontSize: '0.6rem', color: stats.net >= 0 ? '#94A3B8' : '#FCA5A5', marginTop: 1, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
@@ -469,7 +469,7 @@ export const FinanceReportPdfModal: React.FC<FinanceReportPdfModalProps> = ({
       {/* RODAPÉ DO DOCUMENTO */}
       <div style={{ marginTop: 16, paddingTop: 10, borderTop: '1.5px solid #E2E8F0', display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.66rem', color: '#64748B' }}>
         <div>
-          <strong>Kavro Drive</strong> • Gestão Operacional & Financeira
+          <strong>Urbre</strong> • Gestão Operacional & Financeira
         </div>
         <div>
           Relatório eletrônico emitido para prestação de contas.
@@ -508,7 +508,7 @@ export const FinanceReportPdfModal: React.FC<FinanceReportPdfModalProps> = ({
           {/* Header Superior iOS */}
           <div style={{
             padding: '12px 16px',
-            backgroundColor: '#121A21',
+            backgroundColor: '#0A2358',
             color: '#FFFFFF',
             display: 'flex',
             alignItems: 'center',
@@ -541,7 +541,7 @@ export const FinanceReportPdfModal: React.FC<FinanceReportPdfModalProps> = ({
               <div style={{ fontSize: '0.92rem', fontWeight: 900, color: '#FFFFFF' }}>
                 Relatório Financeiro PDF
               </div>
-              <div style={{ fontSize: '0.68rem', color: '#76D800', fontWeight: 700 }}>
+              <div style={{ fontSize: '0.68rem', color: '#0A6CFF', fontWeight: 700 }}>
                 {periodLabel}
               </div>
             </div>
@@ -591,13 +591,13 @@ export const FinanceReportPdfModal: React.FC<FinanceReportPdfModalProps> = ({
                 gap: 6,
                 padding: '10px 16px',
                 borderRadius: 12,
-                backgroundColor: '#76D800',
-                color: '#121A21',
+                backgroundColor: '#0A6CFF',
+                color: '#FFFFFF',
                 border: 'none',
                 fontWeight: 900,
                 fontSize: '0.86rem',
                 cursor: isGeneratingPdf ? 'wait' : 'pointer',
-                boxShadow: '0 3px 12px rgba(118,216,0,0.35)',
+                boxShadow: '0 3px 12px rgba(10, 108, 255,0.35)',
                 transition: 'all 0.15s ease'
               }}
               title="Salvar como PDF no seu aparelho"

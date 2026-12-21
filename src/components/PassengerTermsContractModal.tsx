@@ -58,7 +58,7 @@ export const PassengerTermsContractModal: React.FC<PassengerTermsContractModalPr
       contractVersion={PASSENGER_TERMS_CONTRACT_VERSION}
       contractDate={PASSENGER_TERMS_CONTRACT_DATE}
       contractTitle={PASSENGER_TERMS_CONTRACT_TITLE}
-      contractDisclaimerSubtitle="Abrangência: Aplicativo de passageiros KAVRO DRIVE — Brasil • Minuta em desenvolvimento sujeita à revisão jurídica."
+      contractDisclaimerSubtitle="Abrangência: Aplicativo de passageiros URBRE — Brasil • Minuta em desenvolvimento sujeita à revisão jurídica."
       roleLabel="Passageiro"
       signerPrimaryName={signerName}
       signerPrimaryCpf={signerCpf}

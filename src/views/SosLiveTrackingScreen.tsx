@@ -389,7 +389,7 @@ export const SosLiveTrackingScreen: React.FC<SosLiveTrackingScreenProps> = () =>
     const cleanUrl = `${window.location.origin}/sos/${encodeURIComponent(sosData.id)}`;
     const mapsUrl = `https://maps.google.com/?q=${sosData.lat.toFixed(5)},${sosData.lng.toFixed(5)}`;
     const shareText =
-      `🚨 *ALERTA DE EMERGÊNCIA / SOS - KAVRO DRIVE*\n\n` +
+      `🚨 *ALERTA DE EMERGÊNCIA / SOS - URBRE*\n\n` +
       `👤 *Solicitante:* ${sosData.name}${sosData.phone ? ` (${formatPhone(sosData.phone)})` : ''}\n` +
       `📍 *Endereço GPS:* ${sosData.address}\n` +
       `🛰️ *Coordenadas:* ${sosData.lat.toFixed(5)}, ${sosData.lng.toFixed(5)}\n\n` +
@@ -399,7 +399,7 @@ export const SosLiveTrackingScreen: React.FC<SosLiveTrackingScreenProps> = () =>
     if (navigator.share) {
       // Sem 'url' separado para não duplicar o link no final da mensagem
       navigator.share({
-        title: '🚨 Alerta SOS - Kavro Drive',
+        title: '🚨 Alerta SOS - Urbre',
         text: shareText
       }).catch(() => {
         window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(shareText)}`, '_blank');

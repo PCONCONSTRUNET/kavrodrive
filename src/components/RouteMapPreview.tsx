@@ -18,11 +18,11 @@ const createPickupIcon = () =>
     className: 'custom-pickup-marker',
     html: `
       <div style="display: flex; flex-direction: column; align-items: center;">
-        <div style="background: #121A21; color: #76D800; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; border: 1px solid #76D800; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); margin-bottom: 2px;">
+        <div style="background: #0A2358; color: #0A6CFF; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; border: 1px solid #0A6CFF; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); margin-bottom: 2px;">
           EMBARQUE
         </div>
-        <div style="width: 20px; height: 20px; border-radius: 50%; background: #76D800; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(118, 216, 0, 0.5); display: flex; align-items: center; justify-content: center;">
-          <div style="width: 6px; height: 6px; border-radius: 50%; background: #121A21;"></div>
+        <div style="width: 20px; height: 20px; border-radius: 50%; background: #0A6CFF; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(10, 108, 255, 0.5); display: flex; align-items: center; justify-content: center;">
+          <div style="width: 6px; height: 6px; border-radius: 50%; background: #0A2358;"></div>
         </div>
       </div>
     `,
@@ -35,11 +35,11 @@ const createDestinationIcon = () =>
     className: 'custom-destination-marker',
     html: `
       <div style="display: flex; flex-direction: column; align-items: center;">
-        <div style="background: #121A21; color: #FFFFFF; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; border: 1px solid #475569; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); margin-bottom: 2px;">
+        <div style="background: #0A2358; color: #FFFFFF; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; border: 1px solid #475569; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); margin-bottom: 2px;">
           DESTINO
         </div>
-        <div style="width: 20px; height: 20px; border-radius: 50%; background: #121A21; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center;">
-          <div style="width: 6px; height: 6px; border-radius: 50%; background: #76D800;"></div>
+        <div style="width: 20px; height: 20px; border-radius: 50%; background: #0A2358; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center;">
+          <div style="width: 6px; height: 6px; border-radius: 50%; background: #0A6CFF;"></div>
         </div>
       </div>
     `,
@@ -120,20 +120,20 @@ export const RouteMapPreview: React.FC<RouteMapPreviewProps> = ({
     }}>
       {/* Top Banner de Informações da Rota */}
       <div style={{
-        backgroundColor: '#121A21',
+        backgroundColor: '#0A2358',
         padding: '12px 16px',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'space-between',
-        borderBottom: '1px solid #2C3E50',
+        borderBottom: '1px solid #264A8F',
         color: '#ffffff'
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <div style={{
-            background: 'rgba(118, 216, 0, 0.2)',
+            background: 'rgba(10, 108, 255, 0.2)',
             padding: 6,
             borderRadius: 8,
-            color: '#76D800'
+            color: '#0A6CFF'
           }}>
             <Route size={18} />
           </div>
@@ -145,7 +145,7 @@ export const RouteMapPreview: React.FC<RouteMapPreviewProps> = ({
 
         <div style={{ display: 'flex', gap: 14, textAlign: 'right' }}>
           <div>
-            <div style={{ fontSize: '0.95rem', fontWeight: 800, color: '#76D800' }}>
+            <div style={{ fontSize: '0.95rem', fontWeight: 800, color: '#0A6CFF' }}>
               {distanceKm.toFixed(1)} km
             </div>
             <div style={{ fontSize: '0.68rem', color: '#94A3B8' }}>Distância</div>
@@ -195,7 +195,7 @@ export const RouteMapPreview: React.FC<RouteMapPreviewProps> = ({
             bottom: 10,
             right: 10,
             zIndex: 500,
-            backgroundColor: 'rgba(18, 26, 33, 0.92)',
+            backgroundColor: 'rgba(10, 35, 88, 0.92)',
             backdropFilter: 'blur(4px)',
             color: '#ffffff',
             padding: '7px 12px',
@@ -211,7 +211,7 @@ export const RouteMapPreview: React.FC<RouteMapPreviewProps> = ({
           }}
         >
           <span>Abrir no Google Maps</span>
-          <ExternalLink size={13} color="#76D800" />
+          <ExternalLink size={13} color="#0A6CFF" />
         </a>
       </div>
 
@@ -222,7 +222,7 @@ export const RouteMapPreview: React.FC<RouteMapPreviewProps> = ({
             width: 18,
             height: 18,
             borderRadius: '50%',
-            backgroundColor: '#76D800',
+            backgroundColor: '#0A6CFF',
             border: '3px solid #E2F9B8',
             marginTop: 2,
             flexShrink: 0
@@ -238,13 +238,13 @@ export const RouteMapPreview: React.FC<RouteMapPreviewProps> = ({
             width: 18,
             height: 18,
             borderRadius: '50%',
-            backgroundColor: '#121A21',
+            backgroundColor: '#0A2358',
             border: '3px solid #94A3B8',
             marginTop: 2,
             flexShrink: 0
           }} />
           <div style={{ fontSize: '0.82rem', color: '#1E293B', lineHeight: 1.3 }}>
-            <span style={{ fontWeight: 700, color: '#121A21' }}>Destino: </span>
+            <span style={{ fontWeight: 700, color: '#0A2358' }}>Destino: </span>
             {destination.address}
           </div>
         </div>

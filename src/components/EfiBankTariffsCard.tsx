@@ -110,15 +110,15 @@ export const EfiBankTariffsCard: React.FC<EfiBankTariffsCardProps> = ({
               width: 36,
               height: 36,
               borderRadius: 9,
-              backgroundColor: 'rgba(118, 216, 0, 0.16)',
-              border: '1px solid rgba(118, 216, 0, 0.45)',
+              backgroundColor: 'rgba(10, 108, 255, 0.16)',
+              border: '1px solid rgba(10, 108, 255, 0.45)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
               flexShrink: 0,
             }}
           >
-            <Landmark size={18} color="#BEF264" />
+            <Landmark size={18} color="#9CC8FF" />
           </div>
           <div>
             <div style={{ fontSize: '0.92rem', fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
@@ -129,9 +129,9 @@ export const EfiBankTariffsCard: React.FC<EfiBankTariffsCardProps> = ({
                   fontWeight: 800,
                   padding: '2px 8px',
                   borderRadius: 999,
-                  backgroundColor: efiConnected ? 'rgba(118, 216, 0, 0.2)' : 'rgba(148, 163, 184, 0.22)',
-                  color: efiConnected ? '#BEF264' : '#CBD5E1',
-                  border: `1px solid ${efiConnected ? 'rgba(118, 216, 0, 0.45)' : 'rgba(148, 163, 184, 0.35)'}`,
+                  backgroundColor: efiConnected ? 'rgba(10, 108, 255, 0.2)' : 'rgba(148, 163, 184, 0.22)',
+                  color: efiConnected ? '#9CC8FF' : '#CBD5E1',
+                  border: `1px solid ${efiConnected ? 'rgba(10, 108, 255, 0.45)' : 'rgba(148, 163, 184, 0.35)'}`,
                 }}
               >
                 {efiConnected ? `API Ativa (${efiSandbox ? 'Homologação' : 'Produção'})` : 'Tabela Oficial Efí PJ'}
@@ -151,8 +151,8 @@ export const EfiBankTariffsCard: React.FC<EfiBankTariffsCardProps> = ({
               padding: '8px 13px',
               borderRadius: 9,
               border: 'none',
-              backgroundColor: alreadyMatchesEfi ? 'rgba(118, 216, 0, 0.2)' : '#76D800',
-              color: alreadyMatchesEfi ? '#BEF264' : '#0F172A',
+              backgroundColor: alreadyMatchesEfi ? 'rgba(10, 108, 255, 0.2)' : '#0A6CFF',
+              color: alreadyMatchesEfi ? '#9CC8FF' : '#0F172A',
               fontSize: '0.75rem',
               fontWeight: 800,
               cursor: 'pointer',
@@ -275,7 +275,7 @@ export const EfiBankTariffsCard: React.FC<EfiBankTariffsCardProps> = ({
           </div>
         </div>
 
-        {/* Simulador de Liquidação Real: Quanto entra, quanto vai pro Motorista e quanto sobra para Kavro */}
+        {/* Simulador de Liquidação Real: Quanto entra, quanto vai pro Motorista e quanto sobra para Urbre */}
         <div style={{ border: '1px solid #E2E8F0', borderRadius: 10, overflow: 'hidden' }}>
           <div
             style={{
@@ -307,9 +307,9 @@ export const EfiBankTariffsCard: React.FC<EfiBankTariffsCardProps> = ({
                   <th style={{ padding: '9px 14px' }}>Forma de Pagamento</th>
                   <th style={{ padding: '9px 12px' }}>Passageiro Paga</th>
                   <th style={{ padding: '9px 12px' }}>Motorista Vê (Líquido)</th>
-                  <th style={{ padding: '9px 12px' }}>Comissão Kavro Bruta</th>
+                  <th style={{ padding: '9px 12px' }}>Comissão Urbre Bruta</th>
                   <th style={{ padding: '9px 12px' }}>Desconto Efí Bank</th>
-                  <th style={{ padding: '9px 14px' }}>Lucro Líquido Real Kavro</th>
+                  <th style={{ padding: '9px 14px' }}>Lucro Líquido Real Urbre</th>
                 </tr>
               </thead>
               <tbody>

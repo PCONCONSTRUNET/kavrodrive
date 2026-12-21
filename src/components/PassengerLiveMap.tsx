@@ -82,13 +82,13 @@ const createNearbyCarIcon = (heading = 0, isAssignedDriver = false, pulse = fals
         height: ${isAssignedDriver ? 36 : 26}px;
         border-radius: 50%;
         background: ${isAssignedDriver ? '#111111' : 'rgba(255,255,255,0.94)'};
-        border: 2px solid ${isAssignedDriver ? '#76D800' : '#111111'};
+        border: 2px solid ${isAssignedDriver ? '#0A6CFF' : '#111111'};
         box-shadow: 0 3px 10px rgba(0,0,0,0.28);
         display: flex;
         align-items: center;
         justify-content: center;
       ">
-        <svg width="${isAssignedDriver ? 18 : 13}" height="${isAssignedDriver ? 18 : 13}" viewBox="0 0 24 24" fill="${isAssignedDriver ? '#76D800' : '#111111'}" style="transform: rotate(${Math.round(heading)}deg);">
+        <svg width="${isAssignedDriver ? 18 : 13}" height="${isAssignedDriver ? 18 : 13}" viewBox="0 0 24 24" fill="${isAssignedDriver ? '#0A6CFF' : '#111111'}" style="transform: rotate(${Math.round(heading)}deg);">
           <path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71z" />
         </svg>
       </div>

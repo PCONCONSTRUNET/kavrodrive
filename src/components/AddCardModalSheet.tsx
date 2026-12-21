@@ -96,7 +96,7 @@ const FIELD_LABEL_STYLE: React.CSSProperties = {
 export const AddCardModalSheet: React.FC<AddCardModalSheetProps> = ({
   isOpen,
   mode = 'embedded',
-  title = 'Adicionar cartão Kavro Pay',
+  title = 'Adicionar cartão Urbre Pay',
   subtitle = 'Pagamento criptografado à vista (1x, sem parcelamento)',
   submitLabel = 'Salvar e usar cartão',
   initialHolderName = '',
@@ -259,7 +259,7 @@ export const AddCardModalSheet: React.FC<AddCardModalSheetProps> = ({
         fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
       }}
     >
-      {/* Cabeçalho Dark Kavro Pay */}
+      {/* Cabeçalho Dark Urbre Pay */}
       <div
         style={{
           width: '100%',
@@ -284,16 +284,16 @@ export const AddCardModalSheet: React.FC<AddCardModalSheetProps> = ({
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 0 }}>
             <img
               src="/logo-horizontal-white.png"
-              alt="KAVRO DRIVE"
+              alt="URBRE"
               style={{ height: 20, maxWidth: '100%', objectFit: 'contain', flexShrink: 0 }}
             />
             <span
               style={{
                 fontSize: '0.66rem',
                 fontWeight: 800,
-                color: '#BEF264',
-                backgroundColor: 'rgba(118, 216, 0, 0.14)',
-                border: '1px solid rgba(118, 216, 0, 0.35)',
+                color: '#9CC8FF',
+                backgroundColor: 'rgba(10, 108, 255, 0.14)',
+                border: '1px solid rgba(10, 108, 255, 0.35)',
                 padding: '3px 8px',
                 borderRadius: 999,
                 display: 'inline-flex',
@@ -357,7 +357,7 @@ export const AddCardModalSheet: React.FC<AddCardModalSheetProps> = ({
             borderRadius: 18,
             padding: '15px 16px',
             background: 'linear-gradient(135deg, #0F172A 0%, #1E293B 62%, #132A1E 100%)',
-            border: '1px solid rgba(118, 216, 0, 0.24)',
+            border: '1px solid rgba(10, 108, 255, 0.24)',
             boxShadow: '0 10px 26px rgba(15, 23, 42, 0.18)',
             color: '#FFFFFF',
             display: 'flex',
@@ -673,7 +673,7 @@ export const AddCardModalSheet: React.FC<AddCardModalSheetProps> = ({
               boxShadow: '0 8px 20px rgba(15, 23, 42, 0.18)',
             }}
           >
-            <Lock size={15} color="#76D800" />
+            <Lock size={15} color="#0A6CFF" />
             <span>{isSaving ? 'Validando e tokenizando...' : submitLabel}</span>
           </button>
 

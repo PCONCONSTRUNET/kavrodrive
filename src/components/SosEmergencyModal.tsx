@@ -46,7 +46,7 @@ export const SosEmergencyModal: React.FC<SosEmergencyModalProps> = ({
   const lastGeocodedRef = useRef<string>('');
 
   const currentUser = StorageService.getCurrentUser();
-  const userName = currentUser?.name || 'Passageiro(a) Kavro';
+  const userName = currentUser?.name || 'Passageiro(a) Urbre';
   const userPhone = currentUser?.phone ? formatPhone(currentUser.phone) : '';
 
   // Captura e monitora o GPS do aparelho em alta precisão ao abrir o modal
@@ -243,7 +243,7 @@ export const SosEmergencyModal: React.FC<SosEmergencyModalProps> = ({
     setActiveSosId(sosId);
     setIsBroadcasting(true);
 
-    // Salva o alerta imediatamente no backend da Kavro Drive
+    // Salva o alerta imediatamente no backend da Urbre
     try {
       await fetch('/api/sos/location', {
         method: 'POST',
@@ -268,7 +268,7 @@ export const SosEmergencyModal: React.FC<SosEmergencyModalProps> = ({
     const googleMapsUrl = `https://maps.google.com/?q=${activeCoords.lat.toFixed(5)},${activeCoords.lng.toFixed(5)}`;
 
     const text =
-      `🚨 *ALERTA DE EMERGÊNCIA / SOS - KAVRO DRIVE*\n\n` +
+      `🚨 *ALERTA DE EMERGÊNCIA / SOS - URBRE*\n\n` +
       `⚠️ *Preciso de auxílio urgente neste momento!*\n` +
       `👤 *Solicitante:* ${userName}\n` +
       (userPhone ? `📱 *Contato:* ${userPhone}\n` : '') +
@@ -284,7 +284,7 @@ export const SosEmergencyModal: React.FC<SosEmergencyModalProps> = ({
     if (navigator.share) {
       // Importante: não enviar 'url' separado pois o texto já contém os links titulados (evita duplicar o link no final)
       navigator.share({
-        title: '🚨 ALERTA SOS - Kavro Drive',
+        title: '🚨 ALERTA SOS - Urbre',
         text: text
       }).catch(() => {
         window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank');
@@ -589,7 +589,7 @@ export const SosEmergencyModal: React.FC<SosEmergencyModalProps> = ({
                 const digits = ec.phone.replace(/\D/g, '');
                 const waDigits = digits.startsWith('55') ? digits : `55${digits}`;
                 const msg = encodeURIComponent(
-                  `🚨 *EMERGÊNCIA SOS - KAVRO DRIVE*\nPreciso de ajuda urgente!\n📍 Local: ${effectiveAddress}\n🗺️ ${coords ? `https://maps.google.com/?q=${coords.lat.toFixed(5)},${coords.lng.toFixed(5)}` : ''}`
+                  `🚨 *EMERGÊNCIA SOS - URBRE*\nPreciso de ajuda urgente!\n📍 Local: ${effectiveAddress}\n🗺️ ${coords ? `https://maps.google.com/?q=${coords.lat.toFixed(5)},${coords.lng.toFixed(5)}` : ''}`
                 );
                 return (
                   <div key={ec.id} style={{

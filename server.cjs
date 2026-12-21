@@ -70,6 +70,6 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`Kavro Drive Server running on http://localhost:${PORT}`);
+  console.log(`Urbre Server running on http://localhost:${PORT}`);
 });
 

@@ -195,7 +195,7 @@ function createVehicleMarkerElement(style: 'uber_puck' | 'driver_arrow' | 'passe
   el.style.justifyContent = 'center';
   el.innerHTML = `
     <div style="position: relative; width: 68px; height: 68px; display: flex; align-items: center; justify-content: center;">
-      <div style="position: absolute; width: 54px; height: 54px; border-radius: 50%; background: rgba(118, 216, 0, 0.22); border: 1.5px solid rgba(118, 216, 0, 0.55);"></div>
+      <div style="position: absolute; width: 54px; height: 54px; border-radius: 50%; background: rgba(10, 108, 255, 0.22); border: 1.5px solid rgba(10, 108, 255, 0.55);"></div>
       <img
         src="${iconSrc}"
         alt="Veículo"
@@ -238,8 +238,8 @@ function createPickupElement(mode: 'searching' | 'pickup' | 'uber_green_pin'): H
       <div style="position: relative; width: 72px; height: 72px; display: flex; align-items: center; justify-content: center;">
         <div class="kavro-map-sonar"></div>
         <div class="kavro-map-sonar-delay"></div>
-        <div style="position: relative; z-index: 2; width: 22px; height: 22px; border-radius: 50%; background: #76D800; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center;">
-          <div style="width: 7px; height: 7px; border-radius: 50%; background: #121A21;"></div>
+        <div style="position: relative; z-index: 2; width: 22px; height: 22px; border-radius: 50%; background: #0A6CFF; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center;">
+          <div style="width: 7px; height: 7px; border-radius: 50%; background: #0A2358;"></div>
         </div>
       </div>
     `;
@@ -248,11 +248,11 @@ function createPickupElement(mode: 'searching' | 'pickup' | 'uber_green_pin'): H
 
   el.innerHTML = `
     <div style="display: flex; flex-direction: column; align-items: center;">
-      <div style="background: #121A21; color: #76D800; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; border: 1px solid #76D800; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); margin-bottom: 2px;">
+      <div style="background: #0A2358; color: #0A6CFF; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; border: 1px solid #0A6CFF; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); margin-bottom: 2px;">
         EMBARQUE
       </div>
-      <div style="width: 22px; height: 22px; border-radius: 50%; background: #76D800; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(118, 216, 0, 0.5); display: flex; align-items: center; justify-content: center;">
-        <div style="width: 6px; height: 6px; border-radius: 50%; background: #121A21;"></div>
+      <div style="width: 22px; height: 22px; border-radius: 50%; background: #0A6CFF; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(10, 108, 255, 0.5); display: flex; align-items: center; justify-content: center;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #0A2358;"></div>
       </div>
     </div>
   `;
@@ -264,11 +264,11 @@ function createDestinationElement(): HTMLElement {
   el.style.pointerEvents = 'none';
   el.innerHTML = `
     <div style="display: flex; flex-direction: column; align-items: center;">
-      <div style="background: #121A21; color: #FFFFFF; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; border: 1px solid #475569; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); margin-bottom: 2px;">
+      <div style="background: #0A2358; color: #FFFFFF; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 10px; border: 1px solid #475569; white-space: nowrap; box-shadow: 0 2px 6px rgba(0,0,0,0.25); margin-bottom: 2px;">
         DESTINO
       </div>
-      <div style="width: 22px; height: 22px; border-radius: 50%; background: #121A21; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center;">
-        <div style="width: 6px; height: 6px; border-radius: 50%; background: #76D800;"></div>
+      <div style="width: 22px; height: 22px; border-radius: 50%; background: #0A2358; border: 3px solid #FFFFFF; box-shadow: 0 3px 10px rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center;">
+        <div style="width: 6px; height: 6px; border-radius: 50%; background: #0A6CFF;"></div>
       </div>
     </div>
   `;

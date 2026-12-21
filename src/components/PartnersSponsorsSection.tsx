@@ -345,7 +345,7 @@ export const PartnersSponsorsSection: React.FC<PartnersSponsorsSectionProps> = (
                                 }}
                               >
                                 <span>{banner.kind === 'patrocinador' ? 'Patrocinador' : 'Parceiro'}</span>
-                                {safeHref && <ExternalLink size={10} color="#76D800" />}
+                                {safeHref && <ExternalLink size={10} color="#0A6CFF" />}
                               </div>
                             </div>
                           );
@@ -420,7 +420,7 @@ export const PartnersSponsorsSection: React.FC<PartnersSponsorsSectionProps> = (
                               gap: 4,
                               fontSize: '0.62rem',
                               fontWeight: 700,
-                              color: logo.kind === 'patrocinador' ? '#8CE826' : '#CBD5E1',
+                              color: logo.kind === 'patrocinador' ? '#3D8BFF' : '#CBD5E1',
                               textTransform: 'uppercase',
                               letterSpacing: '0.04em',
                             }}
@@ -501,7 +501,7 @@ export const PartnersSponsorsSection: React.FC<PartnersSponsorsSectionProps> = (
                                   gap: 4,
                                   fontSize: '0.62rem',
                                   fontWeight: 700,
-                                  color: logo.kind === 'patrocinador' ? '#8CE826' : '#CBD5E1',
+                                  color: logo.kind === 'patrocinador' ? '#3D8BFF' : '#CBD5E1',
                                   textTransform: 'uppercase',
                                   letterSpacing: '0.04em',
                                 }}
@@ -715,7 +715,7 @@ export const PartnersSponsorsSection: React.FC<PartnersSponsorsSectionProps> = (
                             }}
                           >
                             <span>{banner.kind === 'patrocinador' ? 'Patrocinador' : 'Parceiro'}</span>
-                            {safeHref && <ExternalLink size={9} color="#76D800" />}
+                            {safeHref && <ExternalLink size={9} color="#0A6CFF" />}
                           </div>
                         </div>
                       );

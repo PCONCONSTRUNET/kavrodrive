@@ -275,7 +275,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
       }}>
         <img
           src="/logo-horizontal.png"
-          alt="KAVRO DRIVE"
+          alt="URBRE"
           style={{ height: 32, maxWidth: 136, objectFit: 'contain', flexShrink: 0 }}
         />
 
@@ -527,7 +527,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
             letterSpacing: '-0.025em',
             lineHeight: 1.2
           }}>
-            {currentUser ? `${getGreeting()}, ${firstName}` : 'Peça sua viagem Kavro'}
+            {currentUser ? `${getGreeting()}, ${firstName}` : 'Peça sua viagem Urbre'}
           </h1>
 
           <button
@@ -927,7 +927,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
         )}
       </div>
 
-      {/* ── PERTO DE VOCÊ: MAPA AO VIVO ESTILO UBER + CTA KAVRO ───────────── */}
+      {/* ── PERTO DE VOCÊ: MAPA AO VIVO ESTILO UBER + CTA URBRE ───────────── */}
       <div style={{ padding: '16px 16px 0 16px' }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 10 }}>
           <h2 style={{ margin: 0, fontSize: '0.96rem', fontWeight: 800, color: '#0F172A', letterSpacing: '-0.015em' }}>
@@ -990,13 +990,13 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
               boxShadow: '0 4px 12px rgba(15, 23, 42, 0.25)'
             }}>
               <span>Chamar agora</span>
-              <ArrowRight size={14} color="#76D800" />
+              <ArrowRight size={14} color="#0A6CFF" />
             </span>
           </div>
         </div>
       </div>
 
-      {/* ── MINHAS VIAGENS & PROTEÇÃO EM ROTA KAVRO (ESTILO UBER/KAVRO) ───── */}
+      {/* ── MINHAS VIAGENS & PROTEÇÃO EM ROTA URBRE (ESTILO UBER/URBRE) ───── */}
       <div style={{ padding: '14px 16px 0 16px', display: 'flex', flexDirection: 'column', gap: 10 }}>
         <div
           onClick={onGoToMyRides}
@@ -1087,7 +1087,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
                   width: 40,
                   height: 40,
                   borderRadius: 12,
-                  backgroundColor: 'rgba(118, 216, 0, 0.15)',
+                  backgroundColor: 'rgba(10, 108, 255, 0.15)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -1096,7 +1096,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
                   <MapPinned size={22} />
                 </div>
                 <div>
-                  <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: '#121A21' }}>
+                  <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: '#0A2358' }}>
                     {selectedSavedAddr.label}
                   </h3>
                   <p style={{ fontSize: '0.78rem', color: '#64748B', maxWidth: 280, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
@@ -1123,7 +1123,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
                   backgroundColor: '#ffffff',
                   fontSize: '0.9rem',
                   fontWeight: 700,
-                  color: '#121A21',
+                  color: '#0A2358',
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
@@ -1131,7 +1131,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
                   gap: 8
                 }}
               >
-                <div style={{ width: 8, height: 8, borderRadius: '50%', backgroundColor: '#76D800' }} />
+                <div style={{ width: 8, height: 8, borderRadius: '50%', backgroundColor: '#0A6CFF' }} />
                 <span>Aplicar como Ponto de Partida</span>
               </button>
 
@@ -1198,7 +1198,7 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
           >
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 18 }}>
               <div>
-                <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#121A21' }}>
+                <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#0A2358' }}>
                   Salvar Endereço Fixo
                 </h3>
                 <p style={{ fontSize: '0.78rem', color: '#64748B' }}>
@@ -1232,9 +1232,9 @@ export const ClientHomeScreen: React.FC<ClientHomeScreenProps> = ({
                     style={{
                       padding: '10px 4px',
                       borderRadius: 12,
-                      border: newSavedLabel === item.id ? '2px solid #76D800' : '1.5px solid #E2E8F0',
-                      backgroundColor: newSavedLabel === item.id ? 'rgba(118, 216, 0, 0.1)' : '#ffffff',
-                      color: newSavedLabel === item.id ? '#121A21' : '#64748B',
+                      border: newSavedLabel === item.id ? '2px solid #0A6CFF' : '1.5px solid #E2E8F0',
+                      backgroundColor: newSavedLabel === item.id ? 'rgba(10, 108, 255, 0.1)' : '#ffffff',
+                      color: newSavedLabel === item.id ? '#0A2358' : '#64748B',
                       fontWeight: 700,
                       fontSize: '0.78rem',
                       display: 'flex',

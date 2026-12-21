@@ -715,7 +715,7 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
           boxSizing: 'border-box'
         }}
       >
-        {/* Cabeçalho full-bleed Kavro Drive */}
+        {/* Cabeçalho full-bleed Urbre */}
         <div style={{
           background: 'linear-gradient(155deg, #0B1117 0%, #15222C 60%, #101A22 100%)',
           padding: 'calc(16px + env(safe-area-inset-top, 0px)) 20px 20px 20px',
@@ -733,16 +733,16 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
           }}>
             <img
               src="/logo-horizontal-white.png"
-              alt="Kavro Drive"
+              alt="Urbre"
               style={{ height: 22, width: 'auto', objectFit: 'contain' }}
             />
             <div style={{
               display: 'inline-flex',
               alignItems: 'center',
               gap: 6,
-              backgroundColor: 'rgba(118, 216, 0, 0.14)',
-              border: '1px solid rgba(118, 216, 0, 0.35)',
-              color: '#BEF264',
+              backgroundColor: 'rgba(10, 108, 255, 0.14)',
+              border: '1px solid rgba(10, 108, 255, 0.35)',
+              color: '#9CC8FF',
               padding: '4px 10px',
               borderRadius: 999,
               fontSize: '0.68rem',
@@ -809,7 +809,7 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
               <div style={{
                 fontSize: '1.6rem',
                 fontWeight: 900,
-                color: '#76D800',
+                color: '#0A6CFF',
                 letterSpacing: '-0.02em',
                 lineHeight: 1.05
               }}>
@@ -852,8 +852,8 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
                 padding: 12,
                 backgroundColor: '#FFFFFF',
                 borderRadius: 24,
-                border: '1.5px solid #BEF264',
-                boxShadow: '0 10px 28px rgba(118, 216, 0, 0.14), 0 3px 10px rgba(15, 23, 42, 0.05)',
+                border: '1.5px solid #9CC8FF',
+                boxShadow: '0 10px 28px rgba(10, 108, 255, 0.14), 0 3px 10px rgba(15, 23, 42, 0.05)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -893,7 +893,7 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
                   style={{
                     padding: '10px 26px',
                     borderRadius: 999,
-                    backgroundColor: copiedPix ? '#16A34A' : '#121A21',
+                    backgroundColor: copiedPix ? '#16A34A' : '#0A2358',
                     color: '#FFFFFF',
                     border: 'none',
                     fontWeight: 800,
@@ -903,7 +903,7 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
                     justifyContent: 'center',
                     gap: 7,
                     cursor: 'pointer',
-                    boxShadow: '0 6px 16px rgba(18, 26, 33, 0.18)',
+                    boxShadow: '0 6px 16px rgba(10, 35, 88, 0.18)',
                     transition: 'all 0.2s ease'
                   }}
                 >
@@ -976,8 +976,8 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
                 style={{
                   padding: '9px 18px',
                   borderRadius: 999,
-                  backgroundColor: '#76D800',
-                  color: '#121A21',
+                  backgroundColor: '#0A6CFF',
+                  color: '#FFFFFF',
                   border: 'none',
                   fontWeight: 900,
                   fontSize: '0.78rem',
@@ -1654,7 +1654,7 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
                       ? activeRide.trackingUrl.replace(/^\/track\//, '/viagem/')
                       : `/viagem/${encodeURIComponent(activeRide.id)}`;
                     const shareUrl = `${window.location.origin}${sharePath}`;
-                    const msg = `Acompanhe minha viagem Kavro Drive (${activeRide.origin.address} -> ${activeRide.destination.address}): ${shareUrl}`;
+                    const msg = `Acompanhe minha viagem Urbre (${activeRide.origin.address} -> ${activeRide.destination.address}): ${shareUrl}`;
                     window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
                   }}
                   style={{
@@ -1787,7 +1787,7 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
   const shortDestLabel = destination?.reference || (destination?.address ? destination.address.split(',')[0].trim() : 'Destino');
   const effectivePaymentLabel =
     paymentMethod === 'carteira'
-      ? `Saldo Kavro (${walletBalance.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })})`
+      ? `Saldo Urbre (${walletBalance.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })})`
       : getPaymentMethodLabel(paymentMethod, true);
   const selectedIsDelivery =
     serviceMode === 'entregas' || resolveCategoryType(selectedCatObj) === 'entregas';
@@ -1903,12 +1903,12 @@ export const ClientBookingScreen: React.FC<ClientBookingScreenProps> = ({
           />
         )}
 
-        {/* Cadastro de Cartão Kavro Pay dentro do mesmo modal */}
+        {/* Cadastro de Cartão Urbre Pay dentro do mesmo modal */}
         {sheetView === 'add_card' && (
           <AddCardModalSheet
             isOpen
             mode="fullscreen"
-            title="Adicionar cartão Kavro Pay"
+            title="Adicionar cartão Urbre Pay"
             subtitle="Pagamento criptografado à vista (1x, sem parcelamento)"
             submitLabel="Salvar e usar cartão"
             initialHolderName={currentUser?.name || ''}

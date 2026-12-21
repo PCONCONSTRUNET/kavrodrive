@@ -7,19 +7,19 @@ export const PASSENGER_TERMS_CONTRACT_TITLE = 'TERMOS E CONDIÇÕES GERAIS DE US
 export const PASSENGER_TERMS_AFFIRMATIVE_TEXT =
   'Li e concordo integralmente com os Termos e Condições Gerais de Uso — Passageiro (Versão 0.1) e autorizo o registro eletrônico do meu aceite.';
 
-export const PASSENGER_TERMS_RAW_TEXT = `# KAVRO DRIVE
+export const PASSENGER_TERMS_RAW_TEXT = `# URBRE
 ## TERMOS E CONDIÇÕES GERAIS DE USO — PASSAGEIRO
 
 Versão: 0.1 — Minuta jurídica para revisão
 Data: 12 de novembro de 2026
-Abrangência: Aplicativo de passageiros KAVRO DRIVE — Brasil
+Abrangência: Aplicativo de passageiros URBRE — Brasil
 Situação: Documento em desenvolvimento. Não publicar antes da conclusão das regras operacionais e revisão jurídica.
 
 ---
 
 ### CLÁUSULA 1 — IDENTIFICAÇÃO DA PLATAFORMA
 
-1.1. Os presentes Termos e Condições de Uso estabelecem as regras aplicáveis ao acesso e à utilização do aplicativo KAVRO DRIVE pelos passageiros.
+1.1. Os presentes Termos e Condições de Uso estabelecem as regras aplicáveis ao acesso e à utilização do aplicativo URBRE pelos passageiros.
 
 1.2. A plataforma é disponibilizada pela pessoa jurídica:
 - Razão social: [EMPRESA OPERADORA]
@@ -35,7 +35,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 ### CLÁUSULA 2 — OBJETO E FUNCIONAMENTO
 
-2.1. A KAVRO DRIVE disponibiliza uma plataforma tecnológica de mobilidade urbana que permite aproximar passageiros e motoristas cadastrados e aprovados.
+2.1. A URBRE disponibiliza uma plataforma tecnológica de mobilidade urbana que permite aproximar passageiros e motoristas cadastrados e aprovados.
 
 2.2. A plataforma poderá oferecer:
 - Criação e gestão de contas.
@@ -53,7 +53,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 2.4. A prestação dos serviços observará a legislação de transporte, as normas municipais, as regras de proteção do consumidor e demais obrigações aplicáveis.
 
-2.5. A natureza tecnológica da plataforma não afasta eventuais responsabilidades legais da KAVRO pelos serviços que organiza ou disponibiliza.
+2.5. A natureza tecnológica da plataforma não afasta eventuais responsabilidades legais da URBRE pelos serviços que organiza ou disponibiliza.
 
 ### CLÁUSULA 3 — ACEITAÇÃO DOS TERMOS
 
@@ -63,7 +63,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 3.3. O utilizador poderá consultar a versão vigente do documento a qualquer momento.
 
-3.4. A KAVRO conservará evidências adequadas do aceite, incluindo data, hora, identificação da conta e versão do documento.
+3.4. A URBRE conservará evidências adequadas do aceite, incluindo data, hora, identificação da conta e versão do documento.
 
 3.5. A aceitação não representa renúncia a direitos assegurados pela legislação brasileira.
 
@@ -82,7 +82,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 4.3. O usuário compromete-se a fornecer informações verdadeiras, atualizadas e pertencentes a si.
 
-4.4. A KAVRO poderá estabelecer verificações adicionais, proporcionais à finalidade e ao risco da operação.
+4.4. A URBRE poderá estabelecer verificações adicionais, proporcionais à finalidade e ao risco da operação.
 
 4.5. A criação de uma conta não garante disponibilidade imediata de motoristas ou serviços.
 
@@ -96,7 +96,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 5.4. Havendo suspeita de acesso não autorizado, o passageiro deverá comunicar imediatamente o ocorrido pelo canal de suporte.
 
-5.5. A KAVRO poderá exigir confirmação adicional de identidade para impedir fraudes ou recuperar contas comprometidas.
+5.5. A URBRE poderá exigir confirmação adicional de identidade para impedir fraudes ou recuperar contas comprometidas.
 
 5.6. A plataforma deverá manter controles adequados para reduzir riscos de acessos indevidos.
 
@@ -122,14 +122,14 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 7.5. O passageiro deverá acompanhar as informações exibidas no aplicativo e apresentar-se no ponto de embarque combinado.
 
-7.6. A KAVRO poderá impedir solicitações que apresentem risco relevante, inconsistência técnica ou descumprimento legal, mediante critérios objetivos.
+7.6. A URBRE poderá impedir solicitações que apresentem risco relevante, inconsistência técnica ou descumprimento legal, mediante critérios objetivos.
 
 ### CLÁUSULA 8 — CATEGORIAS DE TRANSPORTE
 
 8.1. A plataforma poderá disponibilizar categorias como:
-- KAVRO GO.
-- KAVRO PLUS.
-- KAVRO EXEC.
+- URBRE GO.
+- URBRE PLUS.
+- URBRE EXEC.
 
 8.2. Cada categoria poderá possuir requisitos específicos de veículo, conforto e tarifas.
 
@@ -167,7 +167,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 10.2. O tempo de chegada poderá variar devido ao trânsito, condições climáticas, bloqueios de vias, acidentes e outros fatores.
 
-10.3. A KAVRO deverá informar alterações relevantes identificadas pelo sistema, quando tecnicamente possível.
+10.3. A URBRE deverá informar alterações relevantes identificadas pelo sistema, quando tecnicamente possível.
 
 10.4. O passageiro poderá comunicar atrasos excessivos e solicitar assistência ou cancelamento conforme as regras aplicáveis.
 
@@ -190,7 +190,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 11.4. O aplicativo poderá disponibilizar mecanismos adicionais de confirmação, como código de segurança ou PIN da viagem.
 
-11.5. A KAVRO deverá manter procedimentos para analisar denúncias de utilização irregular de contas ou veículos.
+11.5. A URBRE deverá manter procedimentos para analisar denúncias de utilização irregular de contas ou veículos.
 
 ### CLÁUSULA 12 — EMBARQUE E DESEMBARQUE
 
@@ -216,11 +216,11 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 13.5. Desvios injustificados poderão ser denunciados pelo passageiro.
 
-13.6. Quando houver divergência relevante sobre o percurso, a KAVRO deverá oferecer mecanismo de análise e contestação.
+13.6. Quando houver divergência relevante sobre o percurso, a URBRE deverá oferecer mecanismo de análise e contestação.
 
 ### CLÁUSULA 14 — PAGAMENTO POR CARTÃO DE CRÉDITO
 
-14.1. A KAVRO poderá disponibilizar pagamento por cartão de crédito integrado ao aplicativo.
+14.1. A URBRE poderá disponibilizar pagamento por cartão de crédito integrado ao aplicativo.
 
 14.2. Nesta modalidade, serão aceites apenas pagamentos à vista, sem parcelamento, enquanto essa condição comercial estiver vigente.
 
@@ -234,7 +234,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 14.7. O processamento deverá observar padrões de segurança aplicáveis aos dados de cartão.
 
-14.8. A KAVRO não deverá armazenar diretamente códigos de segurança ou dados completos de cartões quando o processamento utilizar tokenização pelo gateway.
+14.8. A URBRE não deverá armazenar diretamente códigos de segurança ou dados completos de cartões quando o processamento utilizar tokenização pelo gateway.
 
 14.9. Cobranças duplicadas ou indevidas estarão sujeitas a investigação e correção.
 
@@ -278,7 +278,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 17.5. O usuário terá acesso a canal de contestação e regularização.
 
-17.6. A KAVRO deverá evitar cobranças duplicadas decorrentes de tentativas repetidas de processamento.
+17.6. A URBRE deverá evitar cobranças duplicadas decorrentes de tentativas repetidas de processamento.
 
 ### CLÁUSULA 18 — CANCELAMENTO DE CORRIDAS
 
@@ -294,7 +294,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 18.6. O usuário poderá contestar qualquer taxa de cancelamento.
 
-18.7. A KAVRO deverá disponibilizar o motivo e a discriminação de valores cobrados.
+18.7. A URBRE deverá disponibilizar o motivo e a discriminação de valores cobrados.
 
 ### CLÁUSULA 19 — TEMPO DE ESPERA
 
@@ -333,7 +333,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 ### CLÁUSULA 21 — CUPÕES, PROMOÇÕES E DESCONTOS
 
-21.1. A KAVRO poderá oferecer promoções, campanhas, cupões e créditos promocionais.
+21.1. A URBRE poderá oferecer promoções, campanhas, cupões e créditos promocionais.
 
 21.2. Cada promoção deverá apresentar suas regras, período de vigência e eventuais restrições de utilização.
 
@@ -379,13 +379,13 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 23.2. O descumprimento poderá justificar medidas proporcionais de segurança, inclusive restrição temporária da conta.
 
-23.3. A KAVRO deverá assegurar canais de defesa e contestação adequados.
+23.3. A URBRE deverá assegurar canais de defesa e contestação adequados.
 
 ### CLÁUSULA 24 — SEGURANÇA DOS PASSAGEIROS
 
 24.1. A segurança constitui condição essencial para a operação da plataforma.
 
-24.2. A KAVRO deverá manter procedimentos compatíveis com seu modelo operacional para verificação e acompanhamento dos motoristas.
+24.2. A URBRE deverá manter procedimentos compatíveis com seu modelo operacional para verificação e acompanhamento dos motoristas.
 
 24.3. Poderão ser disponibilizados mecanismos como:
 - Identificação do motorista e veículo.
@@ -400,7 +400,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 24.5. Em caso de emergência, o utilizador deverá procurar imediatamente os serviços públicos competentes, sem depender exclusivamente do suporte do aplicativo.
 
-24.6. A KAVRO deverá apurar denúncias relacionadas a ameaças, violência e riscos relevantes, observando a legislação.
+24.6. A URBRE deverá apurar denúncias relacionadas a ameaças, violência e riscos relevantes, observando a legislação.
 
 ### CLÁUSULA 25 — ACIDENTES E INCIDENTES
 
@@ -408,13 +408,13 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 25.2. O passageiro deverá procurar os serviços de emergência quando necessário.
 
-25.3. O incidente poderá ser comunicado à KAVRO pelos canais oficiais.
+25.3. O incidente poderá ser comunicado à URBRE pelos canais oficiais.
 
 25.4. A plataforma deverá disponibilizar procedimento para registo, acompanhamento e encaminhamento das informações pertinentes.
 
 25.5. A responsabilidade por danos será apurada conforme a legislação, as circunstâncias do caso e as responsabilidades legalmente atribuíveis aos envolvidos.
 
-25.6. A existência de motoristas parceiros não constitui, por si só, exclusão automática de responsabilidade da KAVRO.
+25.6. A existência de motoristas parceiros não constitui, por si só, exclusão automática de responsabilidade da URBRE.
 
 25.7. Informações relativas a eventuais seguros, coberturas, limites e formas de acionamento deverão ser fornecidas com transparência.
 
@@ -428,13 +428,13 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 26.4. Deverão ser respeitadas as normas relativas a dispositivos de retenção infantil, quando aplicáveis.
 
-26.5. A KAVRO deverá considerar o melhor interesse de crianças e adolescentes nas funcionalidades e operações que possam envolvê-los.
+26.5. A URBRE deverá considerar o melhor interesse de crianças e adolescentes nas funcionalidades e operações que possam envolvê-los.
 
 26.6. Eventuais ferramentas específicas para menores dependerão de condições próprias de identificação, autorização, supervisão e privacidade.
 
 ### CLÁUSULA 27 — ACESSIBILIDADE E NÃO DISCRIMINAÇÃO
 
-27.1. A KAVRO deverá adotar medidas para proporcionar atendimento compatível com as normas de acessibilidade e os direitos das pessoas com deficiência.
+27.1. A URBRE deverá adotar medidas para proporcionar atendimento compatível com as normas de acessibilidade e os direitos das pessoas com deficiência.
 
 27.2. É proibida a discriminação de passageiros por características pessoais protegidas por lei.
 
@@ -448,7 +448,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 28.1. O transporte de bagagens deverá observar a capacidade e as condições de segurança do veículo.
 
-28.2. A KAVRO poderá estabelecer regras para volumes excessivos, cargas incompatíveis ou objetos perigosos.
+28.2. A URBRE poderá estabelecer regras para volumes excessivos, cargas incompatíveis ou objetos perigosos.
 
 28.3. O transporte de animais de companhia deverá obedecer às condições da categoria e à política específica publicada, sem prejuízo dos direitos legalmente protegidos.
 
@@ -460,13 +460,13 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 29.1. Caso o passageiro esqueça algum objeto no veículo, poderá comunicar o ocorrido pelo aplicativo.
 
-29.2. A KAVRO poderá disponibilizar procedimento para facilitar o contacto com o motorista e organizar a eventual devolução.
+29.2. A URBRE poderá disponibilizar procedimento para facilitar o contacto com o motorista e organizar a eventual devolução.
 
 29.3. A devolução dependerá da localização do objeto e das circunstâncias verificadas, sem prejuízo das obrigações legais aplicáveis.
 
 29.4. Caso haja cobrança por deslocamento adicional de devolução, ela deverá estar prevista de forma clara e ser legalmente admissível.
 
-29.5. A KAVRO não poderá excluir antecipadamente responsabilidades que lhe sejam atribuídas por lei.
+29.5. A URBRE não poderá excluir antecipadamente responsabilidades que lhe sejam atribuídas por lei.
 
 ### CLÁUSULA 30 — COMUNICAÇÃO ENTRE PASSAGEIRO E MOTORISTA
 
@@ -496,7 +496,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 - Objeto esquecido.
 - Outra ocorrência relevante.
 
-31.4. A KAVRO deverá manter procedimento de análise, resposta e registo das reclamações.
+31.4. A URBRE deverá manter procedimento de análise, resposta e registo das reclamações.
 
 31.5. Denúncias relacionadas a risco à segurança deverão receber tratamento prioritário conforme a gravidade.
 
@@ -514,7 +514,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 ### CLÁUSULA 33 — PRIVACIDADE E PROTEÇÃO DE DADOS
 
-33.1. A KAVRO poderá tratar dados necessários ao cadastro, funcionamento, pagamento e segurança das viagens.
+33.1. A URBRE poderá tratar dados necessários ao cadastro, funcionamento, pagamento e segurança das viagens.
 
 33.2. As categorias de dados poderão incluir:
 - Identificação e contacto.
@@ -532,7 +532,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 33.5. O passageiro poderá exercer seus direitos nos termos da LGPD.
 
-33.6. A KAVRO deverá implementar medidas técnicas e administrativas apropriadas para proteger informações pessoais.
+33.6. A URBRE deverá implementar medidas técnicas e administrativas apropriadas para proteger informações pessoais.
 
 33.7. O consentimento, quando necessário, deverá ser solicitado separadamente, de forma livre, informada e específica.
 
@@ -542,7 +542,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 34.2. As permissões de localização deverão observar as configurações do dispositivo e as finalidades informadas ao usuário.
 
-34.3. A KAVRO deverá evitar a recolha de localização contínua quando não for necessária ao funcionamento da funcionalidade autorizada.
+34.3. A URBRE deverá evitar a recolha de localização contínua quando não for necessária ao funcionamento da funcionalidade autorizada.
 
 34.4. O histórico poderá ser conservado pelos períodos necessários ao cumprimento de obrigações legais, resolução de conflitos, segurança e demais finalidades legítimas.
 
@@ -558,11 +558,11 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 35.4. O compartilhamento deverá ser limitado ao necessário e acompanhado de salvaguardas adequadas.
 
-35.5. A KAVRO não poderá comercializar dados pessoais de forma incompatível com a legislação e as finalidades informadas.
+35.5. A URBRE não poderá comercializar dados pessoais de forma incompatível com a legislação e as finalidades informadas.
 
 ### CLÁUSULA 36 — BLOQUEIO E SUSPENSÃO DE CONTAS
 
-36.1. A KAVRO poderá estabelecer medidas proporcionais para proteger a plataforma e seus utilizadores.
+36.1. A URBRE poderá estabelecer medidas proporcionais para proteger a plataforma e seus utilizadores.
 
 36.2. Poderão justificar restrições:
 - Fraude comprovada ou indícios relevantes de fraude.
@@ -597,7 +597,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 38.1. A plataforma poderá passar por atualizações, manutenção e interrupções técnicas.
 
-38.2. A KAVRO deverá adotar medidas razoáveis de continuidade, segurança e recuperação de serviços.
+38.2. A URBRE deverá adotar medidas razoáveis de continuidade, segurança e recuperação de serviços.
 
 38.3. Quando uma falha afetar corrida ou pagamento, deverão existir mecanismos apropriados de suporte e correção.
 
@@ -609,7 +609,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 39.2. O passageiro poderá ser responsabilizado por danos que lhe sejam juridicamente imputáveis.
 
-39.3. A KAVRO responderá pelos danos e falhas que lhe forem legalmente atribuídos, conforme as circunstâncias de cada caso.
+39.3. A URBRE responderá pelos danos e falhas que lhe forem legalmente atribuídos, conforme as circunstâncias de cada caso.
 
 39.4. Nenhuma cláusula deste documento poderá ser utilizada para afastar antecipadamente direitos indisponíveis ou obrigações legais de reparação.
 
@@ -617,7 +617,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 ### CLÁUSULA 40 — ALTERAÇÕES DOS TERMOS
 
-40.1. A KAVRO poderá atualizar estes Termos para adequação legal, segurança, melhorias operacionais ou alterações no funcionamento do serviço.
+40.1. A URBRE poderá atualizar estes Termos para adequação legal, segurança, melhorias operacionais ou alterações no funcionamento do serviço.
 
 40.2. Alterações relevantes deverão ser comunicadas de forma clara.
 
@@ -629,7 +629,7 @@ Situação: Documento em desenvolvimento. Não publicar antes da conclusão das 
 
 ### CLÁUSULA 41 — ATENDIMENTO E RESOLUÇÃO DE CONFLITOS
 
-41.1. A KAVRO deverá disponibilizar canais de atendimento e de resolução de reclamações.
+41.1. A URBRE deverá disponibilizar canais de atendimento e de resolução de reclamações.
 
 41.2. O utilizador poderá solicitar informações sobre corridas, cobranças, segurança, dados pessoais e funcionamento da plataforma.
 

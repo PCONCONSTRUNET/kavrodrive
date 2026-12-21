@@ -86,7 +86,7 @@ export const DriverOnboardingStatusCard: React.FC<DriverOnboardingStatusCardProp
     hasVehicleAndCrlv &&
     hasPayoutData;
 
-  // As 5 etapas principais do Painel "Meu cadastro — KAVRO DRIVE" (conforme imagem 2) + Categorias e Recebimento
+  // As 5 etapas principais do Painel "Meu cadastro — URBRE" (conforme imagem 2) + Categorias e Recebimento
   const checklistItems: Array<{
     id: string;
     label: string;
@@ -196,7 +196,7 @@ export const DriverOnboardingStatusCard: React.FC<DriverOnboardingStatusCardProp
         textAlign: 'left',
         boxShadow: '0 10px 30px rgba(0, 0, 0, 0.35)'
       }}>
-        {/* Cabeçalho: Meu cadastro — KAVRO DRIVE + Badge */}
+        {/* Cabeçalho: Meu cadastro — URBRE + Badge */}
         <div style={{
           display: 'flex',
           alignItems: 'center',
@@ -205,7 +205,7 @@ export const DriverOnboardingStatusCard: React.FC<DriverOnboardingStatusCardProp
           marginBottom: 14
         }}>
           <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#F8FAFC', letterSpacing: '-0.01em' }}>
-            Meu cadastro — KAVRO DRIVE
+            Meu cadastro — URBRE
           </div>
 
           <span style={{
@@ -310,9 +310,9 @@ export const DriverOnboardingStatusCard: React.FC<DriverOnboardingStatusCardProp
                       fontWeight: 700,
                       padding: '2px 7px',
                       borderRadius: 6,
-                      backgroundColor: 'rgba(118, 216, 0, 0.14)',
-                      border: '1px solid rgba(118, 216, 0, 0.35)',
-                      color: '#76D800'
+                      backgroundColor: 'rgba(10, 108, 255, 0.14)',
+                      border: '1px solid rgba(10, 108, 255, 0.35)',
+                      color: '#0A6CFF'
                     }}>
                       Preencher
                     </span>
@@ -342,7 +342,7 @@ export const DriverOnboardingStatusCard: React.FC<DriverOnboardingStatusCardProp
             color: '#F8FAFC',
             marginBottom: 14
           }}>
-            Fluxo de habilitação do motorista KAVRO DRIVE
+            Fluxo de habilitação do motorista URBRE
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
@@ -358,8 +358,8 @@ export const DriverOnboardingStatusCard: React.FC<DriverOnboardingStatusCardProp
                       justifyContent: 'space-between',
                       padding: '7px 10px',
                       borderRadius: 10,
-                      backgroundColor: isCurrent ? 'rgba(118, 216, 0, 0.1)' : 'transparent',
-                      border: isCurrent ? '1px solid rgba(118, 216, 0, 0.35)' : '1px solid transparent',
+                      backgroundColor: isCurrent ? 'rgba(10, 108, 255, 0.1)' : 'transparent',
+                      border: isCurrent ? '1px solid rgba(10, 108, 255, 0.35)' : '1px solid transparent',
                       cursor: onSelectStep ? 'pointer' : 'default',
                       transition: 'all 0.15s ease'
                     }}
@@ -372,7 +372,7 @@ export const DriverOnboardingStatusCard: React.FC<DriverOnboardingStatusCardProp
                         backgroundColor: f.done
                           ? 'rgba(16, 185, 129, 0.2)'
                           : isCurrent
-                            ? '#76D800'
+                            ? '#0A6CFF'
                             : '#1E293B',
                         border: f.done
                           ? '1px solid rgba(16, 185, 129, 0.5)'
@@ -406,7 +406,7 @@ export const DriverOnboardingStatusCard: React.FC<DriverOnboardingStatusCardProp
                     <span style={{
                       fontSize: '0.68rem',
                       fontWeight: 700,
-                      color: f.done ? '#10B981' : f.inAnalysis ? '#F59E0B' : isCurrent ? '#76D800' : '#64748B'
+                      color: f.done ? '#10B981' : f.inAnalysis ? '#F59E0B' : isCurrent ? '#0A6CFF' : '#64748B'
                     }}>
                       {f.done ? 'Concluído' : f.inAnalysis ? 'Em análise' : isCurrent ? 'Etapa atual' : ''}
                     </span>

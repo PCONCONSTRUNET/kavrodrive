@@ -932,7 +932,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
       financePeriod === 'semanal' ? 'Semanal (Últimos 7 Dias)' :
       financePeriod === 'mensal' ? `Mensal (${financeMonthLabel})` : 'Todo o Histórico';
 
-    const text = `📊 *RELATÓRIO FINANCEIRO - KAVRO DRIVE* 🚀\n\n` +
+    const text = `📊 *RELATÓRIO FINANCEIRO - URBRE* 🚀\n\n` +
       `📅 *Período:* ${periodLabel}\n` +
       `━━━━━━━━━━━━━━━━━━━━\n` +
       `💰 *Receita Bruta Total:* R$ ${financeStats.totalRev.toFixed(2)}\n` +
@@ -947,7 +947,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
       `💳 *PIX:* R$ ${financeStats.pixRev.toFixed(2)} (${financeStats.pixPct}%)\n` +
       `💳 *Cartão:* R$ ${financeStats.cardRev.toFixed(2)} (${financeStats.cardPct}%)\n` +
       `💵 *Dinheiro:* R$ ${financeStats.cashRev.toFixed(2)} (${financeStats.cashPct}%)\n\n` +
-      `_Kavro Drive • Painel Financeiro do Motorista_`;
+      `_Urbre • Painel Financeiro do Motorista_`;
 
     window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`, '_blank');
   };
@@ -1155,7 +1155,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
               paddingBottom: 10
             }}>
               <div>
-                <h3 style={{ fontSize: '1.02rem', fontWeight: 900, color: '#121A21', margin: 0 }}>
+                <h3 style={{ fontSize: '1.02rem', fontWeight: 900, color: '#0A2358', margin: 0 }}>
                   {editingExpenseId
                     ? (newTransactionType === 'entrada' ? 'Editar Entrada' : 'Editar Saída')
                     : (newTransactionType === 'entrada' ? 'Nova Entrada' : 'Nova Saída')}
@@ -1291,7 +1291,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     style={{
                       fontSize: '1.75rem',
                       fontWeight: 900,
-                      color: '#121A21',
+                      color: '#0A2358',
                       border: 'none',
                       background: 'transparent',
                       outline: 'none',
@@ -1324,8 +1324,8 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                         style={{
                           padding: '7px 4px',
                           borderRadius: 10,
-                          border: isSelected ? '2px solid #121A21' : '1px solid #E2E8F0',
-                          backgroundColor: isSelected ? '#121A21' : '#F8FAFC',
+                          border: isSelected ? '2px solid #0A2358' : '1px solid #E2E8F0',
+                          backgroundColor: isSelected ? '#0A2358' : '#F8FAFC',
                           color: isSelected ? '#FFFFFF' : '#334155',
                           fontSize: '0.72rem',
                           fontWeight: isSelected ? 800 : 600,
@@ -1365,7 +1365,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     border: '1.5px solid #CBD5E1',
                     fontSize: '0.82rem',
                     fontWeight: 700,
-                    color: '#121A21',
+                    color: '#0A2358',
                     outline: 'none',
                     boxSizing: 'border-box'
                   }}
@@ -1429,7 +1429,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     border: '1.5px solid #CBD5E1',
                     fontSize: '0.84rem',
                     fontWeight: 600,
-                    color: '#121A21',
+                    color: '#0A2358',
                     outline: 'none',
                     boxSizing: 'border-box'
                   }}
@@ -1454,7 +1454,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                       border: '1.5px solid #CBD5E1',
                       fontSize: '0.82rem',
                       fontWeight: 600,
-                      color: '#121A21',
+                      color: '#0A2358',
                       outline: 'none',
                       boxSizing: 'border-box'
                     }}
@@ -1476,7 +1476,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                       border: '1.5px solid #CBD5E1',
                       fontSize: '0.82rem',
                       fontWeight: 600,
-                      color: '#121A21',
+                      color: '#0A2358',
                       outline: 'none',
                       boxSizing: 'border-box'
                     }}
@@ -1712,8 +1712,8 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                   style={{
                     padding: '11px',
                     borderRadius: 12,
-                    backgroundColor: '#76D800',
-                    color: '#121A21',
+                    backgroundColor: '#0A6CFF',
+                    color: '#FFFFFF',
                     border: 'none',
                     fontWeight: 800,
                     fontSize: '0.82rem',
@@ -1802,7 +1802,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
               backgroundColor: '#0B0F19'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <img src="/logo-horizontal-white.png" alt="KAVRO DRIVE" style={{ height: 24, width: 'auto', objectFit: 'contain' }} />
+                <img src="/logo-horizontal-white.png" alt="URBRE" style={{ height: 24, width: 'auto', objectFit: 'contain' }} />
               </div>
 
               {isMobileDrawer && (
@@ -1853,7 +1853,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                           padding: '9px 12px',
                           borderRadius: 7,
                           border: 'none',
-                          borderLeft: isSelected ? '3px solid #76D800' : '3px solid transparent',
+                          borderLeft: isSelected ? '3px solid #0A6CFF' : '3px solid transparent',
                           backgroundColor: isSelected ? '#1E293B' : 'transparent',
                           color: isSelected ? '#FFFFFF' : '#94A3B8',
                           fontWeight: isSelected ? 600 : 500,
@@ -1957,7 +1957,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
               alignItems: 'center',
               justifyContent: 'space-between'
             }}>
-              <span>Kavro Drive</span>
+              <span>Urbre</span>
               <span style={{ color: '#94A3B8', fontWeight: 500 }}>Admin Master</span>
             </div>
           </>
@@ -2059,7 +2059,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
               </span>
             </div>
 
-            {/* Centro Absoluto no Mobile: Logo Oficial KAVRO DRIVE */}
+            {/* Centro Absoluto no Mobile: Logo Oficial URBRE */}
             <div
               className="admin-mobile-center-logo"
               style={{
@@ -2075,7 +2075,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             >
               <img
                 src="/logo-horizontal.png"
-                alt="KAVRO DRIVE"
+                alt="URBRE"
                 style={{
                   height: 24,
                   width: 'auto',
@@ -2181,12 +2181,12 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
               gridTemplateColumns: 'repeat(2, 1fr)',
               gap: 10
             }}>
-              <div className="card-glass" style={{ padding: '12px 14px', borderLeft: '4px solid #76D800' }}>
+              <div className="card-glass" style={{ padding: '12px 14px', borderLeft: '4px solid #0A6CFF' }}>
                 <div style={{ fontSize: '0.72rem', color: '#64748B', fontWeight: 700, textTransform: 'uppercase' }}>Hoje</div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#121A21', marginTop: 2 }}>
+                <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#0A2358', marginTop: 2 }}>
                   {todayRides.length}
                 </div>
-                <div style={{ fontSize: '0.68rem', color: '#65BE00', fontWeight: 700 }}>
+                <div style={{ fontSize: '0.68rem', color: '#0856CC', fontWeight: 700 }}>
                   {todayRides.filter(r => r.status === 'confirmada').length} confirmadas
                 </div>
               </div>
@@ -2201,7 +2201,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
 
               <div className="card-glass" style={{ padding: '12px 14px', borderLeft: '4px solid #3B82F6' }}>
                 <div style={{ fontSize: '0.72rem', color: '#64748B', fontWeight: 700, textTransform: 'uppercase' }}>Amanhã</div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#121A21', marginTop: 2 }}>
+                <div style={{ fontSize: '1.45rem', fontWeight: 900, color: '#0A2358', marginTop: 2 }}>
                   {tomorrowRides.length}
                 </div>
                 <div style={{ fontSize: '0.68rem', color: '#3B82F6', fontWeight: 700 }}>Programadas</div>
@@ -2219,7 +2219,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             {/* Filtros e Barra de Ações */}
             <div className="card-glass" style={{ padding: '12px 18px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <span style={{ fontSize: '0.85rem', fontWeight: 700, color: '#121A21' }}>Filtrar por data:</span>
+                <span style={{ fontSize: '0.85rem', fontWeight: 700, color: '#0A2358' }}>Filtrar por data:</span>
                 <input
                   type="date"
                   value={filterDate}
@@ -2242,7 +2242,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
               </div>
 
               <div style={{ fontSize: '0.82rem', color: '#64748B' }}>
-                Mostrando <strong style={{ color: '#121A21' }}>{displayedRides.length}</strong> corridas
+                Mostrando <strong style={{ color: '#0A2358' }}>{displayedRides.length}</strong> corridas
               </div>
             </div>
 
@@ -2278,7 +2278,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                         borderRadius: 20,
                         border: '1.5px solid #E2E8F0',
                         borderLeft: `5px solid ${statusInfo.stripe}`,
-                        boxShadow: '0 4px 20px rgba(18, 26, 33, 0.05)',
+                        boxShadow: '0 4px 20px rgba(10, 35, 88, 0.05)',
                         overflow: 'hidden',
                         position: 'relative',
                         transition: 'all 0.2s ease'
@@ -2296,8 +2296,8 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                               display: 'inline-flex',
                               alignItems: 'center',
                               gap: 6,
-                              backgroundColor: '#121A21',
-                              color: '#76D800',
+                              backgroundColor: '#0A2358',
+                              color: '#0A6CFF',
                               padding: '5px 12px',
                               borderRadius: 10,
                               fontWeight: 900,
@@ -2305,7 +2305,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                               letterSpacing: '0.04em',
                               boxShadow: '0 2px 6px rgba(0,0,0,0.1)'
                             }}>
-                              <Sparkles size={13} color="#76D800" />
+                              <Sparkles size={13} color="#0A6CFF" />
                               <span>{rideCode}</span>
                             </div>
 
@@ -2344,7 +2344,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                           {/* Preço e Forma de Pagamento */}
                           <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                             <div style={{ textAlign: 'right', display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 4 }}>
-                              <div style={{ fontSize: '1.35rem', fontWeight: 900, color: '#121A21', letterSpacing: '-0.02em' }}>
+                              <div style={{ fontSize: '1.35rem', fontWeight: 900, color: '#0A2358', letterSpacing: '-0.02em' }}>
                                 R$ {ride.totalPrice.toFixed(2)}
                               </div>
                               <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
@@ -2381,8 +2381,8 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 width: 38,
                                 height: 38,
                                 borderRadius: '50%',
-                                backgroundColor: '#121A21',
-                                color: '#76D800',
+                                backgroundColor: '#0A2358',
+                                color: '#0A6CFF',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
@@ -2461,16 +2461,16 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                               display: 'inline-flex',
                               alignItems: 'center',
                               gap: 5,
-                              backgroundColor: '#121A21',
+                              backgroundColor: '#0A2358',
                               color: '#FFFFFF',
                               padding: '4px 9px',
                               borderRadius: 8,
                               fontSize: '0.78rem',
                               fontWeight: 800
                             }}>
-                              <Calendar size={13} color="#76D800" />
+                              <Calendar size={13} color="#0A6CFF" />
                               <span>{ride.date.split('-').reverse().join('/')}</span>
-                              <span style={{ color: '#76D800', fontWeight: 900 }}>{ride.time}</span>
+                              <span style={{ color: '#0A6CFF', fontWeight: 900 }}>{ride.time}</span>
                             </span>
 
                             <span style={{
@@ -2575,12 +2575,12 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 width: 14,
                                 height: 14,
                                 borderRadius: '50%',
-                                backgroundColor: '#76D800',
+                                backgroundColor: '#0A6CFF',
                                 border: '2.5px solid #FFFFFF',
-                                boxShadow: '0 0 0 1.5px #76D800',
+                                boxShadow: '0 0 0 1.5px #0A6CFF',
                                 flexShrink: 0
                               }} />
-                              <div style={{ flex: 1, minWidth: 0, fontSize: '0.84rem', color: '#121A21' }}>
+                              <div style={{ flex: 1, minWidth: 0, fontSize: '0.84rem', color: '#0A2358' }}>
                                 <span style={{ fontSize: '0.68rem', fontWeight: 800, color: '#4D9400', textTransform: 'uppercase', marginRight: 6 }}>
                                   Embarque:
                                 </span>
@@ -2599,12 +2599,12 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 width: 14,
                                 height: 14,
                                 borderRadius: '50%',
-                                backgroundColor: '#121A21',
+                                backgroundColor: '#0A2358',
                                 border: '2.5px solid #FFFFFF',
-                                boxShadow: '0 0 0 1.5px #121A21',
+                                boxShadow: '0 0 0 1.5px #0A2358',
                                 flexShrink: 0
                               }} />
-                              <div style={{ flex: 1, minWidth: 0, fontSize: '0.84rem', color: '#121A21' }}>
+                              <div style={{ flex: 1, minWidth: 0, fontSize: '0.84rem', color: '#0A2358' }}>
                                 <span style={{ fontSize: '0.68rem', fontWeight: 800, color: '#64748B', textTransform: 'uppercase', marginRight: 6 }}>
                                   Destino:
                                 </span>
@@ -2624,7 +2624,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                               alignItems: 'flex-start',
                               gap: 6
                             }}>
-                              <strong style={{ color: '#121A21' }}>Obs:</strong>
+                              <strong style={{ color: '#0A2358' }}>Obs:</strong>
                               <span>{ride.notes}</span>
                             </div>
                           )}
@@ -2657,7 +2657,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 gap: 6,
                                 height: 40,
                                 borderRadius: 12,
-                                backgroundColor: '#121A21',
+                                backgroundColor: '#0A2358',
                                 color: '#FFFFFF',
                                 fontSize: '0.8rem',
                                 fontWeight: 700,
@@ -2665,7 +2665,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 boxShadow: '0 2px 6px rgba(0,0,0,0.08)'
                               }}
                             >
-                              <ExternalLink size={14} color="#76D800" />
+                              <ExternalLink size={14} color="#0A6CFF" />
                               <span>Google Maps</span>
                             </a>
 
@@ -2834,7 +2834,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                     width: '100%'
                                   }}
                                 >
-                                  <Play size={15} fill="#121A21" />
+                                  <Play size={15} fill="#0A2358" />
                                   <span>Iniciar Corrida (GPS)</span>
                                 </button>
                               </div>
@@ -2885,17 +2885,17 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                     alignItems: 'center',
                                     justifyContent: 'center',
                                     gap: 6,
-                                    backgroundColor: '#121A21',
-                                    color: '#76D800',
+                                    backgroundColor: '#0A2358',
+                                    color: '#0A6CFF',
                                     borderRadius: 12,
                                     fontSize: '0.86rem',
                                     fontWeight: 800,
-                                    border: '1.5px solid #76D800',
+                                    border: '1.5px solid #0A6CFF',
                                     cursor: 'pointer',
-                                    boxShadow: '0 3px 10px rgba(118, 216, 0, 0.25)'
+                                    boxShadow: '0 3px 10px rgba(10, 108, 255, 0.25)'
                                   }}
                                 >
-                                  <Navigation size={15} color="#76D800" />
+                                  <Navigation size={15} color="#0A6CFF" />
                                   <span>Abrir GPS ao Vivo</span>
                                 </button>
                               </div>
@@ -2921,16 +2921,16 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                     alignItems: 'center',
                                     justifyContent: 'center',
                                     gap: 6,
-                                    backgroundColor: '#121A21',
-                                    color: '#76D800',
+                                    backgroundColor: '#0A2358',
+                                    color: '#0A6CFF',
                                     borderRadius: 12,
                                     fontSize: '0.82rem',
                                     fontWeight: 800,
-                                    border: '1.5px solid #76D800',
+                                    border: '1.5px solid #0A6CFF',
                                     cursor: 'pointer'
                                   }}
                                 >
-                                  <Navigation size={14} color="#76D800" />
+                                  <Navigation size={14} color="#0A6CFF" />
                                   <span>Abrir GPS</span>
                                 </button>
 
@@ -2981,7 +2981,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                     boxShadow: '0 3px 10px rgba(56, 189, 248, 0.25)'
                                   }}
                                 >
-                                  <Play size={14} color="#76D800" fill="#76D800" />
+                                  <Play size={14} color="#0A6CFF" fill="#0A6CFF" />
                                   <span>🎥 Auditoria GPS & Laudo ({rideCode})</span>
                                 </button>
                               </div>
@@ -3023,7 +3023,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             minHeight: 'calc(100vh - 120px)',
             width: '100%',
             padding: '16px 14px',
-            color: '#121A21',
+            color: '#0A2358',
             display: 'flex',
             flexDirection: 'column',
             gap: 14
@@ -3052,7 +3052,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     padding: '6px 14px',
                     borderRadius: 16,
                     backgroundColor: agendaSubTab === 'agenda' ? '#FFFFFF' : 'transparent',
-                    color: agendaSubTab === 'agenda' ? '#121A21' : '#64748B',
+                    color: agendaSubTab === 'agenda' ? '#0A2358' : '#64748B',
                     fontSize: '0.78rem',
                     fontWeight: agendaSubTab === 'agenda' ? 800 : 600,
                     border: 'none',
@@ -3128,8 +3128,8 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     width: 36,
                     height: 36,
                     borderRadius: 12,
-                    backgroundColor: isMonthCalendarOpen ? '#76D800' : '#F8FAFC',
-                    color: isMonthCalendarOpen ? '#121A21' : '#334155',
+                    backgroundColor: isMonthCalendarOpen ? '#0A6CFF' : '#F8FAFC',
+                    color: isMonthCalendarOpen ? '#0A2358' : '#334155',
                     border: '1px solid #CBD5E1',
                     display: 'flex',
                     alignItems: 'center',
@@ -3150,9 +3150,9 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     width: 36,
                     height: 36,
                     borderRadius: 12,
-                    backgroundColor: agendaViewHours === '24h' ? 'rgba(118, 216, 0, 0.18)' : '#F8FAFC',
+                    backgroundColor: agendaViewHours === '24h' ? 'rgba(10, 108, 255, 0.18)' : '#F8FAFC',
                     color: agendaViewHours === '24h' ? '#15803D' : '#334155',
-                    border: agendaViewHours === '24h' ? '1.5px solid #76D800' : '1px solid #CBD5E1',
+                    border: agendaViewHours === '24h' ? '1.5px solid #0A6CFF' : '1px solid #CBD5E1',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -3184,7 +3184,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                   borderRadius: '50%',
                   backgroundColor: '#F8FAFC',
                   border: '1px solid #E2E8F0',
-                  color: '#121A21',
+                  color: '#0A2358',
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
@@ -3199,7 +3199,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                 <div style={{
                   fontSize: '1.3rem',
                   fontWeight: 900,
-                  color: '#121A21',
+                  color: '#0A2358',
                   letterSpacing: '-0.02em',
                   lineHeight: 1.2
                 }}>
@@ -3244,7 +3244,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                   borderRadius: '50%',
                   backgroundColor: '#F8FAFC',
                   border: '1px solid #E2E8F0',
-                  color: '#121A21',
+                  color: '#0A2358',
                   cursor: 'pointer',
                   display: 'flex',
                   alignItems: 'center',
@@ -3356,7 +3356,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     ◀ Mês Anterior
                   </button>
 
-                  <span style={{ fontSize: '0.9rem', fontWeight: 800, color: '#121A21' }}>
+                  <span style={{ fontSize: '0.9rem', fontWeight: 800, color: '#0A2358' }}>
                     {monthGridData.title}
                   </span>
 
@@ -3411,19 +3411,19 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                           height: 38,
                           borderRadius: 10,
                           border: cell.isSelected
-                            ? '2px solid #76D800'
+                            ? '2px solid #0A6CFF'
                             : cell.isToday
                             ? '1.5px solid #475569'
                             : '1px solid #E2E8F0',
                           backgroundColor: cell.isSelected
-                            ? '#76D800'
+                            ? '#0A6CFF'
                             : cell.isToday
                             ? '#EFF6FF'
                             : '#FFFFFF',
                           color: cell.isSelected
-                            ? '#121A21'
+                            ? '#0A2358'
                             : cell.isCurrentMonth
-                            ? '#121A21'
+                            ? '#0A2358'
                             : '#94A3B8',
                           fontWeight: cell.isSelected || cell.isToday ? 900 : 600,
                           fontSize: '0.82rem',
@@ -3433,7 +3433,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                           justifyContent: 'center',
                           cursor: 'pointer',
                           position: 'relative',
-                          boxShadow: cell.isSelected ? '0 2px 8px rgba(118, 216, 0, 0.4)' : 'none'
+                          boxShadow: cell.isSelected ? '0 2px 8px rgba(10, 108, 255, 0.4)' : 'none'
                         }}
                       >
                         <span>{cell.dayNum}</span>
@@ -3442,7 +3442,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                             width: 5,
                             height: 5,
                             borderRadius: '50%',
-                            backgroundColor: cell.isSelected ? '#121A21' : '#10B981',
+                            backgroundColor: cell.isSelected ? '#0A2358' : '#10B981',
                             marginTop: 1
                           }} />
                         )}
@@ -3484,7 +3484,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                         🔒
                       </div>
                       <div>
-                        <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#121A21' }}>
+                        <div style={{ fontSize: '0.92rem', fontWeight: 800, color: '#0A2358' }}>
                           ➕ Bloquear Horários Livres (Toque para Bloquear)
                         </div>
                         <div style={{ fontSize: '0.73rem', color: '#64748B' }}>
@@ -3532,7 +3532,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                         border: '1px solid #CBD5E1',
                         fontSize: '0.82rem',
                         fontWeight: 700,
-                        color: '#121A21'
+                        color: '#0A2358'
                       }}
                     />
                     <button
@@ -3672,7 +3672,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                      <span style={{ fontSize: '0.92rem', fontWeight: 800, color: '#121A21' }}>
+                      <span style={{ fontSize: '0.92rem', fontWeight: 800, color: '#0A2358' }}>
                         🔒 Horários Bloqueados Manualmente
                       </span>
                       <span style={{
@@ -3793,7 +3793,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                 {/* 3. HORÁRIOS OCUPADOS POR AGENDAMENTOS (AUTOMÁTICOS) */}
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 2 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                    <span style={{ fontSize: '0.92rem', fontWeight: 800, color: '#121A21' }}>
+                    <span style={{ fontSize: '0.92rem', fontWeight: 800, color: '#0A2358' }}>
                       🚗 Horários Ocupados por Agendamentos
                     </span>
                     <span style={{
@@ -3841,8 +3841,8 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                               <span style={{
-                                backgroundColor: '#121A21',
-                                color: '#76D800',
+                                backgroundColor: '#0A2358',
+                                color: '#0A6CFF',
                                 fontSize: '0.68rem',
                                 fontWeight: 900,
                                 padding: '2px 7px',
@@ -3850,7 +3850,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                               }}>
                                 {formatRideCode(ride)}
                               </span>
-                              <span style={{ fontSize: '0.94rem', fontWeight: 900, color: '#121A21' }}>
+                              <span style={{ fontSize: '0.94rem', fontWeight: 900, color: '#0A2358' }}>
                                 {ride.time} - {calculateEndTime(ride.time, ride.durationMin || 30)}
                               </span>
                               <span style={{
@@ -3884,7 +3884,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
 
                           {/* Dados do Passageiro e Rota */}
                           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                            <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#121A21' }}>
+                            <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#0A2358' }}>
                               👤 {ride.clientName}
                             </div>
                             <div style={{ fontSize: '0.74rem', color: '#64748B' }}>
@@ -3895,7 +3895,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                           <div style={{ fontSize: '0.74rem', color: '#64748B', display: 'flex', alignItems: 'center', gap: 4 }}>
                             <span>📍 {ride.origin.address.split(',')[0]}</span>
                             <span>➔</span>
-                            <span style={{ fontWeight: 600, color: '#121A21' }}>{ride.destination.address.split(',')[0]}</span>
+                            <span style={{ fontWeight: 600, color: '#0A2358' }}>{ride.destination.address.split(',')[0]}</span>
                           </div>
 
                           {/* Botões de Ação Direta + Liberar o Horário */}
@@ -3915,11 +3915,11 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 style={{
                                   padding: '6px 12px',
                                   borderRadius: 8,
-                                  backgroundColor: '#76D800',
-                                  border: '1px solid #65BE00',
+                                  backgroundColor: '#0A6CFF',
+                                  border: '1px solid #0856CC',
                                   fontSize: '0.74rem',
                                   fontWeight: 800,
-                                  color: '#121A21',
+                                  color: '#0A2358',
                                   cursor: 'pointer',
                                   display: 'inline-flex',
                                   alignItems: 'center',
@@ -3941,18 +3941,18 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 style={{
                                   padding: '6px 12px',
                                   borderRadius: 8,
-                                  backgroundColor: '#76D800',
-                                  border: '1px solid #65BE00',
+                                  backgroundColor: '#0A6CFF',
+                                  border: '1px solid #0856CC',
                                   fontSize: '0.74rem',
                                   fontWeight: 800,
-                                  color: '#121A21',
+                                  color: '#0A2358',
                                   cursor: 'pointer',
                                   display: 'inline-flex',
                                   alignItems: 'center',
                                   gap: 4
                                 }}
                               >
-                                <Play size={13} fill="#121A21" />
+                                <Play size={13} fill="#0A2358" />
                                 <span>Iniciar Corrida (GPS)</span>
                               </button>
                             )}
@@ -3964,18 +3964,18 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 style={{
                                   padding: '6px 12px',
                                   borderRadius: 8,
-                                  backgroundColor: '#121A21',
-                                  border: '1.5px solid #76D800',
+                                  backgroundColor: '#0A2358',
+                                  border: '1.5px solid #0A6CFF',
                                   fontSize: '0.74rem',
                                   fontWeight: 800,
-                                  color: '#76D800',
+                                  color: '#0A6CFF',
                                   cursor: 'pointer',
                                   display: 'inline-flex',
                                   alignItems: 'center',
                                   gap: 4
                                 }}
                               >
-                                <Navigation size={13} color="#76D800" />
+                                <Navigation size={13} color="#0A6CFF" />
                                 <span>Abrir GPS</span>
                               </button>
                             )}
@@ -4062,7 +4062,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                 flexDirection: 'column',
                 gap: 12
               }}>
-                <div style={{ fontSize: '0.94rem', fontWeight: 800, color: '#121A21' }}>
+                <div style={{ fontSize: '0.94rem', fontWeight: 800, color: '#0A2358' }}>
                   Configurações de Disponibilidade & Folga
                 </div>
                 <div style={{ fontSize: '0.78rem', color: '#64748B' }}>
@@ -4085,11 +4085,11 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                         style={{
                           padding: '9px 14px',
                           borderRadius: 10,
-                          backgroundColor: isSelected ? '#76D800' : '#FFFFFF',
-                          color: isSelected ? '#121A21' : '#334155',
+                          backgroundColor: isSelected ? '#0A6CFF' : '#FFFFFF',
+                          color: isSelected ? '#0A2358' : '#334155',
                           fontWeight: 800,
                           fontSize: '0.82rem',
-                          border: isSelected ? '1.5px solid #76D800' : '1px solid #CBD5E1',
+                          border: isSelected ? '1.5px solid #0A6CFF' : '1px solid #CBD5E1',
                           cursor: 'pointer',
                           boxShadow: '0 1px 3px rgba(0,0,0,0.05)'
                         }}
@@ -4147,7 +4147,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                           textAlign: 'right',
                           fontSize: '0.78rem',
                           fontWeight: 700,
-                          color: (isRideStart || isRideTransit) ? '#121A21' : '#64748B',
+                          color: (isRideStart || isRideTransit) ? '#0A2358' : '#64748B',
                           paddingTop: 11,
                           flexShrink: 0,
                           letterSpacing: '-0.02em'
@@ -4183,7 +4183,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                               {/* Linha 1: Horário Real com Duração Calculada, VIP / Status */}
                               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                                  <span style={{ fontSize: '0.88rem', fontWeight: 900, color: '#121A21' }}>
+                                  <span style={{ fontSize: '0.88rem', fontWeight: 900, color: '#0A2358' }}>
                                     {ride.time} - {calculateEndTime(ride.time, ride.durationMin || 30)}
                                   </span>
                                   <span style={{
@@ -4258,7 +4258,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
 
                               {/* Linha 2: Nome do Passageiro + Botão WhatsApp */}
                               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                                <span style={{ fontSize: '0.94rem', fontWeight: 800, color: '#121A21' }}>
+                                <span style={{ fontSize: '0.94rem', fontWeight: 800, color: '#0A2358' }}>
                                   {ride.clientName}
                                 </span>
 
@@ -4288,7 +4288,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                               <div style={{ fontSize: '0.74rem', color: '#64748B', display: 'flex', alignItems: 'center', gap: 4, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                                 <span style={{ color: '#475569' }}>{ride.origin.address.split(',')[0]}</span>
                                 <span>➔</span>
-                                <span style={{ color: '#121A21', fontWeight: 700 }}>{ride.destination.address.split(',')[0]}</span>
+                                <span style={{ color: '#0A2358', fontWeight: 700 }}>{ride.destination.address.split(',')[0]}</span>
                               </div>
 
                               {/* Linha 4: Preço em destaque e Botões Diretos de Aceitar / Iniciar / Concluir */}
@@ -4353,16 +4353,16 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                         style={{
                                           padding: '6px 12px',
                                           borderRadius: 8,
-                                          backgroundColor: '#76D800',
-                                          border: '1px solid #65BE00',
-                                          color: '#121A21',
+                                          backgroundColor: '#0A6CFF',
+                                          border: '1px solid #0856CC',
+                                          color: '#FFFFFF',
                                           fontSize: '0.74rem',
                                           fontWeight: 900,
                                           cursor: 'pointer',
                                           display: 'inline-flex',
                                           alignItems: 'center',
                                           gap: 4,
-                                          boxShadow: '0 2px 6px rgba(118, 216, 0, 0.25)'
+                                          boxShadow: '0 2px 6px rgba(10, 108, 255, 0.25)'
                                         }}
                                       >
                                         <Check size={13} strokeWidth={3} />
@@ -4401,19 +4401,19 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                         style={{
                                           padding: '6px 12px',
                                           borderRadius: 8,
-                                          backgroundColor: '#76D800',
-                                          border: '1px solid #65BE00',
-                                          color: '#121A21',
+                                          backgroundColor: '#0A6CFF',
+                                          border: '1px solid #0856CC',
+                                          color: '#FFFFFF',
                                           fontSize: '0.74rem',
                                           fontWeight: 900,
                                           cursor: 'pointer',
                                           display: 'inline-flex',
                                           alignItems: 'center',
                                           gap: 5,
-                                          boxShadow: '0 2px 6px rgba(118, 216, 0, 0.28)'
+                                          boxShadow: '0 2px 6px rgba(10, 108, 255, 0.28)'
                                         }}
                                       >
-                                        <Play size={12} fill="#121A21" />
+                                        <Play size={12} fill="#0A2358" />
                                         <span>Iniciar Corrida (GPS)</span>
                                       </button>
                                     </>
@@ -4427,9 +4427,9 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                         style={{
                                           padding: '6px 12px',
                                           borderRadius: 8,
-                                          backgroundColor: '#121A21',
-                                          border: '1.5px solid #76D800',
-                                          color: '#76D800',
+                                          backgroundColor: '#0A2358',
+                                          border: '1.5px solid #0A6CFF',
+                                          color: '#0A6CFF',
                                           fontSize: '0.74rem',
                                           fontWeight: 800,
                                           cursor: 'pointer',
@@ -4438,7 +4438,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                           gap: 4
                                         }}
                                       >
-                                        <Navigation size={12} color="#76D800" />
+                                        <Navigation size={12} color="#0A6CFF" />
                                         <span>Abrir GPS ao Vivo</span>
                                       </button>
                                       <button
@@ -4468,9 +4468,9 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                         style={{
                                           padding: '6px 12px',
                                           borderRadius: 8,
-                                          backgroundColor: '#121A21',
-                                          border: '1.5px solid #76D800',
-                                          color: '#76D800',
+                                          backgroundColor: '#0A2358',
+                                          border: '1.5px solid #0A6CFF',
+                                          color: '#0A6CFF',
                                           fontSize: '0.74rem',
                                           fontWeight: 800,
                                           cursor: 'pointer',
@@ -4479,7 +4479,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                           gap: 4
                                         }}
                                       >
-                                        <Navigation size={12} color="#76D800" />
+                                        <Navigation size={12} color="#0A6CFF" />
                                         <span>Abrir GPS</span>
                                       </button>
                                       <button
@@ -4555,9 +4555,9 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                     style={{
                                       padding: '5px 10px',
                                       borderRadius: 8,
-                                      backgroundColor: '#76D800',
-                                      border: '1px solid #65BE00',
-                                      color: '#121A21',
+                                      backgroundColor: '#0A6CFF',
+                                      border: '1px solid #0856CC',
+                                      color: '#FFFFFF',
                                       fontSize: '0.7rem',
                                       fontWeight: 800,
                                       cursor: 'pointer'
@@ -4573,9 +4573,9 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                     style={{
                                       padding: '5px 10px',
                                       borderRadius: 8,
-                                      backgroundColor: '#121A21',
-                                      border: '1px solid #76D800',
-                                      color: '#76D800',
+                                      backgroundColor: '#0A2358',
+                                      border: '1px solid #0A6CFF',
+                                      color: '#0A6CFF',
                                       fontSize: '0.7rem',
                                       fontWeight: 800,
                                       cursor: 'pointer'
@@ -4685,9 +4685,9 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 transition: 'all 0.15s ease'
                               }}
                               onMouseEnter={(e) => {
-                                e.currentTarget.style.borderColor = '#76D800';
+                                e.currentTarget.style.borderColor = '#0A6CFF';
                                 e.currentTarget.style.color = '#15803D';
-                                e.currentTarget.style.backgroundColor = 'rgba(118, 216, 0, 0.08)';
+                                e.currentTarget.style.backgroundColor = 'rgba(10, 108, 255, 0.08)';
                               }}
                               onMouseLeave={(e) => {
                                 e.currentTarget.style.borderColor = '#CBD5E1';
@@ -4827,7 +4827,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             }}>
               <div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                  <h2 style={{ fontSize: '1.08rem', fontWeight: 900, color: '#121A21', letterSpacing: '-0.02em', margin: 0 }}>
+                  <h2 style={{ fontSize: '1.08rem', fontWeight: 900, color: '#0A2358', letterSpacing: '-0.02em', margin: 0 }}>
                     Painel Financeiro
                   </h2>
                   <span style={{
@@ -4976,8 +4976,8 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                       padding: '5px 2px',
                       borderRadius: 7,
                       border: 'none',
-                      backgroundColor: isActive ? '#121A21' : 'transparent',
-                      color: isActive ? '#76D800' : '#475569',
+                      backgroundColor: isActive ? '#0A2358' : 'transparent',
+                      color: isActive ? '#0A6CFF' : '#475569',
                       fontWeight: isActive ? 800 : 600,
                       fontSize: '0.72rem',
                       display: 'flex',
@@ -4985,7 +4985,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                       justifyContent: 'center',
                       gap: 3,
                       cursor: 'pointer',
-                      boxShadow: isActive ? '0 2px 5px rgba(18,26,33,0.18)' : 'none',
+                      boxShadow: isActive ? '0 2px 5px rgba(10, 35, 88,0.18)' : 'none',
                       transition: 'all 0.15s ease',
                       whiteSpace: 'nowrap'
                     }}
@@ -5038,7 +5038,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                   cursor: 'pointer'
                 }}>
                   <Calendar size={13} color="#0284C7" />
-                  <span style={{ fontSize: '0.84rem', fontWeight: 800, color: '#121A21', textTransform: 'capitalize' }}>
+                  <span style={{ fontSize: '0.84rem', fontWeight: 800, color: '#0A2358', textTransform: 'capitalize' }}>
                     {financeMonthLabel}
                   </span>
                   {isCurrentFinanceMonth ? (
@@ -5086,7 +5086,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
 
             {/* DASHBOARD EXECUTIVO CONDENSADO: Lucro Líquido + Receita + Despesas + Micro KPIs (Altura Reduzida) */}
             <div style={{
-              background: 'linear-gradient(135deg, #0F172A 0%, #121A21 60%, #1A2632 100%)',
+              background: 'linear-gradient(135deg, #0F172A 0%, #0A2358 60%, #1A2632 100%)',
               borderRadius: 12,
               padding: '10px 12px',
               color: '#FFFFFF',
@@ -5133,9 +5133,9 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     fontWeight: 800,
                     padding: '2px 7px',
                     borderRadius: 999,
-                    backgroundColor: financeStats.net >= 0 ? 'rgba(118,216,0,0.18)' : 'rgba(239,68,68,0.2)',
-                    color: financeStats.net >= 0 ? '#76D800' : '#FCA5A5',
-                    border: `1px solid ${financeStats.net >= 0 ? 'rgba(118,216,0,0.35)' : 'rgba(239,68,68,0.4)'}`
+                    backgroundColor: financeStats.net >= 0 ? 'rgba(10, 108, 255,0.18)' : 'rgba(239,68,68,0.2)',
+                    color: financeStats.net >= 0 ? '#0A6CFF' : '#FCA5A5',
+                    border: `1px solid ${financeStats.net >= 0 ? 'rgba(10, 108, 255,0.35)' : 'rgba(239,68,68,0.4)'}`
                   }}>
                     {financeStats.marginBadge}
                   </span>
@@ -5254,14 +5254,14 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                           width: 24,
                           height: 24,
                           borderRadius: 8,
-                          backgroundColor: '#121A21',
+                          backgroundColor: '#0A2358',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center'
                         }}>
-                          <ArrowDownRight size={14} color="#76D800" />
+                          <ArrowDownRight size={14} color="#0A6CFF" />
                         </div>
-                        <h3 style={{ fontSize: '1.08rem', fontWeight: 900, color: '#121A21', margin: 0, letterSpacing: '-0.02em' }}>
+                        <h3 style={{ fontSize: '1.08rem', fontWeight: 900, color: '#0A2358', margin: 0, letterSpacing: '-0.02em' }}>
                           Extrato & Lançamentos
                         </h3>
                       </div>
@@ -5349,11 +5349,11 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                             padding: '7px 2px',
                             fontSize: '0.72rem',
                             fontWeight: isActive ? 800 : 600,
-                            backgroundColor: isActive ? '#121A21' : 'transparent',
-                            color: isActive ? '#76D800' : '#64748B',
+                            backgroundColor: isActive ? '#0A2358' : 'transparent',
+                            color: isActive ? '#0A6CFF' : '#64748B',
                             cursor: 'pointer',
                             textAlign: 'center',
-                            boxShadow: isActive ? '0 2px 6px rgba(18,26,33,0.15)' : 'none',
+                            boxShadow: isActive ? '0 2px 6px rgba(10, 35, 88,0.15)' : 'none',
                             transition: 'all 0.15s ease',
                             whiteSpace: 'nowrap'
                           }}
@@ -5472,9 +5472,9 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                 <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                                   {/* Badge ID Oficial (#UP - 001) */}
                                   <span style={{
-                                    backgroundColor: 'rgba(118, 216, 0, 0.16)',
-                                    color: '#76D800',
-                                    border: '1px solid rgba(118, 216, 0, 0.35)',
+                                    backgroundColor: 'rgba(10, 108, 255, 0.16)',
+                                    color: '#0A6CFF',
+                                    border: '1px solid rgba(10, 108, 255, 0.35)',
                                     fontSize: '0.68rem',
                                     fontWeight: 900,
                                     padding: '1px 7px',
@@ -5512,19 +5512,19 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                     padding: '1px 6px',
                                     borderRadius: 5
                                   }}>
-                                    <Calendar size={11} color="#76D800" />
+                                    <Calendar size={11} color="#0A6CFF" />
                                     <span>{ride.date.split('-').reverse().slice(0, 2).join('/')}</span>
                                   </span>
 
                                   {ride.isManualBooking ? (
                                     <span style={{
-                                      backgroundColor: 'rgba(118, 216, 0, 0.14)',
-                                      color: '#76D800',
+                                      backgroundColor: 'rgba(10, 108, 255, 0.14)',
+                                      color: '#0A6CFF',
                                       fontSize: '0.6rem',
                                       fontWeight: 800,
                                       padding: '1px 5px',
                                       borderRadius: 4,
-                                      border: '1px solid rgba(118, 216, 0, 0.3)'
+                                      border: '1px solid rgba(10, 108, 255, 0.3)'
                                     }} title="Transação adicionada manualmente pelo motorista">
                                       ✍️ Manual
                                     </span>
@@ -5690,8 +5690,8 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                                           padding: '5px 9px',
                                           borderRadius: 9,
                                           backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                                          color: '#76D800',
-                                          border: '1px solid rgba(118, 216, 0, 0.35)',
+                                          color: '#0A6CFF',
+                                          border: '1px solid rgba(10, 108, 255, 0.35)',
                                           fontSize: '0.72rem',
                                           fontWeight: 800,
                                           cursor: 'pointer',
@@ -6618,7 +6618,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     {formatCurrency(simPrice.totalPrice)}
                   </div>
                   <div style={{ fontSize: '0.72rem', color: '#64748B', marginTop: 6 }}>
-                    Motorista ({driverNetPct}%): <strong style={{ color: '#0F172A' }}>{formatCurrency(simDriverNet)}</strong> • Kavro ({commissionPct}%): <strong style={{ color: '#15803D' }}>{formatCurrency(simCommission)}</strong>
+                    Motorista ({driverNetPct}%): <strong style={{ color: '#0F172A' }}>{formatCurrency(simDriverNet)}</strong> • Urbre ({commissionPct}%): <strong style={{ color: '#15803D' }}>{formatCurrency(simCommission)}</strong>
                   </div>
                 </div>
               </div>
@@ -6962,7 +6962,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                       </div>
                       <div style={{ display: 'flex', justifyContent: 'space-between', color: '#15803D' }}>
                         <span>
-                          Taxa Retida Kavro Drive ({commissionPct}%{basePlatformFixed > 0 ? ` + ${formatCurrency(basePlatformFixed)}` : ''}):
+                          Taxa Retida Urbre ({commissionPct}%{basePlatformFixed > 0 ? ` + ${formatCurrency(basePlatformFixed)}` : ''}):
                         </span>
                         <strong>{formatCurrency(simCommission)}</strong>
                       </div>
@@ -7025,7 +7025,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                     borderRadius: 6,
                     border: 'none',
                     backgroundColor: '#0F172A',
-                    color: '#76D800',
+                    color: '#0A6CFF',
                     fontSize: '0.75rem',
                     fontWeight: 700,
                     cursor: 'pointer'
@@ -7048,7 +7048,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                 }}>
                   <div>
                     <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#0F172A' }}>
-                      Categorias de Corridas KAVRO DRIVE & Multiplicadores Tarifários
+                      Categorias de Corridas URBRE & Multiplicadores Tarifários
                     </div>
                     <div style={{ fontSize: '0.73rem', color: '#64748B', marginTop: 2 }}>
                       Resumo das 2 categorias configuradas na plataforma (Padrão e Entregas)
@@ -7062,7 +7062,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                       borderRadius: 6,
                       border: '1px solid #0F172A',
                       backgroundColor: '#0F172A',
-                      color: '#76D800',
+                      color: '#0A6CFF',
                       fontSize: '0.74rem',
                       fontWeight: 700,
                       cursor: 'pointer'
@@ -7082,7 +7082,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                         <th style={{ padding: '10px 14px', fontWeight: 600 }}>Preço / KM</th>
                         <th style={{ padding: '10px 14px', fontWeight: 600 }}>Preço / Min</th>
                         <th style={{ padding: '10px 14px', fontWeight: 600 }}>Piso Mínimo</th>
-                        <th style={{ padding: '10px 14px', fontWeight: 600 }}>Comissão KAVRO</th>
+                        <th style={{ padding: '10px 14px', fontWeight: 600 }}>Comissão URBRE</th>
                         <th style={{ padding: '10px 16px', fontWeight: 600, textAlign: 'right' }}>Status</th>
                       </tr>
                     </thead>
@@ -7287,7 +7287,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                   Central Exclusiva de Notificações Push
                 </h2>
                 <p style={{ fontSize: '0.8rem', color: '#64748B', margin: '3px 0 0 0' }}>
-                  Áreas separadas para <strong>Painel Master Donos</strong>, <strong>Motorista</strong>, <strong>Passageiros</strong> e <strong>Push para Todos</strong> — crie, edite, desative ou dispare Push na hora com título Kavro Drive.
+                  Áreas separadas para <strong>Painel Master Donos</strong>, <strong>Motorista</strong>, <strong>Passageiros</strong> e <strong>Push para Todos</strong> — crie, edite, desative ou dispare Push na hora com título Urbre.
                 </p>
               </div>
               <button
@@ -7372,7 +7372,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             alignItems: 'center',
             justifyContent: 'center',
             gap: 4,
-            color: activeTab === 'corridas' ? '#76D800' : '#94A3B8',
+            color: activeTab === 'corridas' ? '#0A6CFF' : '#94A3B8',
             cursor: 'pointer',
             padding: '4px 2px',
             position: 'relative'
@@ -7386,7 +7386,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                 top: -5,
                 right: -9,
                 backgroundColor: '#F59E0B',
-                color: '#121A21',
+                color: '#0A2358',
                 borderRadius: '50%',
                 width: 16,
                 height: 16,
@@ -7395,7 +7395,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                border: '1.5px solid #121A21'
+                border: '1.5px solid #0A2358'
               }}>
                 {pendingRides.length}
               </span>
@@ -7420,7 +7420,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             alignItems: 'center',
             justifyContent: 'center',
             gap: 4,
-            color: activeTab === 'plataforma' ? '#76D800' : '#94A3B8',
+            color: activeTab === 'plataforma' ? '#0A6CFF' : '#94A3B8',
             cursor: 'pointer',
             padding: '4px 2px'
           }}
@@ -7462,7 +7462,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             alignItems: 'center',
             justifyContent: 'center',
             boxShadow: activeSosAlertsCount > 0 ? '0 4px 14px rgba(220, 38, 38, 0.55)' : '0 4px 14px rgba(0, 0, 0, 0.35)',
-            border: activeTab === 'sos' ? '3px solid #FCA5A5' : '3px solid #121A21',
+            border: activeTab === 'sos' ? '3px solid #FCA5A5' : '3px solid #0A2358',
             transition: 'transform 0.15s ease'
           }}>
             <ShieldAlert size={22} strokeWidth={2.5} color={activeTab === 'sos' || activeSosAlertsCount > 0 ? '#FFFFFF' : '#F87171'} />
@@ -7486,7 +7486,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             alignItems: 'center',
             justifyContent: 'center',
             gap: 4,
-            color: activeTab === 'rotas' ? '#76D800' : '#94A3B8',
+            color: activeTab === 'rotas' ? '#0A6CFF' : '#94A3B8',
             cursor: 'pointer',
             padding: '4px 2px'
           }}
@@ -7513,7 +7513,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             alignItems: 'center',
             justifyContent: 'center',
             gap: 4,
-            color: activeTab === 'financeiro' ? '#76D800' : '#94A3B8',
+            color: activeTab === 'financeiro' ? '#0A6CFF' : '#94A3B8',
             cursor: 'pointer',
             padding: '4px 2px'
           }}
@@ -7540,7 +7540,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
             alignItems: 'center',
             justifyContent: 'center',
             gap: 4,
-            color: isSidebarOpen ? '#76D800' : '#94A3B8',
+            color: isSidebarOpen ? '#0A6CFF' : '#94A3B8',
             cursor: 'pointer',
             padding: '4px 2px'
           }}
@@ -7568,7 +7568,7 @@ export const AdminDashboardScreen: React.FC<AdminDashboardScreenProps> = ({
       <SosEmergencyModal
         isOpen={isSosOpen}
         onClose={() => setIsSosOpen(false)}
-        currentLocationText="Lauro Müller e Região - Base Operacional Kavro Drive"
+        currentLocationText="Lauro Müller e Região - Base Operacional Urbre"
       />
 
       {/* Central de Notificações do Motorista */}

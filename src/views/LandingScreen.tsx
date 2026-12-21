@@ -87,7 +87,7 @@ const QrCanvasBox: React.FC<{ url: string; darkMode?: boolean }> = ({ url, darkM
     QRCode.toDataURL(url, {
       width: 220,
       margin: 1,
-      color: { dark: '#0B1218', light: '#FFFFFF' },
+      color: { dark: '#071B48', light: '#FFFFFF' },
     })
       .then((res) => {
         if (active) setDataUrl(res);
@@ -109,14 +109,14 @@ const QrCanvasBox: React.FC<{ url: string; darkMode?: boolean }> = ({ url, darkM
         alignItems: 'center',
         justifyContent: 'center',
         flexShrink: 0,
-        border: darkMode ? '2px solid rgba(118, 216, 0, 0.5)' : '1px solid #DCE5DF',
+        border: darkMode ? '2px solid rgba(10, 108, 255, 0.5)' : '1px solid #DCE5DF',
         overflow: 'hidden',
       }}
     >
       {dataUrl ? (
         <img
           src={dataUrl}
-          alt="QR Code Kavro Drive"
+          alt="QR Code Urbre"
           style={{ width: 100, height: 100, objectFit: 'contain', display: 'block' }}
         />
       ) : (
@@ -228,17 +228,17 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
     {
       src: resolveLandingAsset('/landing/banner-0001.png'),
       fallbackSrc: '/landing/banner-0001.png',
-      alt: 'Kavro Drive — Taxas baixas. Mais vantagens para todos.',
+      alt: 'Urbre — Taxas baixas. Mais vantagens para todos.',
     },
     {
       src: resolveLandingAsset('/landing/banner-urbana.png'),
       fallbackSrc: '/landing/banner-urbana.png',
-      alt: 'Kavro Drive — Uma plataforma completa de mobilidade urbana.',
+      alt: 'Urbre — Uma plataforma completa de mobilidade urbana.',
     },
     {
       src: resolveLandingAsset('/landing/banner-motors.png'),
       fallbackSrc: '/landing/banner-motors.png',
-      alt: 'Kavro Drive — Conectando motoristas e passageiros.',
+      alt: 'Urbre — Conectando motoristas e passageiros.',
     },
   ];
 
@@ -388,8 +388,8 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
       id: 'padrao',
       category: 'mobilidade',
       badge: 'Uso diário',
-      title: 'Kavro Padrão',
-      shortLabel: 'Kavro Padrão',
+      title: 'Urbre Padrão',
+      shortLabel: 'Urbre Padrão',
       desc: 'Corridas particulares ponto a ponto com valor exibido antes da confirmação e acompanhamento ao vivo no mapa.',
       shortDesc: 'Corridas urbanas com tarifa informada antes de sair.',
       modalDetails:
@@ -416,8 +416,8 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
       id: 'envios',
       category: 'especial',
       badge: 'Mesmo dia',
-      title: 'Kavro Entregas',
-      shortLabel: 'Kavro Entregas',
+      title: 'Urbre Entregas',
+      shortLabel: 'Urbre Entregas',
       desc: 'Transporte urbano de documentos, encomendas e pacotes fechados com coleta na origem e registro na entrega.',
       shortDesc: 'Envio local de pacotes e documentos no mesmo dia.',
       modalDetails:
@@ -449,42 +449,42 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
     {
       num: '01',
       title: 'Informe partida e destino',
-      desc: 'Digite os endereços na Kavro Drive ou utilize a localização por GPS para obter a estimativa na hora.',
+      desc: 'Digite os endereços na Urbre ou utilize a localização por GPS para obter a estimativa na hora.',
       image: resolveLandingAsset('/landing/step-app-phone.jpg'),
-      fallbackGradient: 'linear-gradient(135deg, #172721 0%, #0A0F14 100%)',
-      icon: <MapPin size={20} strokeWidth={2.2} color="#0A0F14" />,
+      fallbackGradient: 'linear-gradient(135deg, #172721 0%, #061A44 100%)',
+      icon: <MapPin size={20} strokeWidth={2.2} color="#061A44" />,
     },
     {
       num: '02',
       title: 'Selecione a categoria e o pagamento',
-      desc: 'Escolha entre Kavro Padrão ou Kavro Entregas e pague via PIX Efí, cartão à vista, saldo em conta ou dinheiro.',
+      desc: 'Escolha entre Urbre Padrão ou Urbre Entregas e pague via PIX Efí, cartão à vista, saldo em conta ou dinheiro.',
       image: resolveLandingAsset('/landing/passenger-ride.jpg'),
-      fallbackGradient: 'linear-gradient(135deg, #16232D 0%, #0A0F14 100%)',
-      icon: <Wallet size={20} strokeWidth={2.1} color="#0A0F14" />,
+      fallbackGradient: 'linear-gradient(135deg, #16232D 0%, #061A44 100%)',
+      icon: <Wallet size={20} strokeWidth={2.1} color="#061A44" />,
     },
     {
       num: '03',
       title: 'Motorista cadastrado aceita o chamado',
       desc: 'Motoristas com CNH, documento do veículo e biometria conferidos aceitam sua solicitação com rota visível no mapa.',
       image: resolveLandingAsset('/landing/driver-smile.jpg'),
-      fallbackGradient: 'linear-gradient(135deg, #172721 0%, #0A0F14 100%)',
-      icon: <UserCheck size={20} strokeWidth={2.1} color="#0A0F14" />,
+      fallbackGradient: 'linear-gradient(135deg, #172721 0%, #061A44 100%)',
+      icon: <UserCheck size={20} strokeWidth={2.1} color="#061A44" />,
     },
     {
       num: '04',
       title: 'Embarque com conferência de placa e código',
       desc: 'Confirme modelo, placa do automóvel e código de embarque antes de iniciar o deslocamento.',
       image: resolveLandingAsset('/landing/hero-traveler.jpg'),
-      fallbackGradient: 'linear-gradient(135deg, #16232D 0%, #0A0F14 100%)',
-      icon: <ShieldCheck size={20} strokeWidth={2.1} color="#0A0F14" />,
+      fallbackGradient: 'linear-gradient(135deg, #16232D 0%, #061A44 100%)',
+      icon: <ShieldCheck size={20} strokeWidth={2.1} color="#061A44" />,
     },
     {
       num: '05',
       title: 'Conclusão e histórico detalhado',
       desc: 'Finalize o trajeto pelo valor acordado e consulte recibos e corridas anteriores direto no painel da conta.',
       image: resolveLandingAsset('/landing/corporate-ride.jpg'),
-      fallbackGradient: 'linear-gradient(135deg, #172721 0%, #0A0F14 100%)',
-      icon: <CheckCircle2 size={20} strokeWidth={2.1} color="#0A0F14" />,
+      fallbackGradient: 'linear-gradient(135deg, #172721 0%, #061A44 100%)',
+      icon: <CheckCircle2 size={20} strokeWidth={2.1} color="#061A44" />,
     },
   ];
 
@@ -501,14 +501,14 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
     <div
       style={{
         minHeight: '100vh',
-        backgroundColor: '#0A0F14',
+        backgroundColor: '#061A44',
         color: '#FFFFFF',
         fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
         userSelect: 'text',
         overflowX: 'hidden',
       }}
     >
-      {/* ═══ NAVBAR SUPERIOR KAVRO ═══ */}
+      {/* ═══ NAVBAR SUPERIOR URBRE ═══ */}
       <header
         style={{
           position: 'fixed',
@@ -551,7 +551,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
             >
               <img
                 src="/logo-horizontal-white.png"
-                alt="Kavro Drive"
+                alt="Urbre"
                 style={{
                   height: isMobile ? 25 : 32,
                   width: 'auto',
@@ -730,7 +730,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                     borderRadius: 8,
                     border: 'none',
                     backgroundColor: '#FFFFFF',
-                    color: '#0A0F14',
+                    color: '#061A44',
                     fontSize: '0.85rem',
                     fontWeight: 700,
                     cursor: 'pointer',
@@ -820,7 +820,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
             >
               <img
                 src="/logo-horizontal-white.png"
-                alt="Kavro Drive"
+                alt="Urbre"
                 style={{ height: 24, width: 'auto', objectFit: 'contain' }}
               />
               <button
@@ -867,7 +867,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   borderRadius: 8,
                   border: 'none',
                   backgroundColor: '#FFFFFF',
-                  color: '#0A0F14',
+                  color: '#061A44',
                   fontSize: '0.92rem',
                   fontWeight: 700,
                   cursor: 'pointer',
@@ -957,7 +957,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
       {isMobile && (
         <div
           style={{
-            backgroundColor: '#0A0F14',
+            backgroundColor: '#061A44',
             padding: '12px 18px 0 18px',
           }}
         >
@@ -980,7 +980,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               borderRadius: 10,
               overflow: 'hidden',
               border: '1px solid rgba(255, 255, 255, 0.1)',
-              backgroundColor: '#0A0F14',
+              backgroundColor: '#061A44',
             }}
           >
             <div
@@ -1037,7 +1037,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                     borderRadius: 999,
                     border: 'none',
                     padding: 0,
-                    backgroundColor: active ? '#76D800' : 'rgba(255, 255, 255, 0.24)',
+                    backgroundColor: active ? '#0A6CFF' : 'rgba(255, 255, 255, 0.24)',
                     cursor: 'pointer',
                     transition: 'all 0.25s ease',
                   }}
@@ -1048,10 +1048,10 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         </div>
       )}
 
-      {/* ═══ SEÇÃO 1: HERO INSTITUCIONAL KAVRO ═══ */}
+      {/* ═══ SEÇÃO 1: HERO INSTITUCIONAL URBRE ═══ */}
       <section
         style={{
-          backgroundColor: '#0A0F14',
+          backgroundColor: '#061A44',
           borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
           paddingTop: isMobile ? 20 : 52,
           paddingBottom: isMobile ? 36 : 68,
@@ -1086,7 +1086,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   width: 6,
                   height: 6,
                   borderRadius: 2,
-                  backgroundColor: '#76D800',
+                  backgroundColor: '#0A6CFF',
                   display: 'inline-block',
                   flexShrink: 0,
                 }}
@@ -1116,8 +1116,8 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 maxWidth: 510,
               }}
             >
-              Calcule o percurso na hora, solicite corridas em Kavro Padrão ou envie encomendas em
-              Kavro Entregas com motoristas cadastrados e pagamento via PIX, cartão à vista ou dinheiro.
+              Calcule o percurso na hora, solicite corridas em Urbre Padrão ou envie encomendas em
+              Urbre Entregas com motoristas cadastrados e pagamento via PIX, cartão à vista ou dinheiro.
             </p>
 
             {/* Painel de Cotação e Chamado */}
@@ -1164,7 +1164,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       width: 9,
                       height: 9,
                       borderRadius: '50%',
-                      border: '2.5px solid #0A0F14',
+                      border: '2.5px solid #061A44',
                       backgroundColor: '#FFFFFF',
                       zIndex: 3,
                     }}
@@ -1188,7 +1188,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       borderRadius: 7,
                       border: 'none',
                       backgroundColor: '#F1F5F9',
-                      color: '#0A0F14',
+                      color: '#061A44',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -1219,7 +1219,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       width: 9,
                       height: 9,
                       borderRadius: 2,
-                      backgroundColor: '#0A0F14',
+                      backgroundColor: '#061A44',
                       zIndex: 3,
                     }}
                   />
@@ -1247,8 +1247,8 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                     padding: '0 20px',
                     borderRadius: 8,
                     border: 'none',
-                    backgroundColor: '#76D800',
-                    color: '#0A0F14',
+                    backgroundColor: '#0A6CFF',
+                    color: '#061A44',
                     fontSize: '0.94rem',
                     fontWeight: 800,
                     cursor: 'pointer',
@@ -1336,7 +1336,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
             >
               <LandingPhoto
                 src={resolveLandingAsset('/landing/hero-traveler.jpg')}
-                alt="Passageiro embarcando em viagem pela Kavro Drive"
+                alt="Passageiro embarcando em viagem pela Urbre"
                 height={isMobile ? 210 : 410}
                 borderRadius={0}
                 fallback="linear-gradient(135deg, #172721, #0D161D)"
@@ -1394,7 +1394,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         isMobile={isMobile}
         onBecomePartnerClick={() => {
           const url = `https://wa.me/5548996915303?text=${encodeURIComponent(
-            'Olá! Tenho interesse em ser parceiro ou patrocinador da Kavro Drive.'
+            'Olá! Tenho interesse em ser parceiro ou patrocinador da Urbre.'
           )}`;
           const popup = window.open(url, '_blank', 'noopener,noreferrer');
           if (!popup) window.location.href = url;
@@ -1406,7 +1406,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         id="motoristas"
         style={{
           backgroundColor: '#F6F7F8',
-          color: '#0A0F14',
+          color: '#061A44',
           borderBottom: '1px solid #E2E8F0',
           paddingTop: isMobile ? 44 : 72,
           paddingBottom: isMobile ? 48 : 76,
@@ -1443,7 +1443,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   fontWeight: 800,
                   lineHeight: 1.14,
                   letterSpacing: '-0.025em',
-                  color: '#0A0F14',
+                  color: '#061A44',
                   marginBottom: 12,
                 }}
               >
@@ -1485,7 +1485,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       padding: '13px 14px',
                     }}
                   >
-                    <div style={{ fontSize: '0.86rem', fontWeight: 700, color: '#0A0F14', marginBottom: 4 }}>
+                    <div style={{ fontSize: '0.86rem', fontWeight: 700, color: '#061A44', marginBottom: 4 }}>
                       {perk.title}
                     </div>
                     <div style={{ fontSize: '0.78rem', color: '#475569', lineHeight: 1.4 }}>
@@ -1504,7 +1504,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                     padding: '0 22px',
                     borderRadius: 8,
                     border: 'none',
-                    backgroundColor: '#0A0F14',
+                    backgroundColor: '#061A44',
                     color: '#FFFFFF',
                     fontSize: '0.9rem',
                     fontWeight: 700,
@@ -1522,7 +1522,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                     borderRadius: 8,
                     border: '1px solid #CBD5E1',
                     backgroundColor: '#FFFFFF',
-                    color: '#0A0F14',
+                    color: '#061A44',
                     fontSize: '0.88rem',
                     fontWeight: 600,
                     cursor: 'pointer',
@@ -1545,7 +1545,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               >
                 <LandingPhoto
                   src={resolveLandingAsset('/landing/driver-smile.jpg')}
-                  alt="Motorista parceiro Kavro Drive"
+                  alt="Motorista parceiro Urbre"
                   height={isMobile ? 225 : 335}
                   borderRadius={0}
                   fallback="linear-gradient(135deg, #1E293B, #0F172A)"
@@ -1556,11 +1556,11 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         </div>
       </section>
 
-      {/* ═══ SEÇÃO 3 (MATTE OBSIDIAN #0A0F14): MODALIDADES & SERVIÇOS ═══ */}
+      {/* ═══ SEÇÃO 3 (MATTE OBSIDIAN #061A44): MODALIDADES & SERVIÇOS ═══ */}
       <section
         id="servicos"
         style={{
-          backgroundColor: '#0A0F14',
+          backgroundColor: '#061A44',
           borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
           paddingTop: isMobile ? 48 : 76,
           paddingBottom: isMobile ? 52 : 80,
@@ -1639,7 +1639,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       borderRadius: 6,
                       border: 'none',
                       backgroundColor: active ? '#FFFFFF' : 'transparent',
-                      color: active ? '#0A0F14' : '#94A3B8',
+                      color: active ? '#061A44' : '#94A3B8',
                       fontSize: isMobile ? '0.73rem' : '0.82rem',
                       fontWeight: 700,
                       cursor: 'pointer',
@@ -1754,7 +1754,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   }}
                 >
                   <span>{isMobile ? 'Detalhes' : item.actionLabel}</span>
-                  <ArrowRight size={13} color="#76D800" />
+                  <ArrowRight size={13} color="#0A6CFF" />
                 </div>
               </div>
             ))}
@@ -1767,7 +1767,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         id="como-funciona"
         style={{
           backgroundColor: '#FFFFFF',
-          color: '#0A0F14',
+          color: '#061A44',
           paddingTop: isMobile ? 48 : 76,
           paddingBottom: isMobile ? 54 : 84,
           scrollMarginTop: 68,
@@ -1793,7 +1793,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 fontWeight: 800,
                 lineHeight: 1.16,
                 letterSpacing: '-0.025em',
-                color: '#0A0F14',
+                color: '#061A44',
               }}
             >
               Da cotação ao comprovante em cinco etapas
@@ -1822,7 +1822,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                         height: 36,
                         borderRadius: 8,
                         border: active ? 'none' : '1px solid #E2E8F0',
-                        backgroundColor: active ? '#0A0F14' : '#F8FAFC',
+                        backgroundColor: active ? '#061A44' : '#F8FAFC',
                         color: active ? '#FFFFFF' : '#475569',
                         fontSize: '0.8rem',
                         fontWeight: 700,
@@ -1857,7 +1857,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                         width: 36,
                         height: 36,
                         borderRadius: 8,
-                        backgroundColor: '#76D800',
+                        backgroundColor: '#0A6CFF',
                         display: 'inline-flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -1866,7 +1866,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                     >
                       {activeStep.icon}
                     </span>
-                    <h3 style={{ fontSize: '1.02rem', fontWeight: 700, color: '#0A0F14' }}>
+                    <h3 style={{ fontSize: '1.02rem', fontWeight: 700, color: '#061A44' }}>
                       {activeStep.title}
                     </h3>
                   </div>
@@ -1892,7 +1892,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                         padding: '0 16px',
                         borderRadius: 8,
                         border: 'none',
-                        backgroundColor: '#0A0F14',
+                        backgroundColor: '#061A44',
                         color: '#FFFFFF',
                         fontSize: '0.84rem',
                         fontWeight: 700,
@@ -1936,9 +1936,9 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                         textAlign: 'left',
                         padding: '15px 18px',
                         borderRadius: 10,
-                        border: active ? '1px solid #0A0F14' : '1px solid #E2E8F0',
-                        backgroundColor: active ? '#0A0F14' : '#F8FAFC',
-                        color: active ? '#FFFFFF' : '#0A0F14',
+                        border: active ? '1px solid #061A44' : '1px solid #E2E8F0',
+                        backgroundColor: active ? '#061A44' : '#F8FAFC',
+                        color: active ? '#FFFFFF' : '#061A44',
                         cursor: 'pointer',
                         display: 'flex',
                         alignItems: 'flex-start',
@@ -1950,8 +1950,8 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                           minWidth: 32,
                           height: 32,
                           borderRadius: 6,
-                          backgroundColor: active ? '#76D800' : '#E2E8F0',
-                          color: '#0A0F14',
+                          backgroundColor: active ? '#0A6CFF' : '#E2E8F0',
+                          color: '#061A44',
                           fontSize: '0.82rem',
                           fontWeight: 800,
                           display: 'inline-flex',
@@ -2013,7 +2013,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                         width: 40,
                         height: 40,
                         borderRadius: 8,
-                        backgroundColor: '#76D800',
+                        backgroundColor: '#0A6CFF',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -2026,7 +2026,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#15803D', letterSpacing: '0.06em' }}>
                         ETAPA {activeStep.num} DE 05
                       </div>
-                      <div style={{ fontSize: '1rem', fontWeight: 700, color: '#0A0F14' }}>
+                      <div style={{ fontSize: '1rem', fontWeight: 700, color: '#061A44' }}>
                         {activeStep.title}
                       </div>
                     </div>
@@ -2040,7 +2040,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       padding: '0 18px',
                       borderRadius: 8,
                       border: 'none',
-                      backgroundColor: '#0A0F14',
+                      backgroundColor: '#061A44',
                       color: '#FFFFFF',
                       fontSize: '0.84rem',
                       fontWeight: 700,
@@ -2089,7 +2089,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   marginBottom: 8,
                 }}
               >
-                Kavro para empresas
+                Urbre para empresas
               </div>
               <h2
                 style={{
@@ -2158,7 +2158,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   borderRadius: 8,
                   border: 'none',
                   backgroundColor: '#FFFFFF',
-                  color: '#0A0F14',
+                  color: '#061A44',
                   fontSize: '0.9rem',
                   fontWeight: 700,
                   cursor: 'pointer',
@@ -2207,7 +2207,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       alt={card.title}
                       height={isMobile ? 150 : 118}
                       borderRadius={8}
-                      fallback="linear-gradient(135deg, #172721, #0A0F14)"
+                      fallback="linear-gradient(135deg, #172721, #061A44)"
                     />
                   </div>
                   <div style={{ flex: 1 }}>
@@ -2228,7 +2228,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                       }}
                     >
                       <span>{card.cta}</span>
-                      <ArrowRight size={14} color="#76D800" />
+                      <ArrowRight size={14} color="#0A6CFF" />
                     </span>
                   </div>
                 </div>
@@ -2243,7 +2243,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         id="apps-qr"
         style={{
           backgroundColor: '#F6F7F8',
-          color: '#0A0F14',
+          color: '#061A44',
           paddingTop: isMobile ? 46 : 68,
           paddingBottom: isMobile ? 54 : 76,
           scrollMarginTop: 68,
@@ -2257,7 +2257,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 fontWeight: 800,
                 lineHeight: 1.18,
                 letterSpacing: '-0.025em',
-                color: '#0A0F14',
+                color: '#061A44',
                 marginBottom: 8,
               }}
             >
@@ -2280,7 +2280,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               type="button"
               onClick={() => navigate('/instalar?app=passageiro')}
               style={{
-                backgroundColor: '#0A0F14',
+                backgroundColor: '#061A44',
                 color: '#FFFFFF',
                 border: '1px solid #1E293B',
                 borderRadius: 12,
@@ -2297,7 +2297,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 <div style={mobileAppBadgeStyle}>
                   <img
                     src="/logo-icon.png"
-                    alt="App Kavro Drive"
+                    alt="App Urbre"
                     style={{ width: 46, height: 46, objectFit: 'contain', borderRadius: 8 }}
                   />
                 </div>
@@ -2309,13 +2309,13 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   PARA PASSAGEIROS
                 </div>
                 <div style={{ fontSize: '1.08rem', fontWeight: 700, color: '#FFFFFF', marginBottom: 4 }}>
-                  App Kavro Passageiro
+                  App Urbre Passageiro
                 </div>
                 <div style={{ fontSize: '0.84rem', color: '#94A3B8' }}>
                   {isMobile ? 'Tutorial Android/iOS + acesso rápido para pedir corrida' : 'Tutorial para Android ou iPhone e QR Code'}
                 </div>
               </div>
-              <ArrowRight size={20} color="#76D800" />
+              <ArrowRight size={20} color="#0A6CFF" />
             </button>
 
             {/* Card Motorista */}
@@ -2324,7 +2324,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               onClick={() => navigate('/instalar?app=motorista')}
               style={{
                 backgroundColor: '#FFFFFF',
-                color: '#0A0F14',
+                color: '#061A44',
                 border: '1px solid #D1D5DB',
                 borderRadius: 12,
                 padding: isMobile ? '18px' : '22px',
@@ -2337,10 +2337,10 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               }}
             >
               {isMobile ? (
-                <div style={{ ...mobileAppBadgeStyle, backgroundColor: '#0A0F14', borderColor: '#1E293B' }}>
+                <div style={{ ...mobileAppBadgeStyle, backgroundColor: '#061A44', borderColor: '#1E293B' }}>
                   <img
                     src="/logo-icon.png"
-                    alt="App Parceiro Kavro Drive"
+                    alt="App Parceiro Urbre"
                     style={{ width: 46, height: 46, objectFit: 'contain', borderRadius: 8 }}
                   />
                 </div>
@@ -2351,20 +2351,20 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#15803D', letterSpacing: '0.07em', marginBottom: 4 }}>
                   PARA MOTORISTAS
                 </div>
-                <div style={{ fontSize: '1.08rem', fontWeight: 700, color: '#0A0F14', marginBottom: 4 }}>
-                  App Parceiro Kavro
+                <div style={{ fontSize: '1.08rem', fontWeight: 700, color: '#061A44', marginBottom: 4 }}>
+                  App Parceiro Urbre
                 </div>
                 <div style={{ fontSize: '0.84rem', color: '#475569' }}>
                   {isMobile ? 'Tutorial Android/iOS + acesso ao Portal do Motorista' : 'Tutorial para Android ou iPhone e QR Code'}
                 </div>
               </div>
-              <ArrowRight size={20} color="#0A0F14" />
+              <ArrowRight size={20} color="#061A44" />
             </button>
           </div>
         </div>
       </section>
 
-      {/* ═══ SEÇÃO 7: RODAPÉ INSTITUCIONAL KAVRO DRIVE ═══ */}
+      {/* ═══ SEÇÃO 7: RODAPÉ INSTITUCIONAL URBRE ═══ */}
       <footer
         style={{
           backgroundColor: '#070B0F',
@@ -2386,7 +2386,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
             <div>
               <img
                 src="/logo-horizontal-white.png"
-                alt="Kavro Drive"
+                alt="Urbre"
                 style={{
                   height: 32,
                   width: 'auto',
@@ -2396,7 +2396,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 }}
               />
               <p style={{ fontSize: '0.85rem', lineHeight: 1.6, color: '#94A3B8', marginBottom: 16, maxWidth: 295 }}>
-                {config.companyName || 'Kavro Drive'} — Plataforma regional de mobilidade urbana, reservas programadas e entregas locais com tarifa transparente.
+                {config.companyName || 'Urbre'} — Plataforma regional de mobilidade urbana, reservas programadas e entregas locais com tarifa transparente.
               </p>
               <button
                 type="button"
@@ -2444,7 +2444,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   Benefícios para dirigir
                 </button>
                 <button type="button" onClick={() => setBusinessModalOpen(true)} style={footerLinkStyle}>
-                  Kavro para Empresas
+                  Urbre para Empresas
                 </button>
               </div>
             </div>
@@ -2476,7 +2476,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
               color: '#64748B',
             }}
           >
-            © {new Date().getFullYear()} {config.companyName || 'Kavro Drive'}. Todos os direitos reservados.
+            © {new Date().getFullYear()} {config.companyName || 'Urbre'}. Todos os direitos reservados.
           </div>
         </div>
       </footer>
@@ -2486,7 +2486,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         <div style={modalBackdropStyle} onClick={() => setCityModalOpen(false)}>
           <div style={modalCardStyle} onClick={(e) => e.stopPropagation()}>
             <div style={modalHeaderStyle}>
-              <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#0B1218' }}>
+              <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#071B48' }}>
                 Alterar cidade de embarque
               </h3>
               <button type="button" onClick={() => setCityModalOpen(false)} style={modalCloseBtnStyle}>
@@ -2508,9 +2508,9 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   style={{
                     padding: '7px 12px',
                     borderRadius: 8,
-                    border: selectedCity === city ? '1px solid #0A0F14' : '1px solid #E2E8F0',
-                    backgroundColor: selectedCity === city ? '#0A0F14' : '#F8FAFC',
-                    color: selectedCity === city ? '#FFFFFF' : '#0A0F14',
+                    border: selectedCity === city ? '1px solid #061A44' : '1px solid #E2E8F0',
+                    backgroundColor: selectedCity === city ? '#061A44' : '#F8FAFC',
+                    color: selectedCity === city ? '#FFFFFF' : '#061A44',
                     fontSize: '0.82rem',
                     fontWeight: 600,
                     cursor: 'pointer',
@@ -2551,7 +2551,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   border: '1px solid #D1D5DB',
                   padding: '0 12px',
                   fontSize: '0.92rem',
-                  color: '#0B1218',
+                  color: '#071B48',
                 }}
               />
               <button
@@ -2563,8 +2563,8 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                   padding: '0 18px',
                   borderRadius: 8,
                   border: 'none',
-                  backgroundColor: '#121A21',
-                  color: '#76D800',
+                  backgroundColor: '#0A2358',
+                  color: '#0A6CFF',
                   fontWeight: 700,
                   cursor: isSearchingCity ? 'wait' : 'pointer',
                 }}
@@ -2619,7 +2619,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                     }}
                   >
                     <div style={{ minWidth: 0 }}>
-                      <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#0B1218' }}>
+                      <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#071B48' }}>
                         {item.cityLabel}
                       </div>
                       <div style={{
@@ -2660,7 +2660,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 borderRadius: 8,
                 border: '1px dashed #CBD5E1',
                 backgroundColor: '#F8FAFC',
-                color: '#0B1218',
+                color: '#071B48',
                 fontSize: '0.82rem',
                 fontWeight: 700,
                 display: 'flex',
@@ -2703,7 +2703,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         <div style={modalBackdropStyle} onClick={() => setActiveServiceModal(null)}>
           <div style={modalCardStyle} onClick={(e) => e.stopPropagation()}>
             <div style={modalHeaderStyle}>
-              <h3 style={{ fontSize: '1.22rem', fontWeight: 700, color: '#0B1218' }}>
+              <h3 style={{ fontSize: '1.22rem', fontWeight: 700, color: '#071B48' }}>
                 {activeServiceModal.title}
               </h3>
               <button
@@ -2732,7 +2732,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 height: 44,
                 borderRadius: 8,
                 border: 'none',
-                backgroundColor: '#0A0F14',
+                backgroundColor: '#061A44',
                 color: '#FFFFFF',
                 fontSize: '0.92rem',
                 fontWeight: 700,
@@ -2750,8 +2750,8 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
         <div style={modalBackdropStyle} onClick={() => setBusinessModalOpen(false)}>
           <div style={modalCardStyle} onClick={(e) => e.stopPropagation()}>
             <div style={modalHeaderStyle}>
-              <h3 style={{ fontSize: '1.2rem', fontWeight: 700, color: '#0B1218' }}>
-                Kavro para Empresas
+              <h3 style={{ fontSize: '1.2rem', fontWeight: 700, color: '#071B48' }}>
+                Urbre para Empresas
               </h3>
               <button
                 type="button"
@@ -2786,7 +2786,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ config }) => {
                 height: 44,
                 borderRadius: 8,
                 border: 'none',
-                backgroundColor: '#0A0F14',
+                backgroundColor: '#061A44',
                 color: '#FFFFFF',
                 fontSize: '0.92rem',
                 fontWeight: 700,
@@ -2904,7 +2904,7 @@ const heroInputStyle: React.CSSProperties = {
   border: 'none',
   outline: 'none',
   backgroundColor: 'transparent',
-  color: '#0A0F14',
+  color: '#061A44',
   fontSize: '0.92rem',
   fontWeight: 500,
 };
@@ -2915,7 +2915,7 @@ const lightCarouselBtnStyle: React.CSSProperties = {
   borderRadius: 8,
   border: '1px solid #CBD5E1',
   backgroundColor: '#FFFFFF',
-  color: '#0A0F14',
+  color: '#061A44',
   display: 'flex',
   alignItems: 'center',
   justifyContent: 'center',
@@ -2973,7 +2973,7 @@ const modalCardStyle: React.CSSProperties = {
   width: '100%',
   maxWidth: 440,
   backgroundColor: '#FFFFFF',
-  color: '#0B1218',
+  color: '#071B48',
   borderRadius: 16,
   padding: '22px',
   boxShadow: '0 24px 60px rgba(0,0,0,0.45)',
@@ -2996,5 +2996,5 @@ const modalCloseBtnStyle: React.CSSProperties = {
   alignItems: 'center',
   justifyContent: 'center',
   cursor: 'pointer',
-  color: '#0B1218',
+  color: '#071B48',
 };

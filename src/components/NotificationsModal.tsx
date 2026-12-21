@@ -58,15 +58,15 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
   const isDriver = userRole === 'driver';
 
   // Paleta de cores dinâmica
-  const bgModal = isAdmin ? '#121A21' : '#FFFFFF';
+  const bgModal = isAdmin ? '#0A2358' : '#FFFFFF';
   const bgHeader = isAdmin ? '#1A232C' : '#F8FAFC';
   const borderCol = isAdmin ? '#2A3642' : '#E2E8F0';
   const textColor = isAdmin ? '#FFFFFF' : '#0F172A';
   const textMuted = isAdmin ? '#94A3B8' : '#64748B';
   const cardBg = isAdmin ? '#1E293B' : '#F8FAFC';
   const cardBorder = isAdmin ? '#334155' : '#E2E8F0';
-  const cardUnreadBg = isAdmin ? 'rgba(118, 216, 0, 0.08)' : '#F0FDF4';
-  const cardUnreadBorder = isAdmin ? 'rgba(118, 216, 0, 0.35)' : '#86EFAC';
+  const cardUnreadBg = isAdmin ? 'rgba(10, 108, 255, 0.08)' : '#F0FDF4';
+  const cardUnreadBorder = isAdmin ? 'rgba(10, 108, 255, 0.35)' : '#86EFAC';
 
   const unreadCount = notifications.filter(n => !n.read).length;
   const filteredList = filter === 'unread' ? notifications.filter(n => !n.read) : notifications;
@@ -225,7 +225,7 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
             height: 38,
             borderRadius: 12,
             backgroundColor: '#0F172A',
-            color: '#76D800',
+            color: '#0A6CFF',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -259,7 +259,7 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
             height: 38,
             borderRadius: 12,
             backgroundColor: '#0F172A',
-            color: '#76D800',
+            color: '#0A6CFF',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -328,7 +328,7 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
           flexDirection: 'column',
           maxHeight: '72dvh',
           border: `1px solid ${borderCol}`,
-          borderTop: `3px solid ${isAdmin ? '#76D800' : '#16A34A'}`,
+          borderTop: `3px solid ${isAdmin ? '#0A6CFF' : '#16A34A'}`,
           transformOrigin: 'top right'
         }}
       >
@@ -347,9 +347,9 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
               width: 36,
               height: 36,
               borderRadius: 11,
-              backgroundColor: isAdmin ? 'rgba(118, 216, 0, 0.15)' : '#F0FDF4',
-              border: `1.5px solid ${isAdmin ? 'rgba(118, 216, 0, 0.4)' : '#BBF7D0'}`,
-              color: isAdmin ? '#76D800' : '#15803D',
+              backgroundColor: isAdmin ? 'rgba(10, 108, 255, 0.15)' : '#F0FDF4',
+              border: `1.5px solid ${isAdmin ? 'rgba(10, 108, 255, 0.4)' : '#BBF7D0'}`,
+              color: isAdmin ? '#0A6CFF' : '#15803D',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center'
@@ -425,8 +425,8 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
                 borderRadius: 20,
                 fontSize: '0.74rem',
                 fontWeight: 800,
-                backgroundColor: filter === 'all' ? (isAdmin ? '#76D800' : '#121A21') : 'transparent',
-                color: filter === 'all' ? (isAdmin ? '#121A21' : '#FFFFFF') : textMuted,
+                backgroundColor: filter === 'all' ? (isAdmin ? '#0A6CFF' : '#0A2358') : 'transparent',
+                color: filter === 'all' ? (isAdmin ? '#0A2358' : '#FFFFFF') : textMuted,
                 border: `1px solid ${filter === 'all' ? 'transparent' : borderCol}`,
                 cursor: 'pointer'
               }}
@@ -464,7 +464,7 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
                   borderRadius: 8,
                   backgroundColor: isAdmin ? '#2A3642' : '#EFF6FF',
                   border: `1px solid ${isAdmin ? '#3D4C5A' : '#BFDBFE'}`,
-                  color: isAdmin ? '#76D800' : '#2563EB',
+                  color: isAdmin ? '#0A6CFF' : '#2563EB',
                   fontSize: '0.70rem',
                   fontWeight: 800,
                   cursor: 'pointer'
@@ -559,8 +559,8 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
                 width: 52,
                 height: 52,
                 borderRadius: '50%',
-                backgroundColor: isAdmin ? 'rgba(118, 216, 0, 0.12)' : '#F0FDF4',
-                color: isAdmin ? '#76D800' : '#16A34A',
+                backgroundColor: isAdmin ? 'rgba(10, 108, 255, 0.12)' : '#F0FDF4',
+                color: isAdmin ? '#0A6CFF' : '#16A34A',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center'
@@ -674,7 +674,7 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
                             alignItems: 'center',
                             gap: 4,
                             backgroundColor: isAdmin ? '#2A3642' : '#EFF6FF',
-                            color: isAdmin ? '#76D800' : '#2563EB',
+                            color: isAdmin ? '#0A6CFF' : '#2563EB',
                             border: 'none',
                             padding: '3px 8px',
                             borderRadius: 6,
@@ -688,7 +688,7 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
                         </button>
                       ) : (
                         <span style={{ fontSize: '0.68rem', color: textMuted }}>
-                          {item.type === 'admin_broadcast' ? 'Comunicado Kavro Drive' : 'Atualização automática'}
+                          {item.type === 'admin_broadcast' ? 'Comunicado Urbre' : 'Atualização automática'}
                         </span>
                       )}
 
@@ -700,7 +700,7 @@ export const NotificationsModal: React.FC<NotificationsModalProps> = ({
                             style={{
                               backgroundColor: 'transparent',
                               border: 'none',
-                              color: isAdmin ? '#76D800' : '#15803D',
+                              color: isAdmin ? '#0A6CFF' : '#15803D',
                               fontSize: '0.68rem',
                               fontWeight: 800,
                               cursor: 'pointer',

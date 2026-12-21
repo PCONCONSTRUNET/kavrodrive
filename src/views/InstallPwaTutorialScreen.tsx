@@ -58,10 +58,10 @@ function syncDocumentManifestForApp(appTarget: AppTarget): void {
   const appleTitleEl = document.getElementById('apple-app-title');
   if (appTarget === 'motorista') {
     manifestEl?.setAttribute('href', '/manifest-driver.json');
-    appleTitleEl?.setAttribute('content', 'Kavro Motorista');
+    appleTitleEl?.setAttribute('content', 'Urbre Motorista');
   } else {
     manifestEl?.setAttribute('href', '/manifest-client.json');
-    appleTitleEl?.setAttribute('content', 'KAVRO DRIVE');
+    appleTitleEl?.setAttribute('content', 'URBRE');
   }
 }
 
@@ -76,7 +76,7 @@ const QrCompactBox: React.FC<{ url: string }> = ({ url }) => {
       {
         width: 96,
         margin: 1,
-        color: { dark: '#0A0F14', light: '#FFFFFF' },
+        color: { dark: '#061A44', light: '#FFFFFF' },
       },
       () => {}
     );
@@ -167,16 +167,16 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
   const appMeta =
     selectedApp === 'motorista'
       ? {
-          name: 'Kavro Parceiro (Motorista)',
-          shortName: 'Kavro Motorista',
+          name: 'Urbre Parceiro (Motorista)',
+          shortName: 'Urbre Motorista',
           route: '/kavro-drive',
           fullUrl: `${origin}/kavro-drive`,
           displayUrl: `${origin.replace(/^https?:\/\//, '')}/kavro-drive`,
           ctaLabel: 'Abrir Portal Motorista',
         }
       : {
-          name: 'Kavro Passageiro',
-          shortName: 'Kavro Drive',
+          name: 'Urbre Passageiro',
+          shortName: 'Urbre',
           route: '/cliente',
           fullUrl: `${origin}/cliente`,
           displayUrl: `${origin.replace(/^https?:\/\//, '')}/cliente`,
@@ -277,7 +277,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
     <div
       style={{
         minHeight: '100vh',
-        backgroundColor: '#0A0F14',
+        backgroundColor: '#061A44',
         color: '#FFFFFF',
         fontFamily: "'Inter', -apple-system, BlinkMacSystemFont, sans-serif",
         userSelect: 'text',
@@ -287,7 +287,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
       <header
         style={{
           height: 60,
-          backgroundColor: '#0A0F14',
+          backgroundColor: '#061A44',
           borderBottom: '1px solid rgba(255,255,255,0.08)',
           display: 'flex',
           alignItems: 'center',
@@ -308,7 +308,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
           >
             <img
               src="/logo-horizontal-white.png"
-              alt="Kavro Drive"
+              alt="Urbre"
               style={{ height: 24, width: 'auto', display: 'block', objectFit: 'contain' }}
             />
           </button>
@@ -340,7 +340,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
       {/* Bloco Superior Compacto: Qual App + Ação Imediata */}
       <section
         style={{
-          backgroundColor: '#0A0F14',
+          backgroundColor: '#061A44',
           paddingTop: isMobile ? 22 : 34,
           paddingBottom: isMobile ? 26 : 38,
           borderBottom: '1px solid rgba(255,255,255,0.08)',
@@ -376,7 +376,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                     borderRadius: 6,
                     border: 'none',
                     backgroundColor: active ? '#FFFFFF' : 'transparent',
-                    color: active ? '#0A0F14' : '#94A3B8',
+                    color: active ? '#061A44' : '#94A3B8',
                     fontSize: '0.84rem',
                     fontWeight: 700,
                     cursor: 'pointer',
@@ -433,8 +433,8 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                       padding: '0 18px',
                       borderRadius: 8,
                       border: 'none',
-                      backgroundColor: '#76D800',
-                      color: '#0A0F14',
+                      backgroundColor: '#0A6CFF',
+                      color: '#061A44',
                       fontSize: '0.86rem',
                       fontWeight: 800,
                       cursor: 'pointer',
@@ -460,8 +460,8 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                         ? '1px solid rgba(255,255,255,0.22)'
                         : 'none',
                     backgroundColor:
-                      deferredPrompt && !isStandalone ? 'transparent' : '#76D800',
-                    color: deferredPrompt && !isStandalone ? '#FFFFFF' : '#0A0F14',
+                      deferredPrompt && !isStandalone ? 'transparent' : '#0A6CFF',
+                    color: deferredPrompt && !isStandalone ? '#FFFFFF' : '#061A44',
                     fontSize: '0.86rem',
                     fontWeight: 800,
                     cursor: 'pointer',
@@ -492,7 +492,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                     gap: 6,
                   }}
                 >
-                  {copiedLink ? <Check size={14} color="#76D800" /> : <Copy size={14} />}
+                  {copiedLink ? <Check size={14} color="#0A6CFF" /> : <Copy size={14} />}
                   <span>{copiedLink ? 'Link copiado' : 'Copiar link'}</span>
                 </button>
               </div>
@@ -533,7 +533,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
       <section
         style={{
           backgroundColor: '#FFFFFF',
-          color: '#0A0F14',
+          color: '#061A44',
           paddingTop: isMobile ? 24 : 38,
           paddingBottom: isMobile ? 36 : 52,
         }}
@@ -567,7 +567,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                     padding: '0 8px',
                     borderRadius: 7,
                     border: 'none',
-                    backgroundColor: active ? '#0A0F14' : 'transparent',
+                    backgroundColor: active ? '#061A44' : 'transparent',
                     color: active ? '#FFFFFF' : '#475569',
                     fontSize: isMobile ? '0.78rem' : '0.84rem',
                     fontWeight: 700,
@@ -630,8 +630,8 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                       width: 26,
                       height: 26,
                       borderRadius: 6,
-                      backgroundColor: '#0A0F14',
-                      color: '#76D800',
+                      backgroundColor: '#061A44',
+                      color: '#0A6CFF',
                       fontSize: '0.78rem',
                       fontWeight: 800,
                       display: 'inline-flex',
@@ -644,7 +644,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                     {step.num}
                   </span>
                   <div>
-                    <div style={{ fontSize: '0.92rem', fontWeight: 700, color: '#0A0F14' }}>
+                    <div style={{ fontSize: '0.92rem', fontWeight: 700, color: '#061A44' }}>
                       {step.title}
                     </div>
                     <div style={{ fontSize: '0.82rem', color: '#475569', marginTop: 2, lineHeight: 1.45 }}>
@@ -719,8 +719,8 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                       style={{
                         padding: '7px 10px',
                         borderRadius: 6,
-                        backgroundColor: '#76D800',
-                        color: '#0A0F14',
+                        backgroundColor: '#0A6CFF',
+                        color: '#061A44',
                         fontSize: '0.78rem',
                         fontWeight: 800,
                         display: 'flex',
@@ -750,8 +750,8 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                       style={{
                         padding: '7px 10px',
                         borderRadius: 6,
-                        backgroundColor: '#76D800',
-                        color: '#0A0F14',
+                        backgroundColor: '#0A6CFF',
+                        color: '#061A44',
                         fontSize: '0.78rem',
                         fontWeight: 800,
                         display: 'flex',
@@ -773,7 +773,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
                       }}
                     >
                       <span>Barra do Safari →</span>
-                      <Share size={13} color="#76D800" />
+                      <Share size={13} color="#0A6CFF" />
                     </div>
                   </div>
                 )}
@@ -828,7 +828,7 @@ export const InstallPwaTutorialScreen: React.FC<InstallPwaTutorialScreenProps> =
               gap: 8,
             }}
           >
-            <span>© {CURRENT_YEAR} {config.companyName || 'Kavro Drive'}</span>
+            <span>© {CURRENT_YEAR} {config.companyName || 'Urbre'}</span>
             <span>Acesso oficial Web &amp; PWA</span>
           </div>
         </div>

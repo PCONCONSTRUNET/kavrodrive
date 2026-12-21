@@ -317,7 +317,7 @@ async function searchWithNominatim({ q }) {
   const res = await fetchJsonWithTimeout(nUrl, {
     headers: {
       'Accept-Language': 'pt-BR,pt;q=0.9',
-      'User-Agent': `KavroDrive/1.0 (+${originUrl})`
+      'User-Agent': `Urbre/1.0 (+${originUrl})`
     }
   }, 3200);
   if (res.status === 429 || res.status === 403) {
@@ -480,7 +480,7 @@ async function reverseGeocode({ lat, lng }) {
       const nRes = await fetchJsonWithTimeout(nUrl, {
         headers: {
           'Accept-Language': 'pt-BR,pt;q=0.9',
-          'User-Agent': `KavroDrive/1.0 (+${originUrl})`
+          'User-Agent': `Urbre/1.0 (+${originUrl})`
         }
       }, 3400);
       if (nRes.status === 429 || nRes.status === 403) {

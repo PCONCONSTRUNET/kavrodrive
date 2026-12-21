@@ -55,8 +55,8 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
     if (navigator.share) {
       navigator
         .share({
-          title: `Perfil & Frota Verificada - ${driverName} (Kavro Drive)`,
-          text: `Confira o perfil verificado e o veículo aprovado de ${driverName} na Kavro Drive.`,
+          title: `Perfil & Frota Verificada - ${driverName} (Urbre)`,
+          text: `Confira o perfil verificado e o veículo aprovado de ${driverName} na Urbre.`,
           url: fleetUrl,
         })
         .catch(() => {});
@@ -104,7 +104,7 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
         {/* ── HEADER FIXO ESCURO COM SELO DE AUDITORIA ── */}
         <div
           style={{
-            backgroundColor: '#121A21',
+            backgroundColor: '#0A2358',
             color: '#FFFFFF',
             padding: '12px 16px',
             display: 'flex',
@@ -120,12 +120,12 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
                 width: 28,
                 height: 28,
                 borderRadius: 8,
-                backgroundColor: 'rgba(118, 216, 0, 0.16)',
-                border: '1px solid rgba(118, 216, 0, 0.4)',
+                backgroundColor: 'rgba(10, 108, 255, 0.16)',
+                border: '1px solid rgba(10, 108, 255, 0.4)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#76D800',
+                color: '#0A6CFF',
               }}
             >
               <ShieldCheck size={16} />
@@ -135,7 +135,7 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
                 style={{
                   fontSize: '0.6rem',
                   fontWeight: 800,
-                  color: '#76D800',
+                  color: '#0A6CFF',
                   textTransform: 'uppercase',
                   letterSpacing: '0.04em',
                 }}
@@ -157,8 +157,8 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
                 height: 28,
                 padding: '0 9px',
                 borderRadius: 999,
-                backgroundColor: copiedFleetLink ? '#76D800' : 'rgba(255,255,255,0.1)',
-                color: copiedFleetLink ? '#121A21' : '#FFFFFF',
+                backgroundColor: copiedFleetLink ? '#0A6CFF' : 'rgba(255,255,255,0.1)',
+                color: copiedFleetLink ? '#0A2358' : '#FFFFFF',
                 border: 'none',
                 fontSize: '0.68rem',
                 fontWeight: 800,
@@ -228,8 +228,8 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
                       height: 52,
                       borderRadius: '50%',
                       objectFit: 'cover',
-                      border: '2px solid #76D800',
-                      boxShadow: '0 2px 8px rgba(118, 216, 0, 0.25)',
+                      border: '2px solid #0A6CFF',
+                      boxShadow: '0 2px 8px rgba(10, 108, 255, 0.25)',
                     }}
                   />
                 ) : (
@@ -238,9 +238,9 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
                       width: 52,
                       height: 52,
                       borderRadius: '50%',
-                      backgroundColor: '#121A21',
-                      color: '#76D800',
-                      border: '2px solid #76D800',
+                      backgroundColor: '#0A2358',
+                      color: '#0A6CFF',
+                      border: '2px solid #0A6CFF',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -355,7 +355,7 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
             {/* Botões de Contato Direto com o Motorista */}
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
               <a
-                href={`https://wa.me/${cleanWhatsapp}?text=Ol%C3%A1%20${encodeURIComponent(driverName)},%20vi%20seu%20perfil%20verificado%20na%20Kavro%20Drive!`}
+                href={`https://wa.me/${cleanWhatsapp}?text=Ol%C3%A1%20${encodeURIComponent(driverName)},%20vi%20seu%20perfil%20verificado%20na%20Urbre!`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -382,7 +382,7 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
                 style={{
                   height: 34,
                   borderRadius: 8,
-                  backgroundColor: '#121A21',
+                  backgroundColor: '#0A2358',
                   color: '#FFFFFF',
                   fontSize: '0.74rem',
                   fontWeight: 800,
@@ -393,7 +393,7 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
                   textDecoration: 'none',
                 }}
               >
-                <Phone size={13} color="#76D800" />
+                <Phone size={13} color="#0A6CFF" />
                 <span>Ligar</span>
               </a>
             </div>
@@ -433,18 +433,18 @@ export const DriverPublicAuditModal: React.FC<DriverPublicAuditModalProps> = ({
           >
             <div
               style={{
-                backgroundColor: '#121A21',
+                backgroundColor: '#0A2358',
                 color: '#FFFFFF',
                 borderRadius: 12,
                 padding: '8px 4px',
                 textAlign: 'center',
-                border: '1px solid #2C3E50',
+                border: '1px solid #264A8F',
               }}
             >
               <div style={{ fontSize: '0.55rem', color: '#94A3B8', fontWeight: 800, textTransform: 'uppercase' }}>
                 Finalizadas
               </div>
-              <div style={{ fontSize: '1.05rem', fontWeight: 900, color: '#76D800', marginTop: 1 }}>
+              <div style={{ fontSize: '1.05rem', fontWeight: 900, color: '#0A6CFF', marginTop: 1 }}>
                 {totalCompleted}
               </div>
               <div style={{ fontSize: '0.55rem', color: '#CBD5E1' }}>Concluídas</div>

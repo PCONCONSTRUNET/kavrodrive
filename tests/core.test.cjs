@@ -2688,12 +2688,12 @@ test('Perfil Familiar (Adolescentes 12-18 anos): trava idade/termos, gera link r
 });
 
 test('2 Tipos de Categoria (Padrao vs Entregas): somente 2 opcoes, validacao de entrega, tarifa, preferencias do motorista e rastreio', async () => {
-  // 1) Normalização consolida categorias legadas (KAVRO GO / PLUS / EXEC) para estritamente 2 opções: Padrão e Entregas
+  // 1) Normalização consolida categorias legadas (URBRE GO / PLUS / EXEC) para estritamente 2 opções: Padrão e Entregas
   const legacyOnlyPadrao = finance.normalizeCategoriesServer({
     rideCategories: [
-      { id: 'kavro_go', name: 'KAVRO GO' },
-      { id: 'kavro_plus', name: 'KAVRO PLUS' },
-      { id: 'kavro_exec', name: 'KAVRO EXEC' }
+      { id: 'kavro_go', name: 'URBRE GO' },
+      { id: 'kavro_plus', name: 'URBRE PLUS' },
+      { id: 'kavro_exec', name: 'URBRE EXEC' }
     ]
   });
   assert.equal(legacyOnlyPadrao.length, 2);
@@ -2751,7 +2751,7 @@ test('2 Tipos de Categoria (Padrao vs Entregas): somente 2 opcoes, validacao de 
   const drvObj = await finance.getDriverById(drvReg.json.driver.id);
   await finance.saveDriverRecord({ ...drvObj, approvalStatus: 'aprovado', kyc: { status: 'aprovado' }, isOnline: true });
 
-  // 3) Preferências do motorista: desmarcar KAVRO ENTREGAS via disabledCategoryIds persiste e pode ser reativado
+  // 3) Preferências do motorista: desmarcar URBRE ENTREGAS via disabledCategoryIds persiste e pode ser reativado
   const prefOff = await apiJson(`/api/drivers/${encodeURIComponent(drvObj.id)}`, {
     method: 'PATCH',
     headers: { 'x-driver-token': drvReg.json.driverToken },
@@ -3695,7 +3695,7 @@ test('Parceiros e Patrocinadores da Home: auditoria registra diff e GET /api/con
       kind: 'parceiro',
       displayMode: 'banner',
       imageUrl: 'https://cdn.kavro.test/banner-mercado.jpg',
-      subtitle: 'Entregas no mesmo dia pela Kavro',
+      subtitle: 'Entregas no mesmo dia pela Urbre',
       active: true,
       sortOrder: 2
     },
@@ -3973,10 +3973,10 @@ test('Notificacoes segmentadas: Admin envia direto para passageiro/motorista e p
   assert.ok(admNotifs.some(n => n.title === '🎉 Cupom Especial'));
   assert.ok(admNotifs.some(n => n.title === '🔐 Interno Admin Broadcast'));
 
-  // Admin dispara Push para TODOS (incluindo titulo padrao 'Kavro Drive' e Painel Master Donos)
+  // Admin dispara Push para TODOS (incluindo titulo padrao 'Urbre' e Painel Master Donos)
   const bCastTodos = await push.broadcastManualPush({
     audience: 'todos',
-    title: 'Kavro Drive',
+    title: 'Urbre',
     message: 'Comunicado geral para Passageiros, Motoristas e Donos!'
   });
   assert.equal(bCastTodos.ok, true);
@@ -3996,7 +3996,7 @@ test('Notificacoes segmentadas: Admin envia direto para passageiro/motorista e p
           enabled: false,
           audience: 'cliente',
           event: 'new_ride',
-          title: 'Kavro Drive',
+          title: 'Urbre',
           message: 'Desativado teste'
         }
       }
@@ -4040,7 +4040,7 @@ test('Notificacoes segmentadas: Admin envia direto para passageiro/motorista e p
   });
   assert.equal(cliNotifsAfterRide.status, 200);
   assert.ok(cliNotifsAfterRide.json.some(n => n.rideId === rideRes.json.ride.id));
-  assert.ok(cliNotifsAfterRide.json.some(n => n.title === 'Kavro Drive' && n.message.includes('Comunicado geral')));
+  assert.ok(cliNotifsAfterRide.json.some(n => n.title === 'Urbre' && n.message.includes('Comunicado geral')));
 });
 
 test('Regra de Saque PIX do Motorista: padrao somente Sexta-feira, edicao de dias no Admin e habilitar/desabilitar botao', async () => {
@@ -4596,7 +4596,7 @@ test('OneSignal Push usa novas credenciais dinamica e corretamente em /api/healt
       return originalFetch(url, init);
     };
 
-    const out = await push.sendToExternalIds(['up-admin'], 'Kavro Drive', 'Teste ativo!', { url: '/administracion' });
+    const out = await push.sendToExternalIds(['up-admin'], 'Urbre', 'Teste ativo!', { url: '/administracion' });
     assert.equal(out.id, 'notif-test-123');
     assert.equal(captured.length, 1);
     assert.equal(captured[0].headers.Authorization, 'Key os_v2_app_unit_test_dummy_key');
@@ -4804,7 +4804,7 @@ test('Gateway Mercado Pago: config persistida, ativar/desativar, máscara, PIX, 
       webhookSecret: 'mp_wh_secret_kavro_123',
       useForCard: true,
       useForPassengerPix: true,
-      statementDescriptor: 'KAVRO TEST'
+      statementDescriptor: 'URBRE TEST'
     });
     assert.equal(savedMp.enabled, true);
 

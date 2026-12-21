@@ -35,20 +35,20 @@ function driverExternalId(driverId, phone) {
 
 // Modelos padrão (o admin pode editar/desativar/criar novos no painel -> config.pushTemplates)
 const DEFAULT_TEMPLATES = {
-  admin_new_ride:         { enabled: true, audience: 'admin',     event: 'new_ride',         title: 'Kavro Drive', message: '🚗 Nova corrida: {cliente} solicitou para {data} às {hora} • {valor}' },
-  admin_ride_cancelled:   { enabled: true, audience: 'admin',     event: 'ride_cancelled',   title: 'Kavro Drive', message: '❌ Corrida {id} de {cliente} ({data} às {hora}) foi cancelada.' },
-  admin_pix_paid:         { enabled: true, audience: 'admin',     event: 'pix_paid',         title: 'Kavro Drive', message: '💰 PIX recebido: {cliente} pagou {valor} • Corrida {id}.' },
-  admin_payment_pending:  { enabled: true, audience: 'admin',     event: 'new_ride',         title: 'Kavro Drive', message: '🧾 Pagamento pendente: {cliente} vai pagar {valor} em {pagamento}.' },
-  driver_new_ride:        { enabled: true, audience: 'motorista', event: 'new_ride',         title: 'Kavro Drive', message: '🚗 Nova corrida disponível! {cliente} • {origem} ➔ {destino} ({valor})' },
-  client_ride_booked:     { enabled: true, audience: 'cliente',   event: 'new_ride',         title: 'Kavro Drive', message: '✅ Corrida {id} solicitada para {data} às {hora}. Aguardando confirmação!' },
-  client_ride_confirmed:  { enabled: true, audience: 'cliente',   event: 'ride_confirmed',   title: 'Kavro Drive', message: '✅ Corrida {id} confirmada pelo motorista para {data} às {hora}!' },
-  client_ride_started:    { enabled: true, audience: 'cliente',   event: 'driver_on_way',    title: 'Kavro Drive', message: '🚗 {motorista} iniciou o deslocamento até você ({origem}). Acompanhe no GPS!' },
-  client_ride_in_progress:{ enabled: true, audience: 'cliente',   event: 'ride_in_progress', title: 'Kavro Drive', message: '🚀 Embarque realizado! Sua viagem {id} rumo a {destino} está em andamento.' },
-  client_ride_finished:   { enabled: true, audience: 'cliente',   event: 'ride_finished',    title: 'Kavro Drive', message: '🏁 Viagem {id} concluída! Obrigado por viajar com a Kavro Drive.' },
-  client_ride_cancelled:  { enabled: true, audience: 'cliente',   event: 'ride_cancelled',   title: 'Kavro Drive', message: '❌ Sua corrida {id} de {data} às {hora} foi cancelada.' },
-  client_payment_approved:{ enabled: true, audience: 'cliente',   event: 'payment_approved', title: 'Kavro Drive', message: '✅ Pagamento aprovado de {valor} ({pagamento}). Obrigado!' },
-  client_pix_approved:    { enabled: true, audience: 'cliente',   event: 'pix_paid',         title: 'Kavro Drive', message: '✅ PIX de {valor} confirmado automaticamente! Corrida {id} garantida.' },
-  client_reminder:        { enabled: true, audience: 'cliente',   event: 'reminder',         title: 'Kavro Drive', message: '⏰ Sua corrida começa em {minutos} min ({hora} em {origem}). Esteja pronto!', minutesBefore: 30 },
+  admin_new_ride:         { enabled: true, audience: 'admin',     event: 'new_ride',         title: 'Urbre', message: '🚗 Nova corrida: {cliente} solicitou para {data} às {hora} • {valor}' },
+  admin_ride_cancelled:   { enabled: true, audience: 'admin',     event: 'ride_cancelled',   title: 'Urbre', message: '❌ Corrida {id} de {cliente} ({data} às {hora}) foi cancelada.' },
+  admin_pix_paid:         { enabled: true, audience: 'admin',     event: 'pix_paid',         title: 'Urbre', message: '💰 PIX recebido: {cliente} pagou {valor} • Corrida {id}.' },
+  admin_payment_pending:  { enabled: true, audience: 'admin',     event: 'new_ride',         title: 'Urbre', message: '🧾 Pagamento pendente: {cliente} vai pagar {valor} em {pagamento}.' },
+  driver_new_ride:        { enabled: true, audience: 'motorista', event: 'new_ride',         title: 'Urbre', message: '🚗 Nova corrida disponível! {cliente} • {origem} ➔ {destino} ({valor})' },
+  client_ride_booked:     { enabled: true, audience: 'cliente',   event: 'new_ride',         title: 'Urbre', message: '✅ Corrida {id} solicitada para {data} às {hora}. Aguardando confirmação!' },
+  client_ride_confirmed:  { enabled: true, audience: 'cliente',   event: 'ride_confirmed',   title: 'Urbre', message: '✅ Corrida {id} confirmada pelo motorista para {data} às {hora}!' },
+  client_ride_started:    { enabled: true, audience: 'cliente',   event: 'driver_on_way',    title: 'Urbre', message: '🚗 {motorista} iniciou o deslocamento até você ({origem}). Acompanhe no GPS!' },
+  client_ride_in_progress:{ enabled: true, audience: 'cliente',   event: 'ride_in_progress', title: 'Urbre', message: '🚀 Embarque realizado! Sua viagem {id} rumo a {destino} está em andamento.' },
+  client_ride_finished:   { enabled: true, audience: 'cliente',   event: 'ride_finished',    title: 'Urbre', message: '🏁 Viagem {id} concluída! Obrigado por viajar com a Urbre.' },
+  client_ride_cancelled:  { enabled: true, audience: 'cliente',   event: 'ride_cancelled',   title: 'Urbre', message: '❌ Sua corrida {id} de {data} às {hora} foi cancelada.' },
+  client_payment_approved:{ enabled: true, audience: 'cliente',   event: 'payment_approved', title: 'Urbre', message: '✅ Pagamento aprovado de {valor} ({pagamento}). Obrigado!' },
+  client_pix_approved:    { enabled: true, audience: 'cliente',   event: 'pix_paid',         title: 'Urbre', message: '✅ PIX de {valor} confirmado automaticamente! Corrida {id} garantida.' },
+  client_reminder:        { enabled: true, audience: 'cliente',   event: 'reminder',         title: 'Urbre', message: '⏰ Sua corrida começa em {minutos} min ({hora} em {origem}). Esteja pronto!', minutesBefore: 30 },
 };
 
 const PAYMENT_LABEL = {
@@ -433,7 +433,7 @@ async function notify(templateKey, ride, extra = {}) {
   if (!t || !t.enabled) return null;
   const audience = t.audience || 'cliente';
   const storedAudience = audience === 'todos' ? 'ambos' : audience;
-  const renderedTitle = fill(t.title || 'Kavro Drive', ride, extra) || 'Kavro Drive';
+  const renderedTitle = fill(t.title || 'Urbre', ride, extra) || 'Urbre';
   const renderedMessage = fill(t.message, ride, extra);
   const url =
     t.url ||
@@ -583,11 +583,11 @@ async function broadcastManualPush({
   includeAdmin = false,
   targetClientId = null,
   targetDriverId = null,
-  title = 'Kavro Drive',
+  title = 'Urbre',
   message,
   url
 } = {}) {
-  const cleanTitle = String(title || 'Kavro Drive').trim() || 'Kavro Drive';
+  const cleanTitle = String(title || 'Urbre').trim() || 'Urbre';
   const cleanMessage = String(message || '').trim();
   if (!cleanMessage) {
     throw new Error('Mensagem da notificação Push é obrigatória.');

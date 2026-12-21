@@ -178,7 +178,7 @@ export const VehiclePhotoPreview: React.FC<VehiclePhotoPreviewProps> = ({
             </div>
           </div>
         ) : (
-          /* Veículo Elétrico Minimalista de Estúdio (fallback fotorrealista Kavro Drive) */
+          /* Veículo Elétrico Minimalista de Estúdio (fallback fotorrealista Urbre) */
           <div
             style={{
               width: '100%',
@@ -222,7 +222,7 @@ export const VehiclePhotoPreview: React.FC<VehiclePhotoPreviewProps> = ({
                 top: 8,
                 left: 10,
                 backgroundColor: 'rgba(11,18,24,0.82)',
-                border: '1px solid rgba(118,216,0,0.3)',
+                border: '1px solid rgba(10, 108, 255,0.3)',
                 color: '#E2E8F0',
                 fontSize: '0.64rem',
                 fontWeight: 700,
@@ -256,7 +256,7 @@ export const VehiclePhotoPreview: React.FC<VehiclePhotoPreviewProps> = ({
       <div
         style={{
           padding: isCompact ? '8px 12px' : '12px 16px',
-          backgroundColor: '#121A21',
+          backgroundColor: '#0A2358',
           borderTop: '1px solid #1E293B',
           display: 'flex',
           alignItems: 'center',
@@ -271,7 +271,7 @@ export const VehiclePhotoPreview: React.FC<VehiclePhotoPreviewProps> = ({
               style={{
                 fontSize: isCompact ? '0.62rem' : '0.68rem',
                 fontWeight: 800,
-                color: '#76D800',
+                color: '#0A6CFF',
                 textTransform: 'uppercase',
                 letterSpacing: '0.04em',
               }}

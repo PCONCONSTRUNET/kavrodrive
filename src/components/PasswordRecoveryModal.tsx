@@ -239,7 +239,7 @@ export const PasswordRecoveryModal: React.FC<PasswordRecoveryModalProps> = ({
 
             {cleanWa && (
               <a
-                href={`https://wa.me/${cleanWa}?text=${encodeURIComponent(`Olá! Preciso de ajuda para recuperar minha conta ${role === 'driver' ? 'de motorista' : 'de passageiro'} no Kavro Drive.`)}`}
+                href={`https://wa.me/${cleanWa}?text=${encodeURIComponent(`Olá! Preciso de ajuda para recuperar minha conta ${role === 'driver' ? 'de motorista' : 'de passageiro'} no Urbre.`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

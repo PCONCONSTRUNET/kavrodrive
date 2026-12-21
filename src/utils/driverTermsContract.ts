@@ -9,7 +9,7 @@ export const DRIVER_TERMS_CONTRACT_TITLE = 'TERMOS E CONDIÇÕES DE USO — MOTO
 export const DRIVER_TERMS_AFFIRMATIVE_TEXT =
   'Li e concordo integralmente com os Termos e Condições de Uso — Motorista Parceiro (Versão 0.1) e autorizo o registro eletrônico da minha aceitação.';
 
-export const DRIVER_TERMS_RAW_TEXT = `# KAVRO DRIVE
+export const DRIVER_TERMS_RAW_TEXT = `# URBRE
 ## TERMOS E CONDIÇÕES DE USO — MOTORISTA PARCEIRO
 
 Versão: 0.1 — Minuta jurídica para revisão
@@ -20,7 +20,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 ### CLÁUSULA 1 — IDENTIFICAÇÃO DAS PARTES
 
-1.1. Estes Termos e Condições regulam a utilização da plataforma digital KAVRO DRIVE pelo motorista parceiro, estabelecendo direitos, deveres, condições comerciais e regras de segurança.
+1.1. Estes Termos e Condições regulam a utilização da plataforma digital URBRE pelo motorista parceiro, estabelecendo direitos, deveres, condições comerciais e regras de segurança.
 
 1.2. A plataforma é operada por:
 - Razão social: [RAZÃO SOCIAL DA EMPRESA OPERADORA]
@@ -35,7 +35,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 ### CLÁUSULA 2 — OBJETO DO CONTRATO
 
-2.1. A KAVRO DRIVE disponibiliza uma plataforma tecnológica destinada a aproximar passageiros e motoristas, permitindo a solicitação, organização, acompanhamento e gestão de viagens.
+2.1. A URBRE disponibiliza uma plataforma tecnológica destinada a aproximar passageiros e motoristas, permitindo a solicitação, organização, acompanhamento e gestão de viagens.
 
 2.2. Os serviços tecnológicos poderão incluir:
 - Cadastro e verificação de motoristas.
@@ -48,7 +48,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 - Atendimento e gestão de incidentes.
 - Sistemas de avaliação e segurança.
 
-2.3. A prestação do transporte ocorrerá conforme as condições estabelecidas neste instrumento, a legislação aplicável e o modelo operacional efetivamente adotado pela KAVRO.
+2.3. A prestação do transporte ocorrerá conforme as condições estabelecidas neste instrumento, a legislação aplicável e o modelo operacional efetivamente adotado pela URBRE.
 
 2.4. Nenhuma disposição deste contrato afasta responsabilidades legalmente atribuídas à plataforma ou ao motorista.
 
@@ -62,7 +62,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 3.4. A aceitação deste instrumento não constitui, por si só, reconhecimento ou afastamento de vínculo de emprego, matéria que dependerá da legislação e das circunstâncias reais da prestação dos serviços.
 
-3.5. A KAVRO deverá manter suas práticas operacionais coerentes com o modelo contratual adotado.
+3.5. A URBRE deverá manter suas práticas operacionais coerentes com o modelo contratual adotado.
 
 ### CLÁUSULA 4 — REQUISITOS PARA CADASTRO
 
@@ -85,7 +85,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 4.4. A apresentação dos documentos não garante aprovação automática.
 
-4.5. A KAVRO poderá solicitar atualização documental sempre que houver vencimento, inconsistência, suspeita fundamentada de fraude ou exigência legal.
+4.5. A URBRE poderá solicitar atualização documental sempre que houver vencimento, inconsistência, suspeita fundamentada de fraude ou exigência legal.
 
 ### CLÁUSULA 5 — VERIFICAÇÃO DE IDENTIDADE E APROVAÇÃO
 
@@ -111,7 +111,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 6.4. A plataforma poderá exigir autenticação adicional e revalidação de identidade em operações sensíveis.
 
-6.5. A KAVRO deverá implementar mecanismos proporcionais de segurança para proteger contas e informações.
+6.5. A URBRE deverá implementar mecanismos proporcionais de segurança para proteger contas e informações.
 
 6.6. Em caso de comprometimento da conta, poderão ser adotadas restrições temporárias, com comunicação e procedimento de recuperação.
 
@@ -125,13 +125,13 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 7.4. Não será permitido realizar viagens com veículo diverso do cadastrado e aprovado.
 
-7.5. Alterações de placa, modelo ou características relevantes deverão ser comunicadas à KAVRO.
+7.5. Alterações de placa, modelo ou características relevantes deverão ser comunicadas à URBRE.
 
 7.6. O uso de veículo irregular poderá resultar na suspensão da autorização para receber corridas, até a correção da situação.
 
 ### CLÁUSULA 8 — CATEGORIAS DE CORRIDAS
 
-8.1. A KAVRO poderá disponibilizar as categorias KAVRO GO, KAVRO PLUS e KAVRO EXEC, conforme sua implantação.
+8.1. A URBRE poderá disponibilizar as categorias URBRE GO, URBRE PLUS e URBRE EXEC, conforme sua implantação.
 
 8.2. Cada categoria poderá possuir requisitos específicos de veículo, documentação, avaliação e experiência.
 
@@ -197,13 +197,13 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 ### CLÁUSULA 13 — COMISSÃO DA PLATAFORMA
 
-13.1. Pela utilização dos serviços tecnológicos e de intermediação, a KAVRO poderá receber uma comissão sobre corridas elegíveis.
+13.1. Pela utilização dos serviços tecnológicos e de intermediação, a URBRE poderá receber uma comissão sobre corridas elegíveis.
 
 13.2. A taxa aplicável deverá ser informada ao motorista antes da sua utilização nas condições comerciais pertinentes.
 
 13.3. Como parâmetro comercial inicialmente definido, nas corridas pagas com cartão de crédito à vista, a comissão será de 12% sobre a tarifa elegível da corrida, cabendo 88% ao motorista, ressalvados ajustes devidamente identificados.
 
-13.4. Nesta modalidade, o custo ordinário de processamento do cartão será suportado pela KAVRO dentro da sua comissão, conforme o modelo comercial estabelecido.
+13.4. Nesta modalidade, o custo ordinário de processamento do cartão será suportado pela URBRE dentro da sua comissão, conforme o modelo comercial estabelecido.
 
 13.5. O pagamento por cartão de crédito não poderá ser parcelado no aplicativo enquanto essa restrição comercial estiver vigente.
 
@@ -215,7 +215,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 ### CLÁUSULA 14 — PROCESSAMENTO DOS PAGAMENTOS
 
-14.1. Os pagamentos eletrónicos poderão ser processados por parceiros financeiros contratados pela KAVRO.
+14.1. Os pagamentos eletrónicos poderão ser processados por parceiros financeiros contratados pela URBRE.
 
 14.2. A cobrança estará sujeita às regras técnicas, financeiras e de segurança dos prestadores de pagamento.
 
@@ -223,7 +223,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 14.4. Os valores destinados ao motorista deverão ser identificados e contabilizados individualmente.
 
-14.5. A KAVRO deverá disponibilizar informações compreensíveis sobre pagamentos aprovados, pendentes, contestados ou reembolsados.
+14.5. A URBRE deverá disponibilizar informações compreensíveis sobre pagamentos aprovados, pendentes, contestados ou reembolsados.
 
 14.6. Os prazos de disponibilização financeira dependerão das condições efetivamente oferecidas pela estrutura de pagamento contratada, sem promessa de recebimento imediato não suportada pelo serviço.
 
@@ -233,7 +233,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 15.2. Os valores poderão ser classificados como disponíveis, pendentes de liquidação, em contestação ou sujeitos a ajustes devidamente fundamentados.
 
-15.3. O painel financeiro será um instrumento de acompanhamento e não deverá ser apresentado como conta bancária ou conta de pagamento própria da KAVRO sem a estrutura regulatória correspondente.
+15.3. O painel financeiro será um instrumento de acompanhamento e não deverá ser apresentado como conta bancária ou conta de pagamento própria da URBRE sem a estrutura regulatória correspondente.
 
 15.4. Os pagamentos e repasses serão executados por instituições habilitadas, conforme o modelo contratado.
 
@@ -253,7 +253,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 16.5. Em caso de divergência de dados bancários, suspeita fundamentada de fraude ou indisponibilidade do prestador financeiro, a operação poderá ser temporariamente impedida, com comunicação e procedimento de regularização.
 
-16.6. A KAVRO deverá disponibilizar meios para contestação de falhas ou atrasos.
+16.6. A URBRE deverá disponibilizar meios para contestação de falhas ou atrasos.
 
 ### CLÁUSULA 17 — PAGAMENTOS EM DINHEIRO E COMISSÕES PENDENTES
 
@@ -263,7 +263,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 17.3. O motorista deverá confirmar corretamente os valores recebidos.
 
-17.4. Eventuais saldos de comissão devidos à KAVRO poderão ser compensados com créditos futuros, quando houver autorização contratual válida, transparência e respeito às normas aplicáveis.
+17.4. Eventuais saldos de comissão devidos à URBRE poderão ser compensados com créditos futuros, quando houver autorização contratual válida, transparência e respeito às normas aplicáveis.
 
 17.5. A plataforma deverá disponibilizar mecanismos de contestação de débitos incorretos.
 
@@ -275,7 +275,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 18.2. A existência de um chargeback não implica automaticamente fraude ou responsabilidade do motorista.
 
-18.3. Antes de imputar prejuízo ao motorista, a KAVRO deverá analisar os elementos disponíveis e a responsabilidade pela ocorrência.
+18.3. Antes de imputar prejuízo ao motorista, a URBRE deverá analisar os elementos disponíveis e a responsabilidade pela ocorrência.
 
 18.4. Quando houver indícios de conduta irregular do motorista, ele poderá apresentar esclarecimentos e provas.
 
@@ -308,7 +308,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 20.2. O motorista deverá cumprir suas obrigações legais de assistência, comunicação e cooperação com as autoridades.
 
-20.3. A ocorrência deverá ser comunicada à KAVRO pelos canais disponibilizados, tão logo seja razoavelmente possível.
+20.3. A ocorrência deverá ser comunicada à URBRE pelos canais disponibilizados, tão logo seja razoavelmente possível.
 
 20.4. A responsabilidade por danos será avaliada conforme a legislação, a conduta das partes, os elementos de prova e as circunstâncias do caso.
 
@@ -316,7 +316,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 20.6. A existência ou inexistência de cobertura contratada não afasta responsabilidades legais das partes.
 
-20.7. A KAVRO deverá informar com clareza eventuais coberturas securitárias que disponibilize, incluindo limites, exclusões e procedimentos para acionamento.
+20.7. A URBRE deverá informar com clareza eventuais coberturas securitárias que disponibilize, incluindo limites, exclusões e procedimentos para acionamento.
 
 ### CLÁUSULA 21 — SEGURANÇA DOS PASSAGEIROS
 
@@ -324,11 +324,11 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 21.2. É proibido utilizar a plataforma para praticar ilícitos ou facilitar atividades criminosas.
 
-21.3. Situações de ameaça, violência ou risco imediato deverão ser comunicadas às autoridades competentes e, quando possível, aos canais de suporte da KAVRO.
+21.3. Situações de ameaça, violência ou risco imediato deverão ser comunicadas às autoridades competentes e, quando possível, aos canais de suporte da URBRE.
 
 21.4. O motorista não poderá divulgar a localização, os contactos ou os dados pessoais dos passageiros para finalidades estranhas à viagem.
 
-21.5. A KAVRO poderá adotar medidas de proteção compatíveis com a legislação, inclusive suspensão preventiva de funcionalidades em situações de risco relevante.
+21.5. A URBRE poderá adotar medidas de proteção compatíveis com a legislação, inclusive suspensão preventiva de funcionalidades em situações de risco relevante.
 
 ### CLÁUSULA 22 — AVALIAÇÕES E QUALIDADE
 
@@ -362,7 +362,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 ### CLÁUSULA 24 — SUSPENSÃO E BLOQUEIO DE CONTAS
 
-24.1. A KAVRO poderá suspender temporariamente funcionalidades ou o acesso à conta quando houver fundamento legítimo relacionado à segurança, irregularidade documental, fraude ou descumprimento contratual.
+24.1. A URBRE poderá suspender temporariamente funcionalidades ou o acesso à conta quando houver fundamento legítimo relacionado à segurança, irregularidade documental, fraude ou descumprimento contratual.
 
 24.2. Sempre que possível, a medida deverá ser precedida ou acompanhada de comunicação adequada sobre seus motivos.
 
@@ -378,7 +378,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 25.1. O motorista poderá solicitar o encerramento de sua conta pelos canais disponibilizados.
 
-25.2. A KAVRO poderá encerrar a relação contratual nas hipóteses legalmente admissíveis, observadas as regras de comunicação e contestação aplicáveis.
+25.2. A URBRE poderá encerrar a relação contratual nas hipóteses legalmente admissíveis, observadas as regras de comunicação e contestação aplicáveis.
 
 25.3. O encerramento não extingue automaticamente valores já devidos por qualquer das partes.
 
@@ -398,7 +398,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 ### CLÁUSULA 27 — PROTEÇÃO DE DADOS E PRIVACIDADE
 
-27.1. A KAVRO tratará dados pessoais apenas para finalidades legítimas, específicas e informadas.
+27.1. A URBRE tratará dados pessoais apenas para finalidades legítimas, específicas e informadas.
 
 27.2. Poderão ser tratados dados cadastrais, documentos, dados financeiros, informações de viagens, localização e elementos biométricos necessários à verificação de identidade.
 
@@ -418,7 +418,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 28.2. O motorista poderá responder por prejuízos comprovadamente causados por conduta dolosa ou culposa, quando presentes os pressupostos legais de responsabilidade.
 
-28.3. A KAVRO responderá pelos danos que lhe forem legalmente atribuíveis, incluindo situações decorrentes de falhas próprias da plataforma.
+28.3. A URBRE responderá pelos danos que lhe forem legalmente atribuíveis, incluindo situações decorrentes de falhas próprias da plataforma.
 
 28.4. A identificação de responsabilidades observará a legislação de consumo, transportes, proteção de dados e demais normas pertinentes.
 
@@ -428,7 +428,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 29.1. O aplicativo poderá sofrer interrupções técnicas, atualizações ou limitações operacionais.
 
-29.2. A KAVRO deverá adotar medidas razoáveis para assegurar a continuidade e a segurança dos serviços.
+29.2. A URBRE deverá adotar medidas razoáveis para assegurar a continuidade e a segurança dos serviços.
 
 29.3. Falhas técnicas deverão ser tratadas por procedimentos adequados, especialmente quando afetarem cobranças, corridas ou repasses.
 
@@ -438,7 +438,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 ### CLÁUSULA 30 — DIREITOS DE PROPRIEDADE INTELECTUAL
 
-30.1. A marca, o aplicativo, os sistemas, interfaces e demais elementos tecnológicos da KAVRO pertencem aos respectivos titulares dos direitos.
+30.1. A marca, o aplicativo, os sistemas, interfaces e demais elementos tecnológicos da URBRE pertencem aos respectivos titulares dos direitos.
 
 30.2. O motorista recebe autorização limitada de utilização da plataforma para as finalidades previstas neste contrato.
 
@@ -462,7 +462,7 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 
 ### CLÁUSULA 32 — COMUNICAÇÕES OFICIAIS
 
-32.1. A KAVRO poderá utilizar o próprio aplicativo, e-mail, notificações push e outros meios informados para comunicações contratuais e operacionais.
+32.1. A URBRE poderá utilizar o próprio aplicativo, e-mail, notificações push e outros meios informados para comunicações contratuais e operacionais.
 
 32.2. Comunicações relacionadas a medidas disciplinares, pagamentos e alterações contratuais relevantes deverão utilizar meios adequados de registro.
 
@@ -495,10 +495,10 @@ Situação: Documento em desenvolvimento — não publicar antes da revisão jur
 ### ANEXO I — CONDIÇÕES COMERCIAIS INICIAIS
 
 Cartão de crédito à vista:
-- Comissão KAVRO DRIVE: 12%.
+- Comissão URBRE: 12%.
 - Parcela do motorista: 88%.
 - Parcelamento: indisponível.
-- Custo ordinário de processamento do cartão: suportado pela KAVRO dentro da comissão.
+- Custo ordinário de processamento do cartão: suportado pela URBRE dentro da comissão.
 - Gateway: [INSTITUIÇÃO EFETIVAMENTE CONTRATADA].
 - Prazo de repasse: [DEFINIR CONFORME CONTRATO FINANCEIRO].
 - Tarifas de saque: [DEFINIR].

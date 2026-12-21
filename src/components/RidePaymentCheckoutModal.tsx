@@ -40,7 +40,7 @@ export const RidePaymentCheckoutModal: React.FC<RidePaymentCheckoutModalProps> =
 
   // Geração do Payload PIX Padrão Banco Central do Brasil
   const pixKey = config.pixKey || 'contato@kavrodrive.com.br';
-  const beneficiary = config.pixBeneficiary || config.companyName || 'Kavro Drive';
+  const beneficiary = config.pixBeneficiary || config.companyName || 'Urbre';
 
   const pixPayload = useMemo(() => {
     if (!ride) return '';
@@ -49,7 +49,7 @@ export const RidePaymentCheckoutModal: React.FC<RidePaymentCheckoutModalProps> =
       beneficiary,
       'BRASIL',
       ride.totalPrice,
-      ride.id.replace(/\D/g, '') || 'KAVRO'
+      ride.id.replace(/\D/g, '') || 'URBRE'
     );
   }, [pixKey, beneficiary, ride]);
 
@@ -119,7 +119,7 @@ export const RidePaymentCheckoutModal: React.FC<RidePaymentCheckoutModalProps> =
       {/* ── CABEÇALHO CLEAN E PROFISSIONAL ────── */}
       <div style={{
         backgroundColor: '#FFFFFF',
-        color: '#121A21',
+        color: '#0A2358',
         padding: 'calc(10px + env(safe-area-inset-top, 0px)) 16px 10px 16px',
         display: 'flex',
         alignItems: 'center',
@@ -150,9 +150,9 @@ export const RidePaymentCheckoutModal: React.FC<RidePaymentCheckoutModalProps> =
         </button>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-          <img src="/logo-icon.png" alt="Kavro" style={{ width: 26, height: 26, borderRadius: 7, objectFit: 'contain' }} />
+          <img src="/logo-icon.png" alt="Urbre" style={{ width: 26, height: 26, borderRadius: 7, objectFit: 'contain' }} />
           <div style={{ textAlign: 'left' }}>
-            <div style={{ fontSize: '0.88rem', fontWeight: 800, color: '#121A21', lineHeight: 1.1 }}>
+            <div style={{ fontSize: '0.88rem', fontWeight: 800, color: '#0A2358', lineHeight: 1.1 }}>
               {isClientView ? 'Pagamento da Viagem' : 'Recebimento da Corrida'}
             </div>
             <div style={{ fontSize: '0.68rem', color: '#64748B', fontWeight: 700 }}>
@@ -610,13 +610,13 @@ export const RidePaymentCheckoutModal: React.FC<RidePaymentCheckoutModalProps> =
                 fontSize: '0.9rem',
                 fontWeight: 800,
                 borderRadius: 12,
-                backgroundColor: '#121A21',
+                backgroundColor: '#0A2358',
                 color: '#FFFFFF',
                 border: 'none',
                 cursor: 'pointer'
               }}
             >
-              <CheckCircle2 size={18} color="#76D800" />
+              <CheckCircle2 size={18} color="#0A6CFF" />
               <span>Fechar Tela de Pagamento</span>
             </button>
           ) : (
@@ -634,11 +634,11 @@ export const RidePaymentCheckoutModal: React.FC<RidePaymentCheckoutModalProps> =
                 fontSize: '0.92rem',
                 fontWeight: 800,
                 borderRadius: 13,
-                backgroundColor: '#76D800',
-                color: '#121A21',
+                backgroundColor: '#0A6CFF',
+                color: '#FFFFFF',
                 border: 'none',
                 cursor: 'pointer',
-                boxShadow: '0 4px 14px rgba(118, 216, 0, 0.35)'
+                boxShadow: '0 4px 14px rgba(10, 108, 255, 0.35)'
               }}
             >
               <CheckCircle2 size={19} />

@@ -346,7 +346,7 @@ export const ClientMyRidesScreen: React.FC<ClientMyRidesScreenProps> = ({
               height: 34,
               borderRadius: '50%',
               backgroundColor: isFilterOpen || statusFilter !== 'todas' || showHidden ? '#0F172A' : '#F3F4F6',
-              color: isFilterOpen || statusFilter !== 'todas' || showHidden ? '#76D800' : '#0F172A',
+              color: isFilterOpen || statusFilter !== 'todas' || showHidden ? '#0A6CFF' : '#0F172A',
               border: '1px solid #E5E7EB',
               display: 'flex',
               alignItems: 'center',
@@ -392,7 +392,7 @@ export const ClientMyRidesScreen: React.FC<ClientMyRidesScreenProps> = ({
                   fontWeight: 700,
                   cursor: 'pointer',
                   backgroundColor: statusFilter === f.id ? '#0F172A' : '#FFFFFF',
-                  color: statusFilter === f.id ? '#76D800' : '#475569',
+                  color: statusFilter === f.id ? '#0A6CFF' : '#475569',
                   boxShadow: statusFilter === f.id ? 'none' : 'inset 0 0 0 1px #E2E8F0'
                 }}
               >
@@ -452,7 +452,7 @@ export const ClientMyRidesScreen: React.FC<ClientMyRidesScreenProps> = ({
             onClick={() => onBookNewRide()}
             style={{
               backgroundColor: '#0F172A',
-              color: '#76D800',
+              color: '#0A6CFF',
               border: 'none',
               borderRadius: 999,
               padding: '12px 22px',
@@ -641,7 +641,7 @@ export const ClientMyRidesScreen: React.FC<ClientMyRidesScreenProps> = ({
                             cursor: 'pointer'
                           }}
                         >
-                          <Navigation size={15} color="#76D800" />
+                          <Navigation size={15} color="#0A6CFF" />
                           <span>Acompanhar no GPS ao Vivo</span>
                         </button>
                       )}

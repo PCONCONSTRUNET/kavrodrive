@@ -1297,7 +1297,7 @@ export const AdminPlatformFinanceTab: React.FC<AdminPlatformFinanceTabProps> = (
                                     {isApprovedVeh ? 'Aprovado' : isPendingVeh ? 'Aguardando CRLV' : 'Recusado'}
                                   </span>
                                   {veh.isActive && (
-                                    <span style={{ padding: '2px 7px', borderRadius: 999, fontSize: '0.66rem', backgroundColor: '#0F172A', color: '#A3E635' }}>
+                                    <span style={{ padding: '2px 7px', borderRadius: 999, fontSize: '0.66rem', backgroundColor: '#0F172A', color: '#5AA2FF' }}>
                                       Ativo no dia
                                     </span>
                                   )}
@@ -1536,13 +1536,13 @@ export const AdminPlatformFinanceTab: React.FC<AdminPlatformFinanceTabProps> = (
                   </div>
                 </div>
 
-                {/* Painel de Pontuação Automática (Kavro Score) & Reputação */}
+                {/* Painel de Pontuação Automática (Urbre Score) & Reputação */}
                 <div style={{ padding: 16, borderRadius: 8, border: '1px solid #E2E8F0', backgroundColor: '#FFFFFF', display: 'flex', flexDirection: 'column', gap: 14 }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 10 }}>
                     <div>
                       <div style={{ fontSize: '0.86rem', fontWeight: 700, color: '#0F172A', display: 'flex', alignItems: 'center', gap: 7 }}>
                         <Sparkles size={15} color="#0F172A" />
-                        Pontuação Automática (Kavro Score) & Desempenho
+                        Pontuação Automática (Urbre Score) & Desempenho
                       </div>
                       <div style={{ fontSize: '0.73rem', color: '#64748B', marginTop: 2 }}>
                         {autoScore.ratedCount > 0
@@ -3284,7 +3284,7 @@ export const AdminPlatformFinanceTab: React.FC<AdminPlatformFinanceTabProps> = (
             <div style={{ fontSize: '0.72rem', fontWeight: 700, color: '#94A3B8', textTransform: 'uppercase' }}>
               Split em {periodMetrics.ridesCount} Corrida(s) ({currentCommPct}%)
             </div>
-            <div style={{ fontSize: '1.6rem', fontWeight: 900, color: '#A3E635', letterSpacing: '-0.02em' }}>
+            <div style={{ fontSize: '1.6rem', fontWeight: 900, color: '#5AA2FF', letterSpacing: '-0.02em' }}>
               {formatBRL(periodMetrics.driverNet)}
             </div>
             <div style={{ fontSize: '0.71rem', color: '#CBD5E1' }}>
@@ -3302,11 +3302,11 @@ export const AdminPlatformFinanceTab: React.FC<AdminPlatformFinanceTabProps> = (
           <div style={{ backgroundColor: '#0F172A', borderRadius: 12, padding: '16px 18px', border: '1px solid #1E293B', display: 'flex', flexDirection: 'column', gap: 8, color: '#FFFFFF' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <span style={{ fontSize: '0.74rem', fontWeight: 700, color: '#94A3B8', textTransform: 'uppercase' }}>Nosso Caixa Real (Conta)</span>
-              <span style={{ fontSize: '0.68rem', padding: '2px 7px', borderRadius: 999, backgroundColor: 'rgba(163,230,53,0.16)', color: '#A3E635', fontWeight: 700 }}>
+              <span style={{ fontSize: '0.68rem', padding: '2px 7px', borderRadius: 999, backgroundColor: 'rgba(163,230,53,0.16)', color: '#5AA2FF', fontWeight: 700 }}>
                 Tesouraria
               </span>
             </div>
-            <div style={{ fontSize: '1.65rem', fontWeight: 900, color: periodMetrics.cashBalance >= 0 ? '#A3E635' : '#F87171', letterSpacing: '-0.02em' }}>
+            <div style={{ fontSize: '1.65rem', fontWeight: 900, color: periodMetrics.cashBalance >= 0 ? '#5AA2FF' : '#F87171', letterSpacing: '-0.02em' }}>
               {formatBRL(periodMetrics.cashBalance)}
             </div>
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.71rem', color: '#CBD5E1', borderTop: '1px solid rgba(255,255,255,0.1)', paddingTop: 8 }}>

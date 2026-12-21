@@ -50,7 +50,7 @@ function defaultMercadoPagoConfig({ useEnvFallback = true } = {}) {
     webhookSecret: d.webhookSecret,
     useForCard: true,
     useForPassengerPix: true,
-    statementDescriptor: 'KAVRO DRIVE',
+    statementDescriptor: 'URBRE',
     webhookUrl: '',
     lastTestedAt: null,
     lastTestOk: null,
@@ -74,7 +74,7 @@ function normalizeMercadoPagoConfig(raw = {}, { hasStoredRow = true } = {}) {
     webhookSecret: raw.webhookSecret !== undefined ? String(raw.webhookSecret || '').trim() : '',
     useForCard: raw.useForCard !== undefined ? Boolean(raw.useForCard) : true,
     useForPassengerPix: raw.useForPassengerPix !== undefined ? Boolean(raw.useForPassengerPix) : true,
-    statementDescriptor: String(raw.statementDescriptor || 'KAVRO DRIVE').trim().slice(0, 22) || 'KAVRO DRIVE',
+    statementDescriptor: String(raw.statementDescriptor || 'URBRE').trim().slice(0, 22) || 'URBRE',
     webhookUrl: String(raw.webhookUrl || '').trim(),
     lastTestedAt: raw.lastTestedAt || null,
     lastTestOk: raw.lastTestOk === true ? true : raw.lastTestOk === false ? false : null,
@@ -160,7 +160,7 @@ function sanitizeMercadoPagoConfigForAdmin(cfg) {
     webhookSecretMasked: maskSecret(cfg.webhookSecret),
     useForCard: cfg.useForCard !== false,
     useForPassengerPix: cfg.useForPassengerPix !== false,
-    statementDescriptor: cfg.statementDescriptor || 'KAVRO DRIVE',
+    statementDescriptor: cfg.statementDescriptor || 'URBRE',
     webhookUrl: cfg.webhookUrl || '',
     lastTestedAt: cfg.lastTestedAt || null,
     lastTestOk: cfg.lastTestOk ?? null,
@@ -203,7 +203,7 @@ async function saveMercadoPagoConfig(updates = {}) {
   if (updates.useForCard !== undefined) next.useForCard = Boolean(updates.useForCard);
   if (updates.useForPassengerPix !== undefined) next.useForPassengerPix = Boolean(updates.useForPassengerPix);
   if (updates.statementDescriptor !== undefined) {
-    next.statementDescriptor = String(updates.statementDescriptor || 'KAVRO DRIVE').trim().slice(0, 22) || 'KAVRO DRIVE';
+    next.statementDescriptor = String(updates.statementDescriptor || 'URBRE').trim().slice(0, 22) || 'URBRE';
   }
   if (updates.webhookUrl !== undefined) next.webhookUrl = String(updates.webhookUrl || '').trim();
   if (updates.lastTestedAt !== undefined) next.lastTestedAt = updates.lastTestedAt;
@@ -259,7 +259,7 @@ async function getActiveCredentials({ allowWhenDisabled = false } = {}) {
       webhookSecret: cfg.webhookSecret || '',
       useForCard: false,
       useForPassengerPix: false,
-      statementDescriptor: cfg.statementDescriptor || 'KAVRO DRIVE'
+      statementDescriptor: cfg.statementDescriptor || 'URBRE'
     };
   }
   return {
@@ -270,7 +270,7 @@ async function getActiveCredentials({ allowWhenDisabled = false } = {}) {
     webhookSecret: cfg.webhookSecret || '',
     useForCard: cfg.useForCard !== false,
     useForPassengerPix: cfg.useForPassengerPix !== false,
-    statementDescriptor: cfg.statementDescriptor || 'KAVRO DRIVE'
+    statementDescriptor: cfg.statementDescriptor || 'URBRE'
   };
 }
 
@@ -506,11 +506,11 @@ async function createPixPayment({
   const cleanDoc = String(payerCpf || '').replace(/\D/g, '');
   const cleanName = String(payerName || 'Passageiro').trim();
   const firstName = cleanName.split(/\s+/)[0] || 'Passageiro';
-  const lastName = cleanName.split(/\s+/).slice(1).join(' ') || 'Kavro';
+  const lastName = cleanName.split(/\s+/).slice(1).join(' ') || 'Urbre';
 
   const body = {
     transaction_amount: Number(Number(amountBrl || 0).toFixed(2)),
-    description: String(description || `Kavro Drive ${externalReference || ''}`).slice(0, 180),
+    description: String(description || `Urbre ${externalReference || ''}`).slice(0, 180),
     payment_method_id: 'pix',
     external_reference: String(externalReference || ''),
     payer: {
@@ -581,7 +581,7 @@ async function searchCustomerByEmail({ accessToken, email }) {
 /**
  * Busca ou cria um Customer no Mercado Pago para permitir reutilização segura de cartões salvos.
  */
-async function ensureCustomer({ accessToken, email, firstName = 'Passageiro', lastName = 'Kavro', cpf = '' }) {
+async function ensureCustomer({ accessToken, email, firstName = 'Passageiro', lastName = 'Urbre', cpf = '' }) {
   const cleanEmail = String(email || '').trim().toLowerCase();
   if (!accessToken || !cleanEmail) {
     return { ok: false, error: 'Access Token ou e-mail do passageiro ausente para Customer Mercado Pago.' };
@@ -595,7 +595,7 @@ async function ensureCustomer({ accessToken, email, firstName = 'Passageiro', la
   const payload = {
     email: cleanEmail,
     first_name: String(firstName || 'Passageiro').trim().slice(0, 80) || 'Passageiro',
-    last_name: String(lastName || 'Kavro').trim().slice(0, 80) || 'Kavro',
+    last_name: String(lastName || 'Urbre').trim().slice(0, 80) || 'Urbre',
     ...(cleanDoc.length === 11 || cleanDoc.length === 14
       ? { identification: { type: cleanDoc.length === 14 ? 'CNPJ' : 'CPF', number: cleanDoc } }
       : {})

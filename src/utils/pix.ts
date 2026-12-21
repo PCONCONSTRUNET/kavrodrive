@@ -27,14 +27,14 @@ function crc16(str: string): string {
  */
 export function generatePixPayload(
   key: string,
-  beneficiaryName: string = 'KAVRO DRIVE',
+  beneficiaryName: string = 'URBRE',
   city: string = 'BRASIL',
   amount?: number,
   txid: string = 'UPMOB'
 ): string {
   if (!key) return '';
   const cleanKey = key.trim();
-  const cleanName = (beneficiaryName || 'KAVRO DRIVE')
+  const cleanName = (beneficiaryName || 'URBRE')
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .slice(0, 25)

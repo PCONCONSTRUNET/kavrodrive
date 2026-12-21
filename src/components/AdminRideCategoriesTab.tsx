@@ -121,7 +121,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
     setIsSaving(true);
     setCategories(nextCategories);
 
-    // Sincroniza a tarifa base global com a categoria KAVRO GO para retrocompatibilidade
+    // Sincroniza a tarifa base global com a categoria URBRE GO para retrocompatibilidade
     const goCat = nextCategories.find(c => c.id === 'kavro_go') || nextCategories[0];
     const nextConfig: SystemConfig = {
       ...config,
@@ -172,7 +172,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
   const handleCreateCategory = (e: React.FormEvent) => {
     e.preventDefault();
     const cleanCode = newCatCode.trim().toUpperCase() || 'CUSTOM';
-    const cleanName = newCatName.trim() || `KAVRO ${cleanCode}`;
+    const cleanName = newCatName.trim() || `URBRE ${cleanCode}`;
     const idSlug = `kavro_${cleanCode.toLowerCase().replace(/[^a-z0-9]/g, '_')}_${Date.now().toString().slice(-3)}`;
     const mult = Math.max(0.5, parseFloat(newCatMultiplier.replace(',', '.')) || 1.0);
     const comm = Math.min(80, Math.max(0, parseFloat(newCatCommission.replace(',', '.')) || 20));
@@ -184,7 +184,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
       code: cleanCode,
       name: cleanName,
       subtitle: newCatSubtitle.trim() || (newCatType === 'entregas' ? 'Produtos • Encomendas' : 'Categoria Personalizada'),
-      description: newCatDesc.trim() || 'Categoria configurada pela administração KAVRO DRIVE.',
+      description: newCatDesc.trim() || 'Categoria configurada pela administração URBRE.',
       categoryType: newCatType,
       active: true,
       sortOrder: categories.length + 1,
@@ -395,7 +395,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <h2 style={{ fontSize: '1.18rem', fontWeight: 700, color: '#0F172A', margin: 0, letterSpacing: '-0.01em' }}>
-              Categorias de Corridas — KAVRO DRIVE
+              Categorias de Corridas — URBRE
             </h2>
             <span style={{
               fontSize: '0.68rem',
@@ -470,7 +470,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
               cursor: 'pointer'
             }}
           >
-            <Check size={14} color="#76D800" />
+            <Check size={14} color="#0A6CFF" />
             <span>Salvar Configurações</span>
           </button>
         </div>
@@ -517,7 +517,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                       padding: '3px 8px',
                       borderRadius: 5,
                       backgroundColor: resolveCategoryType(cat) === 'entregas' ? '#14532D' : '#0F172A',
-                      color: '#76D800',
+                      color: '#0A6CFF',
                       fontSize: '0.68rem',
                       fontWeight: 800,
                       letterSpacing: '0.04em'
@@ -653,7 +653,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                 transition: 'all 0.15s ease'
               }}
             >
-              <IconComp size={14} color={isActive ? '#76D800' : '#64748B'} />
+              <IconComp size={14} color={isActive ? '#0A6CFF' : '#64748B'} />
               <span>{tab.label}</span>
               {tab.badge && (
                 <span style={{
@@ -702,7 +702,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                     padding: '3px 8px',
                     borderRadius: 4,
                     backgroundColor: '#0F172A',
-                    color: '#76D800',
+                    color: '#0A6CFF',
                     fontSize: '0.72rem',
                     fontWeight: 800
                   }}>
@@ -732,7 +732,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                       fontWeight: 600,
                       cursor: 'pointer'
                     }}
-                    title="Recalcular Tarifa Base, R$/KM, R$/Min e Tarifa Mínima multiplicando a base da KAVRO GO pelo multiplicador desta categoria"
+                    title="Recalcular Tarifa Base, R$/KM, R$/Min e Tarifa Mínima multiplicando a base da URBRE GO pelo multiplicador desta categoria"
                   >
                     Recalcular pela Base GO ({selectedCategory.multiplier.toFixed(2)}x)
                   </button>
@@ -1033,7 +1033,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
 
               <div>
                 <label style={{ display: 'block', fontSize: '0.7rem', fontWeight: 600, color: '#15803D', marginBottom: 4 }}>
-                  Comissão KAVRO DRIVE (%)
+                  Comissão URBRE (%)
                 </label>
                 <input
                   type="number"
@@ -1058,7 +1058,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
             </div>
           </div>
 
-          {/* SIMULADOR COMPARATIVO LADO A LADO (KAVRO GO vs PLUS vs EXEC) */}
+          {/* SIMULADOR COMPARATIVO LADO A LADO (URBRE GO vs PLUS vs EXEC) */}
           <div style={{
             backgroundColor: '#FFFFFF',
             borderRadius: 10,
@@ -1079,7 +1079,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                   Simulador Comparativo de Tarifas e Comissões por Categoria
                 </h3>
                 <p style={{ fontSize: '0.73rem', color: '#64748B', margin: '2px 0 0 0' }}>
-                  Compare em tempo real o valor final ao passageiro, a retenção da KAVRO DRIVE e o líquido do motorista
+                  Compare em tempo real o valor final ao passageiro, a retenção da URBRE e o líquido do motorista
                 </p>
               </div>
 
@@ -1132,7 +1132,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                     <th style={{ padding: '10px 12px', fontWeight: 600 }}>R$ / Min</th>
                     <th style={{ padding: '10px 12px', fontWeight: 600 }}>Tarifa Mín.</th>
                     <th style={{ padding: '10px 12px', fontWeight: 600 }}>Valor Passageiro</th>
-                    <th style={{ padding: '10px 12px', fontWeight: 600 }}>Comissão KAVRO</th>
+                    <th style={{ padding: '10px 12px', fontWeight: 600 }}>Comissão URBRE</th>
                     <th style={{ padding: '10px 16px', fontWeight: 600, textAlign: 'right' }}>Líquido Motorista</th>
                   </tr>
                 </thead>
@@ -1167,7 +1167,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                               padding: '2px 6px',
                               borderRadius: 4,
                               backgroundColor: '#0F172A',
-                              color: '#76D800',
+                              color: '#0A6CFF',
                               fontSize: '0.66rem',
                               fontWeight: 800
                             }}>
@@ -1321,8 +1321,8 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                 { key: 'requireAirConditioning', label: 'Exigir Ar-Condicionado Funcional', desc: 'Climatização obrigatória em operação' },
                 { key: 'requireRegularDoc', label: 'Exigir CRLV Regular & Aprovação', desc: 'Documentação validada pela central' },
                 { key: 'requireEar', label: 'Exigir CNH com EAR', desc: 'Exerce Atividade Remunerada na CNH' },
-                { key: 'requireLargeTrunk', label: 'Exigir Espaço Amplo / Porta-Malas Grande', desc: 'Ideal para KAVRO PLUS e KAVRO EXEC' },
-                { key: 'requireLeatherSeats', label: 'Exigir Bancos em Couro / Acabamento Premium', desc: 'Padrão executivo para KAVRO EXEC' },
+                { key: 'requireLargeTrunk', label: 'Exigir Espaço Amplo / Porta-Malas Grande', desc: 'Ideal para URBRE PLUS e URBRE EXEC' },
+                { key: 'requireLeatherSeats', label: 'Exigir Bancos em Couro / Acabamento Premium', desc: 'Padrão executivo para URBRE EXEC' },
               ].map(item => {
                 const checked = Boolean((selectedCategory as any)[item.key]);
                 return (
@@ -1997,7 +1997,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                                 height: 38,
                                 borderRadius: '50%',
                                 backgroundColor: '#0F172A',
-                                color: '#76D800',
+                                color: '#0A6CFF',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
@@ -2303,7 +2303,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                                   borderRadius: 6,
                                   border: 'none',
                                   backgroundColor: '#0F172A',
-                                  color: '#76D800',
+                                  color: '#0A6CFF',
                                   fontSize: '0.72rem',
                                   fontWeight: 700,
                                   cursor: 'pointer'
@@ -2357,7 +2357,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                     <th style={{ padding: '10px 12px' }}>Categoria Aplicada</th>
                     <th style={{ padding: '10px 12px' }}>Snapshot da Tarifa na Época</th>
                     <th style={{ padding: '10px 12px' }}>Valor Bruto</th>
-                    <th style={{ padding: '10px 12px' }}>Comissão KAVRO</th>
+                    <th style={{ padding: '10px 12px' }}>Comissão URBRE</th>
                     <th style={{ padding: '10px 16px', textAlign: 'right' }}>Líquido Motorista</th>
                   </tr>
                 </thead>
@@ -2390,7 +2390,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                             padding: '3px 8px',
                             borderRadius: 4,
                             backgroundColor: isDeliveryHist ? '#14532D' : '#0F172A',
-                            color: '#76D800',
+                            color: '#0A6CFF',
                             fontSize: '0.68rem',
                             fontWeight: 700
                           }}>
@@ -2536,7 +2536,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                 <input
                   type="text"
                   required
-                  placeholder="Ex: KAVRO MULHER / KAVRO VIP"
+                  placeholder="Ex: URBRE MULHER / URBRE VIP"
                   value={newCatName}
                   onChange={(e) => setNewCatName(e.target.value)}
                   style={{ width: '100%', height: 36, padding: '0 10px', borderRadius: 6, border: '1px solid #CBD5E1', fontSize: '0.82rem', fontWeight: 600 }}
@@ -2585,7 +2585,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
               </div>
               <div>
                 <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 600, color: '#334155', marginBottom: 4 }}>
-                  Comissão KAVRO (%)
+                  Comissão URBRE (%)
                 </label>
                 <input
                   type="number"
@@ -2634,7 +2634,7 @@ export const AdminRideCategoriesTab: React.FC<AdminRideCategoriesTabProps> = ({
                   borderRadius: 6,
                   border: 'none',
                   backgroundColor: '#0F172A',
-                  color: '#76D800',
+                  color: '#0A6CFF',
                   fontSize: '0.78rem',
                   fontWeight: 700,
                   cursor: 'pointer'

@@ -31,7 +31,7 @@ const pinIcon = (label: string, color: string) => L.divIcon({
   className: 'audit-pin',
   html: `
     <div style="display:flex;flex-direction:column;align-items:center;pointer-events:none;">
-      <div style="background:#121A21;color:#fff;font-size:9px;font-weight:800;padding:2px 7px;border-radius:8px;border:1.5px solid ${color};white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3);margin-bottom:2px;">${label}</div>
+      <div style="background:#0A2358;color:#fff;font-size:9px;font-weight:800;padding:2px 7px;border-radius:8px;border:1.5px solid ${color};white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3);margin-bottom:2px;">${label}</div>
       <div style="width:20px;height:20px;border-radius:50%;background:${color};border:3px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.4);"></div>
     </div>`,
   iconSize: [110, 42],
@@ -42,9 +42,9 @@ const carIcon = (heading: number, rideCode: string) => L.divIcon({
   className: 'audit-car',
   html: `
     <div style="width:90px;height:72px;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;">
-      <div style="background:#76D800;color:#121A21;font-size:8.5px;font-weight:900;padding:1px 6px;border-radius:6px;border:1.5px solid #121A21;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.4);margin-bottom:2px;z-index:3;">${rideCode}</div>
+      <div style="background:#0A6CFF;color:#FFFFFF;font-size:8.5px;font-weight:900;padding:1px 6px;border-radius:6px;border:1.5px solid #0A2358;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.4);margin-bottom:2px;z-index:3;">${rideCode}</div>
       <div style="position:relative;width:46px;height:46px;display:flex;align-items:center;justify-content:center;">
-        <div style="position:absolute;width:44px;height:44px;border-radius:50%;background:rgba(118,216,0,.22);border:2px solid rgba(118,216,0,.6);"></div>
+        <div style="position:absolute;width:44px;height:44px;border-radius:50%;background:rgba(10, 108, 255,.22);border:2px solid rgba(10, 108, 255,.6);"></div>
         <img src="/driver-arrow-marker.png" style="width:38px;height:44px;object-fit:contain;transform:rotate(${Math.round(heading)}deg);filter:drop-shadow(0 4px 8px rgba(0,0,0,.6));position:relative;" />
       </div>
     </div>`,
@@ -110,7 +110,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
   const rideCode = formatRideCode(ride);
   const hasRealTrail = trail.length >= 2;
 
-  const PICKUP_ICON = useMemo(() => pinIcon(`EMBARQUE (${rideCode})`, '#76D800'), [rideCode]);
+  const PICKUP_ICON = useMemo(() => pinIcon(`EMBARQUE (${rideCode})`, '#0A6CFF'), [rideCode]);
   const DEST_ICON = useMemo(() => pinIcon(`DESTINO (${rideCode})`, '#EF4444'), [rideCode]);
 
   // 1) Carrega trilha GPS real gravada vinculada à viagem; 2) se não houver, rota viária OSRM
@@ -221,11 +221,11 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
   const handleShareAuditProof = () => {
     const mapsRouteUrl = `https://www.google.com/maps/dir/?api=1&origin=${ride.origin.lat},${ride.origin.lng}&destination=${ride.destination.lat},${ride.destination.lng}&travelmode=driving`;
     const text =
-      `🛡️ *LAUDO DE AUDITORIA E RASTREAMENTO GPS - KAVRO DRIVE*\n` +
+      `🛡️ *LAUDO DE AUDITORIA E RASTREAMENTO GPS - URBRE*\n` +
       `🔗 *VIAGEM VINCULADA:* *${rideCode}*\n\n` +
       `📅 *Data e Horário:* ${ride.date.split('-').reverse().join('/')} às ${ride.time}\n` +
       `👤 *Passageiro(a):* ${ride.clientName}${ride.clientPhone ? ` (${formatPhone(ride.clientPhone)})` : ''}\n` +
-      `🚘 *Motorista:* ${config?.driverName || 'Motorista Executivo Kavro'}\n` +
+      `🚘 *Motorista:* ${config?.driverName || 'Motorista Executivo Urbre'}\n` +
       `🚗 *Veículo:* ${config?.driverCarModel || config?.driverVehicle || 'Toyota Corolla'}${config?.driverCarColor ? ` (${config.driverCarColor})` : ''} • Placa: ${config?.driverPlate || 'BRA-2E19'}\n\n` +
       `📍 *Embarque (GPS):* ${ride.origin.address}\n` +
       `   ↳ Coord: ${ride.origin.lat.toFixed(5)}, ${ride.origin.lng.toFixed(5)}\n` +
@@ -287,21 +287,21 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
         <title>Laudo de Auditoria GPS - Viagem ${rideCode}</title>
         <style>
           body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0F172A; margin: 0; padding: 28px; background: #FFFFFF; }
-          .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 3px solid #121A21; padding-bottom: 16px; margin-bottom: 20px; }
-          .badge-id { background: #121A21; color: #76D800; font-weight: 900; font-size: 18px; padding: 8px 16px; border-radius: 10px; display: inline-block; letter-spacing: 0.04em; }
+          .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 3px solid #0A2358; padding-bottom: 16px; margin-bottom: 20px; }
+          .badge-id { background: #0A2358; color: #0A6CFF; font-weight: 900; font-size: 18px; padding: 8px 16px; border-radius: 10px; display: inline-block; letter-spacing: 0.04em; }
           .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 18px; }
           .box { border: 1.5px solid #CBD5E1; border-radius: 12px; padding: 12px 14px; background: #F8FAFC; }
           .label { font-size: 10px; font-weight: 800; text-transform: uppercase; color: #64748B; letter-spacing: 0.05em; }
           .val { font-size: 14px; font-weight: 800; color: #0F172A; margin-top: 3px; }
           table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 10px; }
-          th { background: #121A21; color: #FFFFFF; text-align: left; padding: 8px; font-size: 11px; text-transform: uppercase; }
+          th { background: #0A2358; color: #FFFFFF; text-align: left; padding: 8px; font-size: 11px; text-transform: uppercase; }
           .hash-box { margin-top: 20px; padding: 14px; border: 2px dashed #16A34A; border-radius: 12px; background: #F0FDF4; }
           @media print { .no-print { display: none !important; } body { padding: 10px; } }
         </style>
       </head>
       <body>
         <div class="no-print" style="margin-bottom:18px;display:flex;gap:10px;">
-          <button onclick="window.print()" style="background:#121A21;color:#76D800;border:none;padding:10px 18px;border-radius:8px;font-weight:900;cursor:pointer;">🖨️ Imprimir / Salvar em PDF</button>
+          <button onclick="window.print()" style="background:#0A2358;color:#0A6CFF;border:none;padding:10px 18px;border-radius:8px;font-weight:900;cursor:pointer;">🖨️ Imprimir / Salvar em PDF</button>
           <button onclick="window.close()" style="background:#E2E8F0;color:#0F172A;border:none;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer;">Fechar</button>
         </div>
 
@@ -309,7 +309,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
           <div>
             <div style="font-size:12px;font-weight:800;color:#16A34A;text-transform:uppercase;letter-spacing:0.06em;">Documento Oficial de Auditoria Interna & Judicial</div>
             <h1 style="margin:4px 0 6px 0;font-size:22px;font-weight:900;">LAUDO DE RASTREAMENTO E AUDITORIA GPS</h1>
-            <div style="font-size:13px;color:#475569;">${config?.companyName || 'Kavro Drive'} • Emitido em ${new Date().toLocaleString('pt-BR')}</div>
+            <div style="font-size:13px;color:#475569;">${config?.companyName || 'Urbre'} • Emitido em ${new Date().toLocaleString('pt-BR')}</div>
           </div>
           <div style="text-align:right;">
             <div style="font-size:10px;font-weight:800;color:#64748B;text-transform:uppercase;margin-bottom:4px;">ID Vinculado da Viagem</div>
@@ -327,7 +327,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
           </div>
           <div class="box">
             <div class="label">Dados Operacionais & Financeiros</div>
-            <div class="val">Motorista: ${config?.driverName || 'Motorista Executivo Kavro'}</div>
+            <div class="val">Motorista: ${config?.driverName || 'Motorista Executivo Urbre'}</div>
             <div style="font-size:13px;margin-top:4px;"><strong>Veículo Oficial:</strong> ${config?.driverCarModel ? `${config?.driverCarBrand || ''} ${config.driverCarModel}`.trim() : (config?.driverVehicle || 'Veículo Executivo')} ${config?.driverCarColor ? `(${config.driverCarColor})` : ''}${config?.driverPlate ? ` • <strong>Placa:</strong> ${config.driverPlate}` : ''}</div>
             <div style="font-size:13px;"><strong>Valor Total:</strong> ${formatCurrency(ride.totalPrice)} (${ride.paymentMethod.toUpperCase()} - ${ride.paymentStatus.toUpperCase()})</div>
             <div style="font-size:13px;"><strong>Percurso Auditado:</strong> ${totalKm.toFixed(1)} km • Duração: ~${realDurationMin} min</div>
@@ -364,7 +364,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
           <div style="font-size:11px;font-weight:900;color:#166534;text-transform:uppercase;">Selo Criptográfico de Autenticidade SHA-256 (Vinculado ao ID ${rideCode})</div>
           <div style="font-family:monospace;font-size:12px;font-weight:700;color:#0F172A;word-break:break-all;margin-top:4px;">${hash || 'VERIFICADO'}</div>
           <div style="font-size:11px;color:#475569;margin-top:6px;">
-            Este relatório é gerado exclusivamente pela Central Administrativa da Kavro Drive para fins de comprovação de trajeto, auditoria interna ou apresentação mediante solicitação judicial/administrativa.
+            Este relatório é gerado exclusivamente pela Central Administrativa da Urbre para fins de comprovação de trajeto, auditoria interna ou apresentação mediante solicitação judicial/administrativa.
           </div>
         </div>
       </body>
@@ -391,7 +391,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
         onClick={(e) => e.stopPropagation()}
         style={{
           width: '100%', maxWidth: 740, height: '100dvh', maxHeight: 920, backgroundColor: '#0F172A', color: '#fff',
-          display: 'flex', flexDirection: 'column', overflow: 'hidden', border: '1px solid rgba(118,216,0,.35)'
+          display: 'flex', flexDirection: 'column', overflow: 'hidden', border: '1px solid rgba(10, 108, 255,.35)'
         }}
       >
         {/* HEADER COM VINCULAÇÃO EXPLÍCITA AO ID #UP - 001 E SELO EXCLUSIVO ADMIN */}
@@ -400,15 +400,15 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
           borderBottom: '1px solid #334155', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0, flex: 1 }}>
-            <ShieldCheck size={24} color="#76D800" style={{ flexShrink: 0 }} />
+            <ShieldCheck size={24} color="#0A6CFF" style={{ flexShrink: 0 }} />
             <div style={{ minWidth: 0, flex: 1 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                 <span style={{ fontSize: '0.92rem', fontWeight: 900, color: '#FFFFFF' }}>
                   Auditoria GPS da Viagem
                 </span>
                 <span style={{
-                  backgroundColor: '#76D800',
-                  color: '#121A21',
+                  backgroundColor: '#0A6CFF',
+                  color: '#FFFFFF',
                   fontSize: '0.78rem',
                   fontWeight: 900,
                   padding: '2px 8px',
@@ -479,7 +479,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
             borderBottom: '1px solid rgba(255,255,255,0.12)'
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-              <Check size={14} color="#76D800" />
+              <Check size={14} color="#0A6CFF" />
               <span>
                 {hasRealTrail
                   ? `Gravação GPS vinculada à viagem ${rideCode} • ${trail.length} pontos de satélite • ${totalKm.toFixed(1)} km`
@@ -513,7 +513,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
                 <Polyline positions={coords} pathOptions={{ color: '#475569', weight: 5, opacity: 0.65, dashArray: '6 6' }} />
               )}
               {travelled.length > 1 && (
-                <Polyline positions={travelled} pathOptions={{ color: '#76D800', weight: 6, opacity: 0.96, lineCap: 'round' }} />
+                <Polyline positions={travelled} pathOptions={{ color: '#0A6CFF', weight: 6, opacity: 0.96, lineCap: 'round' }} />
               )}
               <Marker position={[ride.origin.lat, ride.origin.lng]} icon={PICKUP_ICON} />
               <Marker position={[ride.destination.lat, ride.destination.lng]} icon={DEST_ICON} />
@@ -525,7 +525,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
           {!loading && (
             <>
               <div style={{ position: 'absolute', top: 10, right: 10, display: 'flex', flexDirection: 'column', gap: 7, zIndex: 1000 }}>
-                <button onClick={() => setFollow(!follow)} style={{ ...btnDark, backgroundColor: follow ? '#76D800' : btnDark.backgroundColor, color: follow ? '#121A21' : '#fff' }} title="Seguir veículo">
+                <button onClick={() => setFollow(!follow)} style={{ ...btnDark, backgroundColor: follow ? '#0A6CFF' : btnDark.backgroundColor, color: follow ? '#0A2358' : '#fff' }} title="Seguir veículo">
                   <Locate size={17} />
                 </button>
                 <button onClick={() => setLayer(layer === 'streets' ? 'satellite' : 'streets')} style={btnDark} title="Alternar Satélite / Mapa">
@@ -536,11 +536,11 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
               {/* HUD DE AUDITORIA COM VINCULAÇÃO AO ID #UP - 001 */}
               <div style={{
                 position: 'absolute', top: 10, left: 10, zIndex: 1000, backgroundColor: 'rgba(15,23,42,.92)',
-                borderRadius: 10, padding: '6px 10px', border: '1px solid rgba(118,216,0,.4)', display: 'flex', gap: 10, flexWrap: 'wrap'
+                borderRadius: 10, padding: '6px 10px', border: '1px solid rgba(10, 108, 255,.4)', display: 'flex', gap: 10, flexWrap: 'wrap'
               }}>
                 <div>
                   <div style={{ fontSize: '0.54rem', fontWeight: 800, color: '#94A3B8', textTransform: 'uppercase' }}>Viagem</div>
-                  <div style={{ fontSize: '0.82rem', fontWeight: 900, color: '#76D800' }}>{rideCode}</div>
+                  <div style={{ fontSize: '0.82rem', fontWeight: 900, color: '#0A6CFF' }}>{rideCode}</div>
                 </div>
                 <div>
                   <div style={{ fontSize: '0.54rem', fontWeight: 800, color: '#94A3B8', textTransform: 'uppercase' }}>Horário</div>
@@ -570,7 +570,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
           fontSize: '0.73rem'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: '#CBD5E1', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-            <span style={{ color: '#76D800', fontWeight: 900 }}>● Embarque ({rideCode}):</span>
+            <span style={{ color: '#0A6CFF', fontWeight: 900 }}>● Embarque ({rideCode}):</span>
             <span>{ride.origin.address}</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: '#CBD5E1', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
@@ -584,16 +584,16 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
           <input
             type="range" min={0} max={1000} value={Math.round(progress * 1000)}
             onChange={(e) => setProgress(Number(e.target.value) / 1000)}
-            style={{ width: '100%', accentColor: '#76D800', cursor: 'pointer' }}
+            style={{ width: '100%', accentColor: '#0A6CFF', cursor: 'pointer' }}
           />
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
               <button
                 onClick={() => { if (progress >= 1) setProgress(0); setIsPlaying(!isPlaying); }}
                 disabled={loading}
-                style={{ width: 38, height: 38, borderRadius: 10, backgroundColor: '#76D800', color: '#121A21', border: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}
+                style={{ width: 38, height: 38, borderRadius: 10, backgroundColor: '#0A6CFF', color: '#FFFFFF', border: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}
               >
-                {isPlaying ? <Pause size={18} /> : <Play size={18} fill="#121A21" style={{ marginLeft: 2 }} />}
+                {isPlaying ? <Pause size={18} /> : <Play size={18} fill="#0A2358" style={{ marginLeft: 2 }} />}
               </button>
               <button onClick={() => { setProgress(0); setIsPlaying(true); }} style={{ ...btnDark, width: 34, height: 34, backgroundColor: '#334155' }}>
                 <RotateCcw size={15} />
@@ -606,7 +606,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
               {[1, 2, 4, 8].map(s => (
                 <button key={s} onClick={() => setSpeed(s)} style={{
                   padding: '4px 8px', borderRadius: 6, fontSize: '0.72rem', fontWeight: 900, border: 'none', cursor: 'pointer',
-                  backgroundColor: speed === s ? '#76D800' : '#334155', color: speed === s ? '#121A21' : '#CBD5E1'
+                  backgroundColor: speed === s ? '#0A6CFF' : '#334155', color: speed === s ? '#0A2358' : '#CBD5E1'
                 }}>{s}x</button>
               ))}
             </div>
@@ -617,7 +617,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
         <div style={{ padding: '8px 14px calc(8px + env(safe-area-inset-bottom, 0px)) 14px', backgroundColor: '#0F172A', borderTop: '1px solid #1E293B' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
             <div style={{ minWidth: 0 }}>
-              <div style={{ fontSize: '0.6rem', fontWeight: 800, color: '#76D800', textTransform: 'uppercase' }}>
+              <div style={{ fontSize: '0.6rem', fontWeight: 800, color: '#0A6CFF', textTransform: 'uppercase' }}>
                 Hash SHA-256 de Auditoria Judicial • Viagem {rideCode}
               </div>
               <div style={{ fontSize: '0.68rem', fontFamily: 'monospace', color: '#CBD5E1', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
@@ -629,7 +629,7 @@ export const RideRoutePlaybackModal: React.FC<RideRoutePlaybackModalProps> = ({ 
               disabled={!hash}
               style={{ padding: '5px 9px', borderRadius: 8, backgroundColor: '#334155', color: '#fff', border: 'none', fontSize: '0.7rem', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 4, cursor: 'pointer', flexShrink: 0 }}
             >
-              {copied ? <Check size={13} color="#76D800" /> : <Copy size={13} />}{copied ? 'Copiado' : 'Copiar Selo'}
+              {copied ? <Check size={13} color="#0A6CFF" /> : <Copy size={13} />}{copied ? 'Copiado' : 'Copiar Selo'}
             </button>
           </div>
         </div>

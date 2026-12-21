@@ -122,8 +122,8 @@ export class ErrorBoundary extends Component<Props, State> {
                   width: '100%',
                   padding: '14px',
                   borderRadius: 14,
-                  backgroundColor: '#76D800',
-                  color: '#000000',
+                  backgroundColor: '#0A6CFF',
+                  color: '#FFFFFF',
                   border: 'none',
                   fontWeight: 900,
                   fontSize: '0.92rem',
@@ -132,7 +132,7 @@ export class ErrorBoundary extends Component<Props, State> {
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: 8,
-                  boxShadow: '0 4px 18px rgba(118, 216, 0, 0.35)'
+                  boxShadow: '0 4px 18px rgba(10, 108, 255, 0.35)'
                 }}
               >
                 <RefreshCw size={17} />

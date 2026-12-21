@@ -212,7 +212,7 @@ export const RideRatingBottomSheet: React.FC<RideRatingBottomSheetProps> = ({
             <div style={{ fontSize: '0.82rem', color: '#6B7280', marginTop: 4 }}>
               {isClient && tipAmount > 0
                 ? `Obrigado por avaliar e enviar R$ ${tipAmount},00 de gorjeta.`
-                : 'Obrigado por ajudar a manter a comunidade Kavro Drive segura.'}
+                : 'Obrigado por ajudar a manter a comunidade Urbre segura.'}
             </div>
           </div>
         ) : (
